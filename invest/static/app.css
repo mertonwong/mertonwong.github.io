@@ -160,7 +160,7 @@ a:hover { text-decoration: underline; }
 .attr-strip .md-body h1 { display: none; }
 .attr-strip .md-body p { margin: 0.35em 0; }
 
-/* Private credit / refinancing strip (below 今日总结) */
+/* Monitor strips below 今日总结 (AI 泡沫 / 韩股杠杆; shared .pc-strip layout) */
 .pc-strip {
   background: linear-gradient(135deg, rgba(91,159,212,0.10), rgba(62,207,142,0.05));
   border: 1px solid rgba(91,159,212,0.30);
@@ -982,7 +982,7 @@ a:hover { text-decoration: underline; }
 }
 .md-body li > ul, .md-body li > ol { margin: 0.2em 0 0.3em; }
 
-/* ---- Collapsible monitor panels (私募信贷 / AI 泡沫 / 韩股杠杆) ---- */
+/* ---- Collapsible monitor panels (AI 泡沫 / 韩股杠杆) ---- */
 details.pc-collapsible { padding: 0; }
 details.pc-collapsible > summary.pc-sum {
   list-style: none;

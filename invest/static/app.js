@@ -596,7 +596,7 @@
     return h + renderMarkdown(lead.rest);
   }
 
-  /* Collapsible homepage monitor panel (私募信贷 / AI 泡沫 / 韩股杠杆). */
+  /* Collapsible homepage monitor panel (AI 泡沫 / 韩股杠杆). */
   function monitorPanel(cls, aria, title, phase, oneLine, bodyHtml) {
     return (
       '<details class="pc-strip pc-collapsible ' + cls + '" aria-label="' + escapeText(aria) + '">' +
@@ -626,61 +626,6 @@
         renderDailySummary(summary.markdown) +
         "</div></section>";
     }
-
-    const pc = data.private_credit;
-    if (pc && pc.present) {
-      const sev = pc.severity || "watch";
-      const phase = pc.phase_zh || "";
-      let bullets = "";
-      if (Array.isArray(pc.bullets) && pc.bullets.length) {
-        bullets =
-          "<ul class=\"pc-bullets\">" +
-          pc.bullets
-            .map((b) => "<li>" + escapeText(String(b)) + "</li>")
-            .join("") +
-          "</ul>";
-      }
-      let metrics = "";
-      if (Array.isArray(pc.display_metrics) && pc.display_metrics.length) {
-        metrics =
-          '<div class="pc-metrics">' +
-          pc.display_metrics
-            .map((m) => {
-              const hint = m.hint_zh
-                ? '<div class="pc-m-hint">' + escapeText(m.hint_zh) + "</div>"
-                : "";
-              return (
-                '<div class="pc-m">' +
-                '<div class="pc-m-label">' +
-                escapeText(m.label_zh || "") +
-                "</div>" +
-                '<div class="pc-m-val">' +
-                escapeText(m.value || "") +
-                "</div>" +
-                hint +
-                "</div>"
-              );
-            })
-            .join("") +
-          "</div>";
-      }
-      html += monitorPanel(
-        "sev-" + sev,
-        "私募信贷",
-        pc.title_zh || "私募信贷",
-        phase,
-        pc.summary_zh || "",
-        '<p class="pc-summary">' +
-          escapeText(pc.summary_zh || "") +
-          "</p>" +
-          metrics +
-          bullets +
-          (pc.as_of
-            ? '<div class="pc-meta">更新 ' + escapeText(fmtTime(pc.as_of)) + "</div>"
-            : "")
-      );
-    }
-
 
     const bub = data.ai_bubble;
     if (bub && bub.present) {
