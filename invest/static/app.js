@@ -329,8 +329,52 @@
     );
   }
 
+  function renderShortMetrics(m) {
+    if (!m || !m.generated_at) return "";
+    const f2 = (x, d) => (x == null ? "-" : Number(x).toFixed(d == null ? 2 : d));
+    const sub = (main, extra) => (extra ? main + '<div class="fund-sub">' + escapeText(extra) + "</div>" : main);
+    const mn = m.mnav || {}, sc = m.strc || {}, sh = m.short || {}, hd = m.holdings || {};
+    const si = sh.si_latest || null, bo = sh.borrow || null;
+    const fsv = (sh.finra_short_volume || [])[0];
+    const rng = sh.si_pct_float_range;
+    const cells = [
+      ["mNAV（strategy.com 口径）", sub(f2(mn.strategy_def) + "x", "股价÷每股净 BTC 价值（扣债与优先股、加 USD 资产）；官方 12/4 收盘 " + f2((mn.strategy_com_published_ref || {}).value) + "x")],
+      ["mNAV（EV 口径，自算）", sub(f2(mn.ev_based) + "x", "(摊薄市值+债+优先股−USD 资产)÷BTC 市值；非 strategy.com 口径")],
+      ["市值 ÷ BTC 总市值", sub(f2(mn.simple_mcap_over_btc_nav) + "x", "未扣 190 亿优先级债务，仅作对照")],
+      ["每股净 BTC / 总 BTC", sub("$" + f2(mn.net_btc_per_share) + " / $" + f2(mn.btc_nav_per_share_gross), "BTC $" + (mn.btc_price != null ? Math.round(mn.btc_price).toLocaleString("en-US") : "-") + " · 持仓 " + (hd.btc != null ? Number(hd.btc).toLocaleString("en-US") : "-") + " 枚")],
+      ["STRC 价格（面值 $100）", sub("$" + f2(sc.price) + (sc.discount_to_par_pct != null ? "（" + f2(sc.discount_to_par_pct, 1) + "%）" : ""), (sc.as_of || "") + (sc.close != null ? " · 收盘 $" + f2(sc.close) : ""))],
+      ["STRC 股息率", sub(sc.rate_pct != null ? f2(sc.rate_pct, 2) + "%" : "-", (sc.rate_record_period || "") + (sc.current_yield_pct != null ? " · 按现价年化 " + f2(sc.current_yield_pct, 1) + "%" : ""))],
+      ["下次股息率公告", escapeText(sc.next_rate_announcement_est || "-")],
+      ["空头持仓（SI）", si ? sub((si.shares / 1e6).toFixed(1) + "M 股", "结算日 " + si.settle + (sh.si_change_vs_prev_pct != null ? " · 较上期 " + (sh.si_change_vs_prev_pct >= 0 ? "+" : "") + sh.si_change_vs_prev_pct + "%" : "")) : "-"],
+      ["SI 占流通盘 / 回补天数", si ? sub((rng ? rng[0] + "–" + rng[1] + "%" : "-") + " · " + f2(si.dtc, 2) + " 天", "流通盘口径不同故为区间；占总股本 " + f2(sh.si_pct_shares_out, 1) + "%") : "-"],
+      ["借券费 / 可借股数", bo ? sub(f2(bo.fee_pct) + "% · " + (bo.shares_available >= 1e6 ? (bo.shares_available / 1e6).toFixed(0) + "M" : bo.shares_available), "IBKR 数据 " + (bo.as_of_est || "") + (bo.rebate_pct != null ? " · 空头资金回报 " + f2(bo.rebate_pct) + "%" : "") + " · 可借数上限显示为 10M，无利用率") : "-"],
+      ["日度卖空成交占比（流量）", fsv ? sub(f2(fsv.short_vol_ratio_pct, 1) + "%", "FINRA " + fsv.date + "；不是持仓") : "-"],
+      ["USD 储备 / 现金", sub("$" + f2(hd.usd_reserve_musd / 1000) + "B / $" + f2(hd.usd_cash_musd / 1000) + "B", "8-K 截至 " + (hd.period_end || "-") + " · 年股息+利息约 $1.38B")],
+    ];
+    let grid = '<div class="fundamentals-grid">';
+    for (const [label, v] of cells) {
+      grid += '<div class="fund-cell"><div class="fund-label">' + escapeText(label) + '</div><div class="fund-value">' + v + "</div></div>";
+    }
+    grid += "</div>";
+    const nxt = (sh.next_reports || []).map((r) => r.settle + " 结算（约 " + r.publish_est + " 发布）").join("；");
+    let foot = '<div class="fundamentals-foot">';
+    foot += "刷新 " + escapeText(fmtTime(m.generated_at)) + " · 股价：" + escapeText((mn.mstr_price_as_of || "") ) + " · 来源：Nasdaq.com 报价与空头持仓、SEC 8-K、IBKR 借券（经 ChartExchange）、FINRA、CoinGecko";
+    if (nxt) foot += " · 下一次 SI 报告：" + escapeText(nxt);
+    foot += "。SI 含可转债套利、期权做市与 BTC-ETF/MSTR 配对对冲盘，不等于方向性看空。";
+    foot += "</div>";
+    return '<section class="panel fundamentals-panel crypto-metrics-panel"><h2>做空监控指标</h2>' + grid + foot + "</section>";
+  }
+
   function fmtTargetDisplay(t) {
     const ticker = t.ticker;
+    if (t.watch_mode === "short_monitor") {
+      // short-side monitor: no A/B buy lines; show live monitor numbers (or "-")
+      const ss = t.short_summary || t.short_metrics_summary || null;
+      if (!ss) return "-";
+      const mn = ss.mnav != null ? "mNAV " + Number(ss.mnav).toFixed(2) : "mNAV -";
+      const sc = ss.strc_price != null ? "STRC " + Number(ss.strc_price).toFixed(1) : "STRC -";
+      return '<div class="target-ab"><div class="target-line">' + escapeText(mn) + '</div><div class="target-line">' + escapeText(sc) + "</div></div>";
+    }
     if (t.dual_target && t.target_a != null && t.target_b != null) {
       // two lines so homepage cards stay narrow
       return (
@@ -831,7 +875,7 @@
         targetBlockClass(t) +
         '">' +
         '<div class="target-label">' +
-        "目标价" +
+        (t.watch_mode === "short_monitor" ? "做空监控" : "目标价") +
         "</div>" +
         '<div class="target-value">' +
         fmtTargetDisplay(t) +
@@ -859,6 +903,19 @@
     const avg = data.street_pt_avg;
     const src = data.street_pt_source;
     const hasStreet = lo != null || hi != null || avg != null;
+    if (data.watch_mode === "short_monitor") {
+      if (!hasStreet) return "";
+      return (
+        '<div class="val-rails" aria-label="街目标（参考）">' +
+        '<div class="val-rails-title">街目标（仅参考，非买入线；做空监控模式无 A/B）</div>' +
+        '<table class="val-rails-table"><thead><tr><th>华尔街目标（街低–街高）</th></tr></thead><tbody><tr>' +
+        '<td class="rail-street">' + (lo != null && hi != null
+          ? fmtMoney(lo, ticker) + " – " + fmtMoney(hi, ticker) + (avg != null ? "（均 " + fmtMoney(avg, ticker) + "）" : "")
+          : "—") + "</td></tr></tbody></table>" +
+        (src ? '<div class="val-rails-src">街目标来源：' + escapeText(src) + "</div>" : "") +
+        "</div>"
+      );
+    }
     if (a == null && b == null && !hasStreet) return "";
 
     let streetCell = "—";
@@ -904,6 +961,13 @@
       below_a: data.below_a,
       below_b: data.below_b,
       below_target: data.below_target,
+      watch_mode: data.watch_mode,
+      short_summary: data.short_metrics
+        ? {
+            mnav: (data.short_metrics.mnav || {}).strategy_def,
+            strc_price: (data.short_metrics.strc || {}).price,
+          }
+        : null,
     };
     let html =
       '<a class="back" href="#/" data-link>← 返回总览</a>' +
@@ -926,7 +990,7 @@
       '<div class="stat stat-target' +
       targetBlockClass(tLike).trim() +
       '"><div class="label">' +
-      "目标价" +
+      (data.watch_mode === "short_monitor" ? "做空监控" : "目标价") +
       '</div><div class="value">' +
       fmtTargetDisplay(tLike) +
       "</div></div>" +
@@ -941,6 +1005,7 @@
 
     html += renderFundamentals(data.fundamentals);
     html += renderCryptoMetrics(data.crypto_metrics, data.ticker);
+    html += renderShortMetrics(data.short_metrics);
 
     html +=
       '<section class="panel"><h2>完整分析</h2>' +
