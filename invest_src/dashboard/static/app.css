@@ -1167,3 +1167,22 @@ details.pc-collapsible { margin-bottom: 12px; }
   .ah-row { grid-template-columns: 1fr; gap: 12px; padding: 14px 14px; }
   .ah-val { font-size: 24px; }
 }
+
+.ah-tick { stroke: #3a4b63; stroke-width: 1; }
+@media (max-width: 700px) { .ah-year-wide-only, .ah-tick-wide-only { display: none; } }
+@media (min-width: 701px) { .ah-year-narrow-only, .ah-tick-narrow-only { display: none; } }
+/* PBoC panel: full series since 2022-03 */
+.pboc-chart { margin: 10px 0 4px; }
+.pboc-svg { width: 100%; height: auto; display: block; background: #0f151d; border: 1px solid var(--border-soft); border-radius: 8px; }
+.pboc-grid { stroke: #243041; stroke-width: 1; }
+.pboc-yearline { stroke: #3a4b63; stroke-width: 1; stroke-dasharray: 3 3; }
+.pboc-rect { fill: #d9a52a; }
+.pboc-zero { fill: #6f7f95; }
+.pboc-axis { font-size: 11px; fill: var(--text-dim); }
+.pboc-mlabel { font-size: 9.5px; fill: var(--text-dim); font-family: var(--mono); }
+.pboc-details { margin: 8px 0 4px; }
+.pboc-details summary { cursor: pointer; color: var(--accent); font-size: 13px; }
+.pboc-tblwrap { max-height: 360px; overflow: auto; margin-top: 6px; }
+.pboc-table { font-size: 12.5px; }
+.pboc-row-zero td { color: var(--text-mute); }
+.pboc-ylabel { font-size: 12px; fill: var(--text-dim); font-family: var(--mono); }

@@ -32,91 +32,236 @@
       "month": "2022-11",
       "t": 32.0
     },
-    "note": "2022-11 至 2024-04 为上一轮连续增持（18 个月）；2024-05 至 2024-10 暂停 6 个月；2024-11 恢复，至 2026-11 连续 25 个月。"
+    "note": "2022-11 至 2024-04 为上一轮连续增持（18 个月）；2024-05 至 2024-10 暂停 6 个月；2024-11 恢复，至 2026-11 连续 25 个月。",
+    "since_freeze_2022_03": {
+      "months": 57,
+      "total_t": 507.0,
+      "avg_t": 8.89
+    },
+    "pause_2022_03_to_2022_10": {
+      "months": 8,
+      "total_t": 0.0,
+      "avg_t": 0.0
+    },
+    "holdings_start_2022_02_t": 1948.3,
+    "series_start": "2022-03"
   },
   "monthly": [
     {
+      "month": "2022-03",
+      "tonnes_added": 0.0,
+      "holdings_moz10k": 6264.0,
+      "holdings_t": 1948.3,
+      "source": "SAFE 官方储备资产 持仓 6264万盎司 − 6264万盎司（safe.gov.cn 逐年 xlsx）"
+    },
+    {
+      "month": "2022-04",
+      "tonnes_added": 0.0,
+      "holdings_moz10k": 6264.0,
+      "holdings_t": 1948.3,
+      "source": "SAFE 官方储备资产 持仓 6264万盎司 − 6264万盎司（safe.gov.cn 逐年 xlsx）"
+    },
+    {
+      "month": "2022-05",
+      "tonnes_added": 0.0,
+      "holdings_moz10k": 6264.0,
+      "holdings_t": 1948.3,
+      "source": "SAFE 官方储备资产 持仓 6264万盎司 − 6264万盎司（safe.gov.cn 逐年 xlsx）"
+    },
+    {
+      "month": "2022-06",
+      "tonnes_added": 0.0,
+      "holdings_moz10k": 6264.0,
+      "holdings_t": 1948.3,
+      "source": "SAFE 官方储备资产 持仓 6264万盎司 − 6264万盎司（safe.gov.cn 逐年 xlsx）"
+    },
+    {
+      "month": "2022-07",
+      "tonnes_added": 0.0,
+      "holdings_moz10k": 6264.0,
+      "holdings_t": 1948.3,
+      "source": "SAFE 官方储备资产 持仓 6264万盎司 − 6264万盎司（safe.gov.cn 逐年 xlsx）"
+    },
+    {
+      "month": "2022-08",
+      "tonnes_added": 0.0,
+      "holdings_moz10k": 6264.0,
+      "holdings_t": 1948.3,
+      "source": "SAFE 官方储备资产 持仓 6264万盎司 − 6264万盎司（safe.gov.cn 逐年 xlsx）"
+    },
+    {
+      "month": "2022-09",
+      "tonnes_added": 0.0,
+      "holdings_moz10k": 6264.0,
+      "holdings_t": 1948.3,
+      "source": "SAFE 官方储备资产 持仓 6264万盎司 − 6264万盎司（safe.gov.cn 逐年 xlsx）"
+    },
+    {
+      "month": "2022-10",
+      "tonnes_added": 0.0,
+      "holdings_moz10k": 6264.0,
+      "holdings_t": 1948.3,
+      "source": "SAFE 官方储备资产 持仓 6264万盎司 − 6264万盎司（safe.gov.cn 逐年 xlsx）"
+    },
+    {
+      "month": "2022-11",
+      "tonnes_added": 32.0,
+      "holdings_moz10k": 6367.0,
+      "holdings_t": 1980.4,
+      "source": "SAFE 官方储备资产 持仓 6367万盎司 − 6264万盎司（safe.gov.cn 逐年 xlsx）"
+    },
+    {
+      "month": "2022-12",
+      "tonnes_added": 30.2,
+      "holdings_moz10k": 6464.0,
+      "holdings_t": 2010.5,
+      "source": "SAFE 官方储备资产 持仓 6464万盎司 − 6367万盎司（safe.gov.cn 逐年 xlsx）"
+    },
+    {
+      "month": "2023-01",
+      "tonnes_added": 14.9,
+      "holdings_moz10k": 6512.0,
+      "holdings_t": 2025.5,
+      "source": "SAFE 官方储备资产 持仓 6512万盎司 − 6464万盎司（safe.gov.cn 逐年 xlsx）"
+    },
+    {
+      "month": "2023-02",
+      "tonnes_added": 24.9,
+      "holdings_moz10k": 6592.0,
+      "holdings_t": 2050.3,
+      "source": "SAFE 官方储备资产 持仓 6592万盎司 − 6512万盎司（safe.gov.cn 逐年 xlsx）"
+    },
+    {
+      "month": "2023-03",
+      "tonnes_added": 18.0,
+      "holdings_moz10k": 6650.0,
+      "holdings_t": 2068.4,
+      "source": "SAFE 官方储备资产 持仓 6650万盎司 − 6592万盎司（safe.gov.cn 逐年 xlsx）"
+    },
+    {
+      "month": "2023-04",
+      "tonnes_added": 8.1,
+      "holdings_moz10k": 6676.0,
+      "holdings_t": 2076.5,
+      "source": "SAFE 官方储备资产 持仓 6676万盎司 − 6650万盎司（safe.gov.cn 逐年 xlsx）"
+    },
+    {
+      "month": "2023-05",
+      "tonnes_added": 15.9,
+      "holdings_moz10k": 6727.0,
+      "holdings_t": 2092.3,
+      "source": "SAFE 官方储备资产 持仓 6727万盎司 − 6676万盎司（safe.gov.cn 逐年 xlsx）"
+    },
+    {
+      "month": "2023-06",
+      "tonnes_added": 21.2,
+      "holdings_moz10k": 6795.0,
+      "holdings_t": 2113.5,
+      "source": "SAFE 官方储备资产 持仓 6795万盎司 − 6727万盎司（safe.gov.cn 逐年 xlsx）"
+    },
+    {
+      "month": "2023-07",
+      "tonnes_added": 23.0,
+      "holdings_moz10k": 6869.0,
+      "holdings_t": 2136.5,
+      "source": "SAFE 官方储备资产 持仓 6869万盎司 − 6795万盎司（safe.gov.cn 逐年 xlsx）"
+    },
+    {
+      "month": "2023-08",
+      "tonnes_added": 28.9,
+      "holdings_moz10k": 6962.0,
+      "holdings_t": 2165.4,
+      "source": "SAFE 官方储备资产 持仓 6962万盎司 − 6869万盎司（safe.gov.cn 逐年 xlsx）"
+    },
+    {
+      "month": "2023-09",
+      "tonnes_added": 26.1,
+      "holdings_moz10k": 7046.0,
+      "holdings_t": 2191.6,
+      "source": "SAFE 官方储备资产 持仓 7046万盎司 − 6962万盎司（safe.gov.cn 逐年 xlsx）"
+    },
+    {
       "month": "2023-10",
       "tonnes_added": 23.0,
-      "holdings_moz10k": null,
-      "holdings_t": null,
+      "holdings_moz10k": 7120.0,
+      "holdings_t": 2214.6,
       "source": "SAFE 持仓变化（Corgano 图表）"
     },
     {
       "month": "2023-11",
       "tonnes_added": 11.8,
-      "holdings_moz10k": null,
-      "holdings_t": null,
+      "holdings_moz10k": 7158.0,
+      "holdings_t": 2226.4,
       "source": "SAFE 持仓变化（Corgano 图表）"
     },
     {
       "month": "2023-12",
       "tonnes_added": 9.0,
-      "holdings_moz10k": null,
-      "holdings_t": null,
+      "holdings_moz10k": 7187.0,
+      "holdings_t": 2235.4,
       "source": "SAFE 持仓变化（Corgano 图表）"
     },
     {
       "month": "2024-01",
       "tonnes_added": 10.0,
-      "holdings_moz10k": null,
-      "holdings_t": null,
+      "holdings_moz10k": 7219.0,
+      "holdings_t": 2245.4,
       "source": "SAFE 持仓变化（Corgano 图表）"
     },
     {
       "month": "2024-02",
       "tonnes_added": 12.1,
-      "holdings_moz10k": null,
-      "holdings_t": null,
+      "holdings_moz10k": 7258.0,
+      "holdings_t": 2257.5,
       "source": "SAFE 持仓变化（Corgano 图表）"
     },
     {
       "month": "2024-03",
       "tonnes_added": 5.0,
-      "holdings_moz10k": null,
-      "holdings_t": null,
+      "holdings_moz10k": 7274.0,
+      "holdings_t": 2262.5,
       "source": "SAFE 持仓变化（Corgano 图表）"
     },
     {
       "month": "2024-04",
       "tonnes_added": 1.9,
-      "holdings_moz10k": null,
-      "holdings_t": null,
+      "holdings_moz10k": 7280.0,
+      "holdings_t": 2264.3,
       "source": "SAFE 持仓变化（Corgano 图表）"
     },
     {
       "month": "2024-05",
       "tonnes_added": 0.0,
-      "holdings_moz10k": null,
-      "holdings_t": null,
+      "holdings_moz10k": 7280.0,
+      "holdings_t": 2264.3,
       "source": "SAFE 持仓变化（Corgano 图表）"
     },
     {
       "month": "2024-06",
       "tonnes_added": 0.0,
-      "holdings_moz10k": null,
-      "holdings_t": null,
+      "holdings_moz10k": 7280.0,
+      "holdings_t": 2264.3,
       "source": "SAFE 持仓变化（Corgano 图表）"
     },
     {
       "month": "2024-07",
       "tonnes_added": 0.0,
-      "holdings_moz10k": null,
-      "holdings_t": null,
+      "holdings_moz10k": 7280.0,
+      "holdings_t": 2264.3,
       "source": "SAFE 持仓变化（Corgano 图表）"
     },
     {
       "month": "2024-08",
       "tonnes_added": 0.0,
-      "holdings_moz10k": null,
-      "holdings_t": null,
+      "holdings_moz10k": 7280.0,
+      "holdings_t": 2264.3,
       "source": "SAFE 持仓变化（Corgano 图表）"
     },
     {
       "month": "2024-09",
       "tonnes_added": 0.0,
-      "holdings_moz10k": null,
-      "holdings_t": null,
+      "holdings_moz10k": 7280.0,
+      "holdings_t": 2264.3,
       "source": "SAFE 持仓变化（Corgano 图表）"
     },
     {
@@ -375,5 +520,5 @@
     ],
     "caveat": "货币黄金在央行之间转移不进入贸易统计，海关数字只是下限的间接证据；以上都不能证明每一笔都是 PBoC。"
   },
-  "source": "SAFE 官方储备资产（每月 7 日前后发布上月末）；经 t-goldream.com / goldprice.corgano.com 转录"
+  "source": "SAFE 官方储备资产（每月 7 日前后发布上月末）；2022-03 至 2024-10 直接取自 safe.gov.cn 逐年 xlsx（2026-12-08 抓取），其后经 t-goldream.com / goldprice.corgano.com 转录并与 SAFE 核对"
 }

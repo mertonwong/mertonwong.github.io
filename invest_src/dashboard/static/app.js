@@ -417,7 +417,29 @@
       svg += '<circle class="ah-cur-ring" cx="' + f(x) + '" cy="' + f(y) + '" r="6.5"/><circle class="ah-cur" cx="' + f(x) + '" cy="' + f(y) + '" r="3.8"/>';
       svg += '<text class="ah-lbl ah-lbl-cur" text-anchor="end" x="' + f(x - 9) + '" y="' + f(y + (cv > (lo + hi) / 2 ? 14 : -8)) + '">现值 ' + escapeText(ahFmt(h.id, cv)) + "</text>";
     }
-    // start / end year labels
+    // x-axis year ticks: desktop every 2-4 years depending on span, narrow screens every 3-5; each set is generated on its own
+    {
+      const y0 = Math.floor(t0), y1 = Math.floor(t1), span = t1 - t0;
+      const stepAll = span > 22 ? 4 : span > 12 ? 3 : 2;
+      const stepNarrow = span > 22 ? 5 : span > 12 ? 4 : 3;
+      const cand = [];
+      for (let yr = y0 + 1; yr < y1; yr++) {
+        const x = X(yr);
+        if (x - L < 44 || (W - R) - x < 44) continue;
+        cand.push(yr);
+      }
+      // evenly thin a list of candidate years down to at most `maxN`
+      const thin = (list, maxN) => { if (list.length <= maxN) return list; const out = []; for (let k = 0; k < maxN; k++) out.push(list[Math.round(k * (list.length - 1) / (maxN - 1))]); return [...new Set(out)]; };
+      const desk = thin(cand.filter((y) => y % stepAll === 0), 7);
+      const mob = thin(cand.filter((y) => y % stepNarrow === 0), 4);
+      const years = [...new Set(desk.concat(mob))].sort((a, b) => a - b);
+      for (const yr of years) {
+        const x = X(yr), d = desk.includes(yr), m = mob.includes(yr);
+        const cls = d && m ? "" : d ? " ah-tick-wide-only" : " ah-tick-narrow-only";
+        svg += '<line class="ah-tick' + cls + '" x1="' + f(x) + '" y1="' + (H - B) + '" x2="' + f(x) + '" y2="' + (H - B + 4) + '"/>';
+        svg += '<text class="ah-year' + cls.replace(/tick/g, "year") + '" text-anchor="middle" x="' + f(x) + '" y="' + (H - 8) + '">' + yr + "</text>";
+      }
+    }
     svg += '<text class="ah-year" x="' + L + '" y="' + (H - 8) + '">' + ahYear(h.series[0][0]) + "</text>";
     svg += '<text class="ah-year" text-anchor="end" x="' + (W - R) + '" y="' + (H - 8) + '">' + ahYear(cur.date || h.series[h.series.length - 1][0]) + "</text>";
     return svg + "</svg>";
@@ -475,19 +497,43 @@
     if (!ps || !ps.stats) return "";
     const st = ps.stats;
     const f1 = (v, d) => (v == null ? "-" : Number(v).toFixed(d == null ? 1 : d));
-    const months = (ps.monthly || []).slice(-24);
+    const months = (ps.monthly || []).filter((r) => r.month >= "2022-03");
+    // compact SVG bar chart of the whole series since 2022-03 (Russia reserve freeze)
+    const W = 760, H = 210, L = 34, R = 8, T = 16, B = 40;
+    const n = months.length;
     const maxv = Math.max.apply(null, months.map((r) => r.tonnes_added).concat([1]));
-    let bars = '<div class="pboc-bars">';
-    for (const r of months) {
-      const h = Math.max(2, Math.round((r.tonnes_added / maxv) * 60));
-      bars += '<div class="pboc-bar" title="' + escapeText(r.month + "：+" + f1(r.tonnes_added) + " 吨") + '" style="display:inline-block;width:3.6%;margin-right:0.4%;vertical-align:bottom;text-align:center;font-size:9px">' +
-        '<div style="height:' + h + 'px;background:#c9971c;border-radius:2px 2px 0 0"></div>' + escapeText(r.month.slice(2).replace("-", "/")) + "<br>" + f1(r.tonnes_added) + "</div>";
+    const top = Math.ceil(maxv / 10) * 10;
+    const bw = (W - L - R) / n;
+    const Y = (v) => T + (1 - v / top) * (H - T - B);
+    const yearFirst = {};
+    months.forEach((r, k) => { const y = r.month.slice(0, 4); if (!(y in yearFirst)) yearFirst[y] = k; });
+    let bars = '<svg class="pboc-svg" viewBox="0 0 ' + W + " " + H + '" role="img" aria-label="中国央行月度购金，2022-03 起">';
+    for (let g = 0; g <= top; g += 10) {
+      bars += '<line class="pboc-grid" x1="' + L + '" y1="' + Y(g).toFixed(1) + '" x2="' + (W - R) + '" y2="' + Y(g).toFixed(1) + '"/>' +
+        '<text class="pboc-axis" text-anchor="end" x="' + (L - 4) + '" y="' + (Y(g) + 4).toFixed(1) + '">' + g + "</text>";
     }
-    bars += "</div>";
+    months.forEach((r, k) => {
+      const x = L + k * bw, y = Y(r.tonnes_added), h = Y(0) - y;
+      if (r.tonnes_added > 0) bars += '<rect class="pboc-rect" x="' + (x + bw * 0.15).toFixed(1) + '" y="' + y.toFixed(1) + '" width="' + (bw * 0.7).toFixed(1) + '" height="' + Math.max(1, h).toFixed(1) + '"><title>' + escapeText(r.month + "：+" + f1(r.tonnes_added) + " 吨") + "</title></rect>";
+      else bars += '<rect class="pboc-zero" x="' + (x + bw * 0.3).toFixed(1) + '" y="' + (Y(0) - 1.5).toFixed(1) + '" width="' + (bw * 0.4).toFixed(1) + '" height="3"><title>' + escapeText(r.month + "：0 吨") + "</title></rect>";
+      if (r.month.slice(5) === "01") bars += '<line class="pboc-yearline" x1="' + x.toFixed(1) + '" y1="' + T + '" x2="' + x.toFixed(1) + '" y2="' + (Y(0) + 4).toFixed(1) + '"/>';
+      if (k === 0 || r.month.slice(5) === "01") bars += '<text class="pboc-ylabel" text-anchor="' + (k === 0 ? "start" : "middle") + '" x="' + (k === 0 ? x : x).toFixed(1) + '" y="' + (H - B + 18) + '">' + r.month.slice(0, 4) + "</text>";
+    });
+    bars += '<text class="pboc-axis" x="' + L + '" y="' + (T - 5) + '">吨</text>';
+    bars += "</svg>";
+    // full table
+    let tbl = '<details class="pboc-details"><summary>逐月明细表（' + months[0].month + " 至 " + months[n - 1].month + "，共 " + n + " 个月）</summary>";
+    tbl += '<div class="pboc-tblwrap"><table class="val-rails-table pboc-table"><thead><tr><th>月份</th><th>增持（吨）</th><th>月末持仓（吨）</th></tr></thead><tbody>';
+    for (const r of months) {
+      tbl += "<tr" + (r.tonnes_added === 0 ? ' class="pboc-row-zero"' : "") + "><td>" + escapeText(r.month) + "</td><td>" + (r.tonnes_added > 0 ? "+" : "") + f1(r.tonnes_added) + "</td><td>" + (r.holdings_t == null ? "-" : Number(r.holdings_t).toLocaleString("en-US", { minimumFractionDigits: 1, maximumFractionDigits: 1 })) + "</td></tr>";
+    }
+    tbl += "</tbody></table></div></details>";
+    bars = bars + tbl;
     const pr = ps.peers_reported || {};
     const y = pr.ytd_reported_t || {};
     const r1 = st.run_2022_11_to_2024_04 || {};
     const cur = st.current_run_since_2024_11 || {};
+    const sf = st.since_freeze_2022_03 || {};
     const cells = [
       ["最新月（" + st.latest_month + "）", f1(st.latest_added_t) + " 吨", "上月 " + f1(st.prior_month_added_t) + " 吨"],
       ["连续增持", st.streak_months + " 个月", "2024-11 起，此前 2024-05 至 10 暂停 6 个月"],
@@ -495,6 +541,7 @@
       ["近 6 个月月均", f1(st.avg_last6_t) + " 吨", "2025 年月均 " + f1(st.avg_2025_t) + " 吨"],
       ["2022-11 至 2024-04", f1(r1.avg_t) + " 吨/月", r1.months + " 个月共 " + f1(r1.total_t, 0) + " 吨；单月最高 32.0（2022-11）"],
       ["本轮自 2024-11", f1(cur.avg_t) + " 吨/月", cur.months + " 个月共 " + f1(cur.total_t, 0) + " 吨"],
+      ["2022-03 冻结后至今", "+" + f1(sf.total_t, 0) + " 吨", "共 " + sf.months + " 个月，月均 " + f1(sf.avg_t) + " 吨；两段 0 增持：2022-03 至 10 月、2024-05 至 10 月"],
       ["WGC 已披露口径（截至 10 月）", "波兰 " + (y.Poland || "-") + "t / 中国 " + (y.China || "-") + "t", "11 月中国 +" + f1(st.latest_added_t) + " → 累计 " + f1(st.ytd_2026_t, 0) + "t；波兰 11 月未出"],
     ];
     let grid = '<div class="fundamentals-grid">';
@@ -509,7 +556,7 @@
       un += ur.items.slice(0, 4).map((i) => escapeText(i.who + "：" + i.what)).join("；") + "。" + escapeText(ur.caveat || "") + "</div>";
     }
     return '<section class="panel fundamentals-panel crypto-metrics-panel"><h2>中国央行购金（PBoC/SAFE 月度）</h2>' + grid +
-      '<div style="margin:8px 0;white-space:nowrap;overflow-x:auto">' + bars + "</div>" + un +
+      '<div class="pboc-chart">' + bars + "</div>" + un +
       '<div class="fundamentals-foot">数据 ' + escapeText(ps.source || "") + " · 每月 7 日前后发布上月末 · 美股/开盘前轮自动刷新（每月一次）· 吨数＝持仓盎司变化换算</div></section>";
   }
 
