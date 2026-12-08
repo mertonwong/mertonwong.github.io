@@ -441,6 +441,7 @@
       ["矿企成本 AISC", sub("$" + f1(ai.median_q3_2026, 0) + "（Q3 中位数）", "行业均值 Q2 $" + f1(ai.industry_avg_q2_2026, 0) + " 为纪录")],
       ["金价/M2", sub(f1(dv.gold_to_m2, 3), "2000年来中位 " + f1(ref.median_2000_2026, 3) + " · 2011顶 " + f1(ref.peak_2011_09, 3))],
       ["地上黄金市值", sub("$" + f1(dv.gold_stock_mcap_usd_tn, 1) + "万亿", "占全球债务 " + f1(dv.share_of_global_debt_pct, 1) + "%")],
+      ["官方储备中黄金占比", sub("26.5%（IMF 2026Q3）", "2010年约12.7% · 占比上升＝官方需求旺盛（2022年俄罗斯储备冻结后尤甚），非贵/便宜判断")],
     ];
     let grid = '<div class="fundamentals-grid">';
     for (const [label, valueHtml] of cells) {
