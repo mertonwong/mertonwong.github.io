@@ -1,0 +1,119 @@
+{
+  "ticker": "QCOM",
+  "name": "Qualcomm",
+  "markets": [
+    "US"
+  ],
+  "asset_class": "equity",
+  "currency": "USD",
+  "status": "watch",
+  "target_buy": 155,
+  "fair_value_band": {
+    "low": 140,
+    "high": 220
+  },
+  "thesis": "主动出手：手机+许可现金牛是底仓，汽车/IoT是扩展，数据中心AI硅是未证伪期权。不为AWS叙事付成长溢价；中周期FCF定买点。",
+  "key_risks": [
+    "Handset unit / mix weakness",
+    "Apple/modem share risk",
+    "Data-center AI silicon still unproven at scale",
+    "China / geo revenue",
+    "Licensing disputes"
+  ],
+  "competitors": [
+    "MediaTek",
+    "AVGO",
+    "NVDA",
+    "AMD"
+  ],
+  "last_price": 168.52,
+  "last_price_at": "2026-11-16T13:00:00-08:00",
+  "last_analysis_at": "2026-11-09T09:30:00-08:00",
+  "analysis_summary": "FY26 Q4 节点补做：手机−26%、EPS−28%被证实；数据中心 Q1 指引>6.5亿、汽车+89%升级为有指引收入。情景 DC小成40%/示意化30%/手机受挫20%/第三引擎10%；按 FY27 自估 EPS $9.5–10 约15–16倍，维持A145/B155。",
+  "latest_verdict": "上季手机芯片收入同比少了四分之一，苹果调制解调器流失和存储涨价都已落地；但数据中心第一次给出超过 6.5 亿的季度收入指引，汽车翻倍增长，非手机业务明年将过半。坏消息压低盈利、新业务从叙事变成指引，两边相抵，价值判断从「手机现金牛折价」改成「现金牛触底加数据中心起步」。下一检验是下半年提价能否把芯片利润率拉回。",
+  "updates": [
+    {
+      "ts": "2026-09-28T07:22:00-07:00",
+      "title_zh": "AI 链回吐 · 约 −7%（Apple 续约溢价回吐）",
+      "text_zh": "周一约 −7%：上周五 Apple 专利续约溢价回吐 + OpenAI 停训情绪；手机/许可现金牛未改，A145/B155 不动，现价仍 ≫B。",
+      "detail_md": "## QCOM · 2026-09-28 美股常规盘\n\n现价约 **$188（约 −7%）**。上周五 Apple 专利续约已证实合同的溢价回吐，叠加 OpenAI 停训情绪杀 AI 关联估值。base 仍是手机+许可现金牛；AWS 定制硅仍属可选上行。**A/B 不动**。\n"
+    },
+    {
+      "ts": "2026-09-15T18:18:34-07:00",
+      "title_zh": "深分析重写：现金牛与DC期权",
+      "text_zh": "AWS协议标为未证伪期权；目标维持。",
+      "detail_md": "## 深分析 · 2026-09-15\nDC=option。A/B维持。现价仍高于买区。\n"
+    },
+    {
+      "ts": "2026-09-15T13:45:00-07:00",
+      "title_zh": "双轨目标：FCF价值 / 操作回撤",
+      "text_zh": "双轨：A$145（FCF中周期）/ B$155（原目标）；收窄公允带至$140–220。",
+      "detail_md": "## 双轨目标 A/B · 2026-09-15\n\n**现价** ~$187.8（Yahoo 1y chart close 2026-09-15）  \n**规则**：A=价值投资耐心买点（中周期/DCF/常态化倍数）；B=周期回撤/动量/街侧操作买点（通常≥A）；`target_buy`=B。\n\n### 数据锚\n- **街侧**（stockanalysis，2026-09-15）：均价 **~$194**，中位 **~$175**，低 **$100**；共识偏 Hold。Piper Hold $190；Bernstein Hold $165；StoneX Buy $270（旁证）。\n- **盈利/FCF**：FY26E EPS **~$10.48**；FY26E FCF 共识约 **~$10.4B**。\n- **价格**：1y 峰值 ~**$251**（约 **−25%**）。\n\n### A — 价值（FCF）\n- **假设**：手机现金流中枢，DC 期权暂不加成长溢价。FCF/股约 **~$9–10** × **14–16×** → **~$130–160**。\n- **A = $145**（~15× FCF 中枢）。\n\n### B — 周期/操作\n- **B = $155**（原目标；近中位街目标折扣带）= `target_buy`。\n\n### 公允带\n收窄至 **$140–$220**（原 $100–400 过宽）。\n\n**结论**：`target_a`=$145 · `target_b`=$155 · `target_buy`=$155 · band $140–$220。\n"
+    },
+    {
+      "ts": "2026-09-10T17:55:00-07:00",
+      "text_zh": "初始建档；目标买入 $155。"
+    },
+    {
+      "ts": "2026-11-05T05:52:55-08:00",
+      "note": "盘前约154.2≤B155；Q4业绩超预期但Q1利润指引偏软，手机芯片承压。"
+    },
+    {
+      "ts": "2026-11-05T13:20:00-08:00",
+      "title_zh": "收盘回到操作位上方",
+      "text_zh": "财报后两天跌约一成，收盘略高于操作位 155，离开买区；手机芯片收入同比 -26% 与存储短缺压制出货仍是主要拖累。"
+    },
+    {
+      "ts": "2026-11-06T05:55:00-08:00",
+      "title_zh": "盘前确认离开买区",
+      "text_zh": "收盘略高于操作位后，新会话盘前芯片反弹，维持离开买区判断；不提醒。"
+    },
+    {
+      "ts": "2026-11-09T09:30:00-08:00",
+      "title_zh": "周检补做财报节点",
+      "text_zh": "分析文件停在 9/15，本次补写 FY26 Q4 对称更新：坏消息下调盈利口径、数据中心指引升级情景权重，A/B 维持。"
+    }
+  ],
+  "notes": "Dual-track A/B set 2026-09-15: A=145 value / B=155 cycle-operative; target_buy=B",
+  "target_a": 145,
+  "target_b": 155,
+  "street_pt_low": 100.0,
+  "street_pt_high": 320.0,
+  "street_pt_avg": 185.79,
+  "street_pt_source": "stockanalysis (S&P Global) sweep 2026-11-09",
+  "last_change_pct": -1.54,
+  "last_chg_pct": -1.54,
+  "price_as_of": "2026-10-28T10:00:00-07:00",
+  "prev_close": 184.17,
+  "last_price_as_of": "2026-10-28T10:00:00-07:00",
+  "last_price_source": "Nasdaq premarket",
+  "last_price_ts": "2026-10-28T10:00:00-07:00",
+  "price_chg_pct": -1.54,
+  "price_source": "Yahoo chart meta QCOM（previousClose 基准）",
+  "last_price_chg_pct": -1.54,
+  "price": 154.2,
+  "as_of": "2026-10-28T10:00:00-07:00",
+  "chg_pct": -1.54,
+  "day_change_pct": -2.29,
+  "previous_close": 172.47,
+  "quote_as_of": "2026-11-05T05:49:43-08:00",
+  "quote_source": "Nasdaq premarket",
+  "day_low": 181.025,
+  "day_high": 184.1,
+  "day_chg_pct": -1.54,
+  "updated_at": "2026-11-09T09:30:00-08:00",
+  "day_change_basis": "day",
+  "day_change_price": 168.52,
+  "day_change_as_of": "2026-11-16T13:00:00-08:00",
+  "last_alerted_at": "2026-11-05T05:52:55-08:00",
+  "last_alert_price": 154.2,
+  "last_alert_kind": "B_catalyst",
+  "last_alert_reason": "盘前首次≤B155；Q4后指引偏软、手机芯片承压",
+  "last_alert_session": "US 2026-11-05 开盘前",
+  "zone": "上方",
+  "zone_reason": "盘中约163.5，仍高于操作位155",
+  "last_checked_at": "2026-11-06T07:45:00-08:00",
+  "last_checked_session": "us_open",
+  "zone_as_of": "2026-11-06T10:05:00-08:00",
+  "archived_at": "2026-11-16T14:48:00-08:00"
+}

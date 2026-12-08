@@ -1,0 +1,139 @@
+{
+  "ticker": "TSM",
+  "name": "TSMC",
+  "markets": [
+    "US"
+  ],
+  "asset_class": "equity",
+  "currency": "USD",
+  "status": "watch",
+  "target_buy": 375,
+  "fair_value_band": {
+    "low": 335,
+    "high": 560
+  },
+  "thesis": "主动出手：全球先进制程与先进封装收费站，AI/HPC货币化已被Q3与全年指引再次坐实。质量复合体：EPS 法定操作轨、扣足资本开支的 FCF 法定价值轨（11/5 双轨 A370/B390；11/9 因旧限建条件设立时已被得州暂停满足，重导为 A350/B375），不为街均狂热买单；盯2nm稀释、2026–28资本开支上台阶与海外成本。",
+  "key_risks": [
+    "地缘/台海",
+    "海外扩产稀释毛利",
+    "客户capex波动",
+    "先进封装产能节奏",
+    "汇率"
+  ],
+  "competitors": [
+    "Samsung Foundry",
+    "INTC",
+    "GFS",
+    "UMC"
+  ],
+  "last_price": 373.45,
+  "last_price_at": "2026-11-16T13:00:02-08:00",
+  "last_analysis_at": "2026-11-09T17:00:23-08:00",
+  "analysis_summary": "11/9 复核：旧条件已触发，情景 48/24/18/10→41/24/25/10；EPS 法 393.7→378.3，FCF 法 345→309.6，合成 374.2→350.8（λ=0.6 是主观压力权重，不是校准系数；λ=0.4/0.8 时 合成 358.5/342.7）→ A 370→350、B 390→375；剩余条件 A 335。模型估计。",
+  "latest_verdict": "11月5日设的条件价值位以「美国主要州正式发出暂停令」为触发，但得州选前已有暂停，条件设立时就已满足，所以旧价值位作废，在无暂停情景与事先写好的暂停情景之间按六成的主观谨慎权重重导，这个权重不是校准系数。限建推迟情景从18%提到25%，盈利法和现金流法同步下移，价值位和操作位分别下调约5%和4%；暂停之后发布的三季报和全年指引都没有下修，所以不取全额。佐治亚、俄亥俄、密歇根任一州新发暂停令或大客户下调2027年资本开支，就执行剩余的条件价值位；1月法说会的资本开支和人工智能收入指引是检验点。",
+  "updates": [
+    {
+      "ts": "2026-10-15T00:10:00-07:00",
+      "title_zh": "Q4指引523–543亿美元，全年增速上调至约44%",
+      "text_zh": "法说会：Q4营收523–543亿（街约488）、全年美元增速约44%、资本开支维持600–640亿；毛利率65–67%、营业利润率约56.5–58.5%。AI需求确认，估值仍受融资成本压制。"
+    },
+    {
+      "ts": "2026-09-15T18:18:34-07:00",
+      "title_zh": "深分析重写：代工堡垒情景",
+      "text_zh": "覆盖CapEx/折旧与2nm稀释；单轨维持。",
+      "detail_md": "## 深分析 · 2026-09-15\nCapEx上修叙事与High-NA延后并存。单轨$380。\n"
+    },
+    {
+      "ts": "2026-09-15T13:45:00-07:00",
+      "title_zh": "单轨目标确认（A≈B）",
+      "text_zh": "质量堡垒：独立中枢与约20%离峰（~$383）重合→仅保留target_buy$380。",
+      "detail_md": "## 单轨目标 · 2026-09-15\n\n### 业务锚（公司 2Q26，2026-07-16）\n- 营收 **US$40.20B**；GM **67.7%** / OM **60.3%**；ADR EPS **US$4.31**\n- 3Q26 指引：营收 **US$44.6–45.8B**；GM 65–67%；OM 56–58%（2nm 爬坡稀释）\n- 现价 / 1Y 高：约 **$414** / **$479**；离峰约 **14%**\n- 街：SA 均约 **$552**；MB 低旁证 **$330** / SA 低 **$440**（分歧大）\n\n### 为何单轨 **$380**\n独立中周期（约 18–20× 质量溢价于中期 EPS）与约 **20% 离峰**（$479×0.80≈**$383**）几乎重合；堡垒质量股 **A/B 无实质缺口** → 仅 `target_buy=$380`。\n\n公允带 **$360–520**。\n"
+    },
+    {
+      "ts": "2026-09-10T17:55:00-07:00",
+      "text_zh": "初始建档；目标买入 380 USD。"
+    },
+    {
+      "ts": "2026-10-12T08:23:00-07:00",
+      "title_zh": "街带核对：均值上修至 578，S&P 高 1000 疑币种混入",
+      "text_zh": "财报前多家上调：高盛 ADR 目标 660、巴克莱 650→665、美银台股目标升至新台币 3260。S&P 汇总高 1000 美元找不到具名券商，疑台股新台币目标混入，暂不采用，街高保留 700；均值 552→578。10/15 Q3 财报是命名节点。",
+      "detail_md": "- stockanalysis（S&P）10/12：低 440 / 均 578.22 / 高 1000\n- Investing.com 20 家：低 440 / 均 555 / 高 700\n- TipRanks 均值 883（明显被 NT$ 目标污染）\n- 具名：Goldman NT$3300 / ADR $660（10/5）、Barclays $665（10/6）、BofA NT$3260（10/12）\n- 结论：1000 标 unverified，不进街高；均值同步 578"
+    },
+    {
+      "ts": "2026-10-19T08:15:00-07:00",
+      "title_zh": "街低并入独立研究卖出评级 262",
+      "text_zh": "独立研究机构 JLPascual 10/18 把台积电由持有降为卖出、目标价262，理由是现价已贴现营收到2029年约三倍，资本开支再上台阶会压低自由现金流收益率；属小型独立机构的离群空头，街低440改为262，判断不变。",
+      "detail_md": "- 来源：TipRanks / stockanalysis 10/19，JLPascual（José Luis Pascual, CFA）Downgrade to Sell，PT $262（8/2 报告为 Hold、fair value $390，11.3% WACC 含 1.5pp 台湾风险溢价）\n- 逻辑：$404 已贴现共识路径（2029 营收约 $366B、净利率约 49%），1 月 2027 资本预算若高于约 $75B 或毛利率跌破 65% 则 FCF 收益率约 2% 的逻辑失效\n- 处理：按离群空头纪律同步 street_pt_low 440→262；该机构覆盖面小（18 次评级）、为 AI 辅助模型，标 unverified，不改情景权重；我们的 Q3/Q4 指引证据（全年美元营收约 +44%、Q4 523–543 亿美元）仍压倒该空头论点"
+    },
+    {
+      "ts": "2026-10-19T09:45:00-07:00",
+      "title_zh": "Q3节点补做重估：单轨买点380上调至390",
+      "text_zh": "10/15 财报与全年指引上修当时只改了卡片结论、没重跑情景与估值，周检补做：满载情景45%→52%，中周期每股盈利上移，单轨380→390；同时街低恢复为共识低440（JLPascual 为大模型起草的个人研究，不进街带）。",
+      "detail_md": "## Q3 节点重估（周检补做 · 2026-10-19）\n\n### 已证实（升级进 base）\n- Q3 营收 US$46.72B（指引 44.6–45.8）、毛利率 66.4%、营业利润率 58.7%（指引上限 58%），ADR EPS US$4.60（TSMC 新闻稿 10/15）\n- Q4 指引 US$52.3–54.3B、毛利率 65–67%、营业利润率 56.5–58.5%；全年美元营收约 +44%\n- 管理层称核查客户融资与配套后需求仍高于产能（CNBC 引 SemiAnalysis）\n\n### 估值\n- 2026E ADR EPS ≈ 3.49+4.31+4.60+约5.1 ≈ 17.5；街 2027E 约 22.3–22.8（FactSet/WSJ 10/19）\n- 中周期 EPS 取约 20.5（2026E 与 2027E 打八五折的均值），×19 ≈ 390\n- 离峰：10/5 高点 487.47 × 0.80 ≈ 390\n- 两法重合 → 单轨 380→390；公允带 370–560\n\n### 情景\n满载 45→52%｜2nm 稀释+海外成本下台阶 30→26%｜AI 需求气喘 15→13%｜被追上 10→9%\n\n### 仍是风险（未改）\n2026–28 资本开支明显上台阶、折旧对远期 PE、加息压倍数。\n\n### 街带\nJLPascual Sell $262 不进街低：个人独立研究、未受监管、报告由大模型起草、公布当日公允值而非 12 个月目标；街低恢复 440。"
+    },
+    {
+      "ts": "2026-11-05T05:52:55-08:00",
+      "note": "盘前约385.75首次≤单轨买点390；先进制程满载叙事未改。"
+    },
+    {
+      "ts": "2026-11-05T15:00:00-08:00",
+      "title_zh": "三季报详细估值：双轨落定",
+      "text_zh": "EPS 法 394 与 FCF 法 345 合成约 374，卡片 A370 与正文单轨 390 统一为双轨 A370/B390；限建情景上调到 18%，有条件 A335。"
+    },
+    {
+      "ts": "2026-11-09T17:00:23-08:00",
+      "title_zh": "收尾复核：价值位370→350、操作位390→375（主观压力权重）",
+      "text_zh": "旧条件 A 设立时得州暂停已存在。λ=0.6 是主观压力权重；合成约 351，λ=0.4/0.8 时 358.5/342.7。A/B 下调到 350/375。",
+      "detail_md": "## TSM · 2026-11-09 数据中心许可专题复核（17:00 PT 收尾版）\n\n本条替代今天 16:21 和 16:45 的同题条目：16:21 那条含无依据的敏感性数字，并把已触发的条件改得更远（已撤回）；16:45 那条把 0.6 写成了由证据推出的系数，另外 12 家留给周检（均已更正）。\n\n### 本标的\n- 旧：EPS 法 393.7、FCF 法 345、合成 374.2 → A 370 / B 390\n- 原条件（36/24/30/10；FCF 法 286）：合成 334.8\n- 新（41/24/25/10）：EPS 法 378.3、FCF 法 345 + 0.6×(286 − 345) = 309.6、合成 350.8 → **A 350 / B 375**\n- 剩余条件 A 335\n- λ=0.4/0.8 → 合成 358.5/342.7\n\n### 官方原文（本次实际抓取）\n- ERCOT 9/11 董事会材料第 4 页：「ERCOT has paused the energization of new Large Load data centers and crypto mining facilities until the completion of the verification and audit and community impact review.」范围是「not yet connected to the ERCOT system」，阈值 75MW。\n- ERCOT 8/20 致 PUCT 材料第 7 页：非数据中心的大负荷和 25–75MW 的中负荷不受影响；已走完全部 ERCOT 流程、只差通电批准的 17 个大负荷（6,608MW）也被卡住。\n- PUCT 59142 号案卷第 78 项（11/4）第 5 页：「ERCOT has not completed its review」，报告 12/10 提交。没有找到解除通知，由此推断暂停仍在。\n- TCEQ 10/19 回函：「TCEQ has paused the issuance of all permits related to the construction or development of infrastructure directly supporting data centers」，并在暂停免申请授权。州长办公室称停的是批准，不是处理（FracTracker，二手）。\n- 俄勒冈州长 10/9 信：「pause processing and issuance of air or water discharge permit applications until July 1, 2027 that involve new or expanded data center facilities」。\n- Hinojosa 10/22（Texas Tribune 引）：「I will issue a moratorium — a ban — on all data center approvals until laws can be passed by the Legislature」。找不到她说过「已获许可项目可以完成」。\n\n### 规模与方法\n- SemiAnalysis（11/1）：得州约占美国 2028 年净增的 30%（约 18.7GW / 62.2GW）；暂停派全胜则约 30GW 暴露。\n- 初稿里的「全球资本开支 3–6%」和各股精确敏感性数字已撤回。压力测试（不是预测）：价值里如有 x 推迟一年，按 10% 折现损失约 0.091·x；如果是永久丢失，损失就是 x。\n- 旧条件 A 写的是「任一大州正式暂停令」，这个条件在 11/5 设立时已被得州满足。MRVL/TSM/COHR/海力士在旧情景和事先写好的暂停情景之间，用**主观压力权重 λ=0.6** 重导。λ 不是经证据校准的价值损失系数，λ 取 0.4–0.8 的区间见专题 §7；得州约占暂停派暴露容量 0.62（SemiAnalysis）只作量级参照。\n- 另外 12 家逐家检查估值锚：MU A 600→570、LITE B 760→745，其余维持并写明依据（各自「完整分析」文末）。\n- 所有价位都是模型估计，不是精确内在价值，也不是公司指引。\n\n### All-In（11/7）\n\n已核（文字稿里有点名或直呼其名，能确定是谁说的）：\n- **Chamath**（[56:56](https://www.youtube.com/watch?v=2v8b062QzTI&t=3416s)、[59:14](https://www.youtube.com/watch?v=2v8b062QzTI&t=3554s)）：限建利好有现成产能的云厂，利空租算力的新云和模型公司；把 SpaceX 也算进云厂，认为它能借 90 天退出条款把给 Anthropic 的算力按现货重新定价。按 Anthropic S-1/A，这个条款要到 2027 年 1 月/3 月不可取消期结束后才生效。\n- **Sacks**（[1:07:22](https://www.youtube.com/watch?v=2v8b062QzTI&t=4042s)、[1:22:26](https://www.youtube.com/watch?v=2v8b062QzTI&t=4946s)）：民主党「100%」会大力推 AI 立法；1GW 级数据中心每座约 500 亿美元，到 2028 年管线会关闭或大幅缩小。\n- **Jason**（[54:32](https://www.youtube.com/watch?v=2v8b062QzTI&t=3272s)、[1:01:06](https://www.youtube.com/watch?v=2v8b062QzTI&t=3666s)、[1:06:08](https://www.youtube.com/watch?v=2v8b062QzTI&t=3968s)、[1:12:05](https://www.youtube.com/watch?v=2v8b062QzTI&t=4325s)）：以为 Hinojosa 会让项目建到 2028 年（她原话不支持）；数据中心可能搬到加拿大、墨西哥，美国会变成 token 净进口国；离岸数据中心会是未来两年的趋势；Friedberg 担心的极端情形只有约 1% 概率。\n- **Friedberg**（[1:02:37](https://www.youtube.com/watch?v=2v8b062QzTI&t=3757s)）：几乎不谈数据中心，担心的是立法限制 AI 本身的开发和使用，概率「远高于 10%」。\n\n推断（没有点名，只按前后论点一致性归属，不能当作确定）：\n- 最可能是 Sacks（[1:14:08](https://www.youtube.com/watch?v=2v8b062QzTI&t=4448s)–[1:17:37](https://www.youtube.com/watch?v=2v8b062QzTI&t=4657s)）：她没说在建项目受保护，在建项目未必拿齐每一张许可；许可齐全的项目 2027 年能完成。ERCOT 原文支持「在建也会被卡」。\n- 可能是 Jason（[1:17:37](https://www.youtube.com/watch?v=2v8b062QzTI&t=4657s)）：州政府更可能谈条件、榨取价值，而不是一刀切。\n- 可能是 Chamath（[1:10:33](https://www.youtube.com/watch?v=2v8b062QzTI&t=4233s)、[1:19:07](https://www.youtube.com/watch?v=2v8b062QzTI&t=4747s)）：供给会被卡得很紧，云厂受益、「租户」风险大；GPU 小时价格会大涨。\n\n无法确定：[57:40](https://www.youtube.com/watch?v=2v8b062QzTI&t=3460s) 的插话、[1:09:57](https://www.youtube.com/watch?v=2v8b062QzTI&t=4197s)「quid pro quo」、[1:15:34](https://www.youtube.com/watch?v=2v8b062QzTI&t=4534s) 的附和声。\n\n文字稿：https://podcasts.whipscribe.com/all-in-with-chamath-jason-sacks-friedberg/midterm-blood-bath-4t-ai-sell-off-data-center-freeze-whats-next-for-trump （无说话人标签）\n\n完整研究在 invest research/reflections/2026-11-09-dc-permits-midterms-research.md（不发布），本页「完整分析」文末 11/9 小节是同一结论。"
+    },
+    {
+      "ts": "2026-11-16T09:55:00-08:00",
+      "title_zh": "台股重挫拖累，新进操作区",
+      "text_zh": "台股录得史上第二大点数跌幅，券商归因于英伟达换帅风波可能招致更严出口管制、外资借期货结算减码；美商务部东南亚AI芯片许可制落地。公司层面无新利空，1月法说会资本开支与AI收入指引仍是检验点。",
+      "detail_md": "- 盘中低 372.5 跌破 B375，午盘约 376.6\n- 驱动：Taiex −6.03%（史上第二大点数跌幅），外资净卖 702 亿新台币；BIS 临时最终规则（印尼/马来/新加坡/泰国/巴西许可）\n- 二阶渠道：英伟达订单节奏与东南亚数据中心需求；11/17 英伟达数据中心指引是检查点"
+    }
+  ],
+  "notes": "Research batch A 2026-09-10; AB dual-track 2026-09-15: single=380；2026-11-09 A 370→350 / B 390→375（旧限建条件已触发，λ=0.6 主观压力权重）。",
+  "street_pt_low": 440.0,
+  "street_pt_high": 1000.0,
+  "street_pt_avg": 581.42,
+  "street_pt_source": "stockanalysis (S&P Global) sweep 2026-10-15；10/15 HIGH_OUTLIER $1000 再拒（币种/ADR 污染未核实）；10/15 Needham Buy $530→$560、Stifel $515→$520（带内）；10/18 独立研究机构 JLPascual（José Luis Pascual CFA，AI 辅助 DCF，TipRanks 共 18 次评级）由持有降至卖出 PT$262（8/2 持有、公允值 $390），理由为现价已贴现营收到 2029 年约三倍、资本开支再上台阶会打破约 2% FCF 收益率逻辑 → 街低 440→262（离群空头，非共识）；10/19 周检更正：JLPascual 为未受监管的个人独立研究、报告由大模型起草、公布的是「当日公允值」而非12个月目标，不进街带，街低恢复共识低 440，Sell $262 只留在 updates 作参考",
+  "last_change_pct": 0.63,
+  "last_chg_pct": 0.63,
+  "price_as_of": "2026-10-28T10:00:00-07:00",
+  "prev_close": 436.87,
+  "last_price_as_of": "2026-10-28T10:00:00-07:00",
+  "last_price_source": "Nasdaq premarket",
+  "last_price_ts": "2026-10-28T10:00:00-07:00",
+  "price_chg_pct": 0.63,
+  "price_source": "Yahoo chart meta TSM（previousClose 基准）",
+  "last_price_chg_pct": 0.63,
+  "price": 385.75,
+  "as_of": "2026-10-28T10:00:00-07:00",
+  "chg_pct": 0.63,
+  "day_change_pct": -6.34,
+  "previous_close": 398.73,
+  "quote_as_of": "2026-11-05T05:49:43-08:00",
+  "quote_source": "Nasdaq premarket",
+  "day_low": 436.84,
+  "day_high": 440.45,
+  "day_chg_pct": 0.63,
+  "updated_at": "2026-11-09T17:00:23-08:00",
+  "street_pt_as_of": "2026-10-19T08:15:00-07:00",
+  "day_change_basis": "day",
+  "day_change_price": 373.45,
+  "day_change_as_of": "2026-11-16T13:00:02-08:00",
+  "target_a": 350,
+  "target_b": 375,
+  "last_alerted_at": "2026-11-16T09:55:00-08:00",
+  "last_alert_price": 376.58,
+  "last_alert_kind": "new_le_B",
+  "last_alert_reason": "盘中跌破B375（低372.5），台股重挫+出口新规因子",
+  "last_alert_session": "us_2026-11-16",
+  "zone": "le_B",
+  "zone_reason": "盘中跌破B375",
+  "last_checked_at": "2026-11-16T09:55:00-08:00",
+  "last_checked_session": "us_mid",
+  "zone_as_of": "2026-11-16T09:55:00-08:00",
+  "archived_at": "2026-11-16T14:48:00-08:00"
+}

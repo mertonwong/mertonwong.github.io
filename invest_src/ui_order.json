@@ -1,0 +1,33 @@
+{
+  "tickers": [
+    "BTC",
+    "MSTR",
+    "XAU",
+    "NVDA",
+    "INTC",
+    "TSLA",
+    "GOOG",
+    "000660.KS",
+    "MSFT",
+    "SNPS",
+    "HOOD",
+    "ASML",
+    "AVGO",
+    "PLTR",
+    "APP",
+    "AMZN",
+    "NBIS",
+    "SPCX",
+    "HYPE",
+    "CRCL",
+    "BRK.B",
+    "META",
+    "NFLX",
+    "PDD",
+    "0700.HK",
+    "0883.HK",
+    "9992.HK",
+    "300750.SZ",
+    "600519.SS"
+  ]
+}

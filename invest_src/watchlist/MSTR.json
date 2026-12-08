@@ -1,0 +1,51 @@
+{
+  "ticker": "MSTR",
+  "name": "Strategy Inc",
+  "status": "watch",
+  "markets": [
+    "US"
+  ],
+  "asset_class": "equity",
+  "fair_value_band": null,
+  "last_price": 63.06,
+  "last_price_at": "2026-12-08T09:54:16-08:00",
+  "last_analysis_at": "2026-12-06T20:50:00-08:00",
+  "analysis_summary": "12/6 20:50 PT 按用户要求去掉全部提醒：卡片和详情只显示 mNAV、STRC 价格、STRC 股息率、IBKR 借券年费四个数字，由美股盯盘顺带刷新，不实时、不提醒。",
+  "thesis": "做空监控（不设 A/B 买入线）：空头逻辑是 mNAV 溢价压缩、STRC 低于面值使融资飞轮停摆、每年约 13.8 亿股息与利息靠 45 亿 USD 储备（约 3.3 年）支撑、之后被动卖币，叠加 1.4 倍放大的 BTC beta。失败路径是 BTC 反弹、STRC 回面值与利率下调、mNAV 重估到 1.3 以上、公司在 mNAV 小于 1 时回购。倾向短反弹、限定风险，不追投降。",
+  "latest_verdict": "这张卡是做空监控，不设买入价位，也不发提醒，只显示 mNAV、STRC 价格、股息率和借券年费四个数字。眼下股价相对每股净比特币价值仍有约 9% 溢价，做空成本很低，借券年费约 0.41%，空头持仓并不拥挤。真正的风险是比特币从极度超卖反弹或融资飞轮重启。",
+  "day_change_pct": -3.09,
+  "day_change_basis": "day",
+  "day_change_price": 63.06,
+  "street_pt_low": 59.0,
+  "street_pt_high": 435.0,
+  "street_pt_avg": 222.38,
+  "street_pt_source": "stockanalysis（S&P 共识，16 家）2026-12-04：低59/均222.38/中位211.5/高435；具名：Monness（Gustavo Gala）$59（12/4，TipRanks记卖出重申、Investing.com报为上调至中性，目标价一致）；Bernstein $350 买入（12/3–4 重申）；StoneX/Benchmark（Mark Palmer）$435（7/31，偏旧，为街高）；TD Cowen $260、BTIG $250、H.C. Wainwright $250、Citi $240、Maxim $215、Clear Street $209、Cantor $208、B. Riley 195→180（11/3）、Canaccord $179、Barclays $175、Mizuho $165。TipRanks 3个月均 $210.77。",
+  "updates": [
+    {
+      "ts": "2026-12-06T20:50:00-08:00",
+      "title_zh": "去掉全部提醒，卡片只留四个数字",
+      "text_zh": "按用户要求，MSTR 不再发任何提醒。卡片和详情只显示 mNAV、STRC 价格、STRC 股息率、IBKR 借券年费，由美股盯盘顺带更新。",
+      "detail_md": "- 脚本不再输出 ALERT_CANDIDATE，也不再保存 alert_state\n- 看板首页与详情面板只保留这四个数字，并标注刷新时间\n- 分析里原先的阈值改为观察参考，不作自动提醒规则",
+      "has_detail": true
+    },
+    {
+      "ts": "2026-12-06T20:45:00-08:00",
+      "title_zh": "改为做空监控，去掉 A/B 买入线",
+      "text_zh": "按用户意图把 MSTR 从做多改为做空监控。核心看 mNAV（strategy.com 口径 1.09 倍）、STRC 价格 92.5 与股息率 12%、空头持仓 2740 万股及借券费 0.41%，并设好提醒阈值与中止条件。",
+      "detail_md": "- 去掉 A/B 与买区提醒，卡片改显示 mNAV 与 STRC；`watch_mode=short_monitor`，method_scan 与看板均不再把它当买入目标\n- mNAV 口径：strategy.com 自 2026-07-23 起为「股价÷每股净 BTC 价值」，不是 EV 口径；自算 EV 口径 1.06x，市值÷BTC 总市值 0.70x\n- STRC：夜盘 $92.50（12/4 收盘 $87.14），股息率 12%，下次公告约 12/15–12/16\n- 空头：27.41M 股（11/13 结算，6.4% 总股本 / 6.8–7.6% 流通盘），借券费 0.41%，可借 ≥10M；含可转债套利对冲约 13–26%\n- 阈值与中止条件见 analysis/MSTR.md §8–9\n- 刷新：python3 /workspace/invest/scripts/mstr_short_metrics.py",
+      "has_detail": true
+    },
+    {
+      "ts": "2026-12-06T20:30:00-08:00",
+      "title_zh": "（已废弃）初始建档：长线 A45/B58",
+      "text_zh": "12/6 20:30 PT 的长线双轨建档，已被做空监控取代；NAV 表与情景保留在 analysis/MSTR.md。",
+      "detail_md": "- 持仓 852,500 BTC（均价 75,424），可转债 67.14 亿（首个回售 2027-09-15，10.1 亿），优先股 122.5 亿，票息+股息约 13.8 亿/年；USD Reserve 37.15 亿 + USD Cash 8.11 亿，约 3.28 年覆盖\n- 每股净资产（完全稀释 4.338 亿股）：BTC 4 万 $45.3 / 4.72 万 $59.5 / 5.2 万 $68.9 / 6 万 $84.6 / 7.6 万 $116.1（现货口径）；3 年口径各减约 $10.4\n- 情景：寒冬螺旋 25%（~$24）、量子冲击 10%（~$5）、区间修复 35%（~$74）、慢牛 20%（~$160）、再评级 10%（~$350）；概率加权约 $99，下行三情景约 $46\n- A $45 = 下行三情景加权；B $58 = 已实现价 5.2 万 × 1.0 mNAV（3 年口径）\n- 街：S&P 低 59 / 均 222.38 / 高 435；Monness $59（12/4）、Bernstein $350\n- 节点：12/7 周度 8-K、12/9 FOMC、12/11 Nasdaq-100 调整公布（12/21 生效）、12/31 优先股股息、2027-09-15 回售\n- 证伪：USD Reserve 低于 12 个月覆盖、超范围卖币、mNAV 连续 30 日 < 0.8 仍增发、STRC 利率 > 14% 或停派、引入 BTC 质押债务、BTC 椭圆曲线被实证攻破",
+      "has_detail": true
+    }
+  ],
+  "watch_mode": "short_monitor",
+  "target_a": null,
+  "target_b": null,
+  "target_buy": null,
+  "never_alert": true
+}

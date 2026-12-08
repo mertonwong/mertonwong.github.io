@@ -1,0 +1,379 @@
+{
+  "generated_at": "2026-12-08T12:53:24-08:00",
+  "stats": {
+    "latest_month": "2026-11",
+    "latest_added_t": 19.9,
+    "prior_month_added_t": 25.8,
+    "holdings_t": 2455.3,
+    "streak_months": 25,
+    "ytd_2026_t": 148.9,
+    "avg_ytd_t": 13.5,
+    "avg_last3_t": 22.9,
+    "avg_last6_t": 20.6,
+    "avg_last12_t": 12.5,
+    "sum_last12_t": 149.8,
+    "year_2025_t": 26.8,
+    "avg_2025_t": 2.2,
+    "run_2022_11_to_2024_04": {
+      "months": 18,
+      "total_t": 316.0,
+      "avg_t": 17.6
+    },
+    "pause_2024_05_to_2024_10": {
+      "months": 6,
+      "total_t": 0.0
+    },
+    "current_run_since_2024_11": {
+      "months": 25,
+      "total_t": 191.0,
+      "avg_t": 7.6
+    },
+    "record_month": {
+      "month": "2022-11",
+      "t": 32.0
+    },
+    "note": "2022-11 至 2024-04 为上一轮连续增持（18 个月）；2024-05 至 2024-10 暂停 6 个月；2024-11 恢复，至 2026-11 连续 25 个月。"
+  },
+  "monthly": [
+    {
+      "month": "2023-10",
+      "tonnes_added": 23.0,
+      "holdings_moz10k": null,
+      "holdings_t": null,
+      "source": "SAFE 持仓变化（Corgano 图表）"
+    },
+    {
+      "month": "2023-11",
+      "tonnes_added": 11.8,
+      "holdings_moz10k": null,
+      "holdings_t": null,
+      "source": "SAFE 持仓变化（Corgano 图表）"
+    },
+    {
+      "month": "2023-12",
+      "tonnes_added": 9.0,
+      "holdings_moz10k": null,
+      "holdings_t": null,
+      "source": "SAFE 持仓变化（Corgano 图表）"
+    },
+    {
+      "month": "2024-01",
+      "tonnes_added": 10.0,
+      "holdings_moz10k": null,
+      "holdings_t": null,
+      "source": "SAFE 持仓变化（Corgano 图表）"
+    },
+    {
+      "month": "2024-02",
+      "tonnes_added": 12.1,
+      "holdings_moz10k": null,
+      "holdings_t": null,
+      "source": "SAFE 持仓变化（Corgano 图表）"
+    },
+    {
+      "month": "2024-03",
+      "tonnes_added": 5.0,
+      "holdings_moz10k": null,
+      "holdings_t": null,
+      "source": "SAFE 持仓变化（Corgano 图表）"
+    },
+    {
+      "month": "2024-04",
+      "tonnes_added": 1.9,
+      "holdings_moz10k": null,
+      "holdings_t": null,
+      "source": "SAFE 持仓变化（Corgano 图表）"
+    },
+    {
+      "month": "2024-05",
+      "tonnes_added": 0.0,
+      "holdings_moz10k": null,
+      "holdings_t": null,
+      "source": "SAFE 持仓变化（Corgano 图表）"
+    },
+    {
+      "month": "2024-06",
+      "tonnes_added": 0.0,
+      "holdings_moz10k": null,
+      "holdings_t": null,
+      "source": "SAFE 持仓变化（Corgano 图表）"
+    },
+    {
+      "month": "2024-07",
+      "tonnes_added": 0.0,
+      "holdings_moz10k": null,
+      "holdings_t": null,
+      "source": "SAFE 持仓变化（Corgano 图表）"
+    },
+    {
+      "month": "2024-08",
+      "tonnes_added": 0.0,
+      "holdings_moz10k": null,
+      "holdings_t": null,
+      "source": "SAFE 持仓变化（Corgano 图表）"
+    },
+    {
+      "month": "2024-09",
+      "tonnes_added": 0.0,
+      "holdings_moz10k": null,
+      "holdings_t": null,
+      "source": "SAFE 持仓变化（Corgano 图表）"
+    },
+    {
+      "month": "2024-10",
+      "tonnes_added": 0.0,
+      "holdings_moz10k": 7280,
+      "holdings_t": 2264.3,
+      "source": "SAFE 持仓变化（Corgano 图表）"
+    },
+    {
+      "month": "2024-11",
+      "tonnes_added": 5.0,
+      "holdings_moz10k": 7296,
+      "holdings_t": 2269.3,
+      "source": "SAFE 持仓 7296万盎司 − 7280万盎司（TGD/Corgano 转录）"
+    },
+    {
+      "month": "2024-12",
+      "tonnes_added": 10.3,
+      "holdings_moz10k": 7329,
+      "holdings_t": 2279.6,
+      "source": "SAFE 持仓 7329万盎司 − 7296万盎司（TGD/Corgano 转录）"
+    },
+    {
+      "month": "2025-01",
+      "tonnes_added": 5.0,
+      "holdings_moz10k": 7345,
+      "holdings_t": 2284.6,
+      "source": "SAFE 持仓 7345万盎司 − 7329万盎司（TGD/Corgano 转录）"
+    },
+    {
+      "month": "2025-02",
+      "tonnes_added": 5.0,
+      "holdings_moz10k": 7361,
+      "holdings_t": 2289.5,
+      "source": "SAFE 持仓 7361万盎司 − 7345万盎司（TGD/Corgano 转录）"
+    },
+    {
+      "month": "2025-03",
+      "tonnes_added": 2.8,
+      "holdings_moz10k": 7370,
+      "holdings_t": 2292.3,
+      "source": "SAFE 持仓 7370万盎司 − 7361万盎司（TGD/Corgano 转录）"
+    },
+    {
+      "month": "2025-04",
+      "tonnes_added": 2.2,
+      "holdings_moz10k": 7377,
+      "holdings_t": 2294.5,
+      "source": "SAFE 持仓 7377万盎司 − 7370万盎司（TGD/Corgano 转录）"
+    },
+    {
+      "month": "2025-05",
+      "tonnes_added": 1.9,
+      "holdings_moz10k": 7383,
+      "holdings_t": 2296.4,
+      "source": "SAFE 持仓 7383万盎司 − 7377万盎司（TGD/Corgano 转录）"
+    },
+    {
+      "month": "2025-06",
+      "tonnes_added": 2.2,
+      "holdings_moz10k": 7390,
+      "holdings_t": 2298.5,
+      "source": "SAFE 持仓 7390万盎司 − 7383万盎司（TGD/Corgano 转录）"
+    },
+    {
+      "month": "2025-07",
+      "tonnes_added": 1.9,
+      "holdings_moz10k": 7396,
+      "holdings_t": 2300.4,
+      "source": "SAFE 持仓 7396万盎司 − 7390万盎司（TGD/Corgano 转录）"
+    },
+    {
+      "month": "2025-08",
+      "tonnes_added": 1.9,
+      "holdings_moz10k": 7402,
+      "holdings_t": 2302.3,
+      "source": "SAFE 持仓 7402万盎司 − 7396万盎司（TGD/Corgano 转录）"
+    },
+    {
+      "month": "2025-09",
+      "tonnes_added": 1.2,
+      "holdings_moz10k": 7406,
+      "holdings_t": 2303.5,
+      "source": "SAFE 持仓 7406万盎司 − 7402万盎司（TGD/Corgano 转录）"
+    },
+    {
+      "month": "2025-10",
+      "tonnes_added": 0.9,
+      "holdings_moz10k": 7409,
+      "holdings_t": 2304.5,
+      "source": "SAFE 持仓 7409万盎司 − 7406万盎司（TGD/Corgano 转录）"
+    },
+    {
+      "month": "2025-11",
+      "tonnes_added": 0.9,
+      "holdings_moz10k": 7412,
+      "holdings_t": 2305.4,
+      "source": "SAFE 持仓 7412万盎司 − 7409万盎司（TGD/Corgano 转录）"
+    },
+    {
+      "month": "2025-12",
+      "tonnes_added": 0.9,
+      "holdings_moz10k": 7415,
+      "holdings_t": 2306.3,
+      "source": "SAFE 持仓 7415万盎司 − 7412万盎司（TGD/Corgano 转录）"
+    },
+    {
+      "month": "2026-01",
+      "tonnes_added": 1.2,
+      "holdings_moz10k": 7419,
+      "holdings_t": 2307.6,
+      "source": "SAFE 持仓 7419万盎司 − 7415万盎司（TGD/Corgano 转录）"
+    },
+    {
+      "month": "2026-02",
+      "tonnes_added": 0.9,
+      "holdings_moz10k": 7422,
+      "holdings_t": 2308.5,
+      "source": "SAFE 持仓 7422万盎司 − 7419万盎司（TGD/Corgano 转录）"
+    },
+    {
+      "month": "2026-03",
+      "tonnes_added": 5.0,
+      "holdings_moz10k": 7438,
+      "holdings_t": 2313.5,
+      "source": "SAFE 持仓 7438万盎司 − 7422万盎司（TGD/Corgano 转录）"
+    },
+    {
+      "month": "2026-04",
+      "tonnes_added": 8.1,
+      "holdings_moz10k": 7464,
+      "holdings_t": 2321.6,
+      "source": "SAFE 持仓 7464万盎司 − 7438万盎司（TGD/Corgano 转录）"
+    },
+    {
+      "month": "2026-05",
+      "tonnes_added": 10.0,
+      "holdings_moz10k": 7496,
+      "holdings_t": 2331.5,
+      "source": "SAFE 持仓 7496万盎司 − 7464万盎司（TGD/Corgano 转录）"
+    },
+    {
+      "month": "2026-06",
+      "tonnes_added": 14.9,
+      "holdings_moz10k": 7544,
+      "holdings_t": 2346.4,
+      "source": "SAFE 持仓 7544万盎司 − 7496万盎司（TGD/Corgano 转录）"
+    },
+    {
+      "month": "2026-07",
+      "tonnes_added": 19.9,
+      "holdings_moz10k": 7608,
+      "holdings_t": 2366.4,
+      "source": "SAFE 持仓 7608万盎司 − 7544万盎司（TGD/Corgano 转录）"
+    },
+    {
+      "month": "2026-08",
+      "tonnes_added": 20.2,
+      "holdings_moz10k": 7673,
+      "holdings_t": 2386.6,
+      "source": "SAFE 持仓 7673万盎司 − 7608万盎司（TGD/Corgano 转录）"
+    },
+    {
+      "month": "2026-09",
+      "tonnes_added": 23.0,
+      "holdings_moz10k": 7747,
+      "holdings_t": 2409.6,
+      "source": "SAFE 持仓 7747万盎司 − 7673万盎司（TGD/Corgano 转录）"
+    },
+    {
+      "month": "2026-10",
+      "tonnes_added": 25.8,
+      "holdings_moz10k": 7830,
+      "holdings_t": 2435.4,
+      "source": "SAFE 持仓 7830万盎司 − 7747万盎司（TGD/Corgano 转录）"
+    },
+    {
+      "month": "2026-11",
+      "tonnes_added": 19.9,
+      "holdings_moz10k": 7894,
+      "holdings_t": 2455.3,
+      "source": "SAFE 持仓 7894万盎司 − 7830万盎司（TGD/Corgano 转录）"
+    }
+  ],
+  "peers_reported": {
+    "as_of": "2026-10 (WGC central bank statistics published 2026-12-03; next ~2027-01-05 for Nov)",
+    "source": "World Gold Council, Central bank gold statistics Oct 2026 (via MLQ.ai / IntelliNews 2026-12-06/07)",
+    "ytd_reported_t": {
+      "Poland": 140,
+      "China": 129,
+      "Uzbekistan": 63,
+      "Kazakhstan": 35,
+      "Czech Republic": 18,
+      "Jordan": 8,
+      "Malaysia": 7,
+      "Georgia": 4,
+      "Russia": -72,
+      "Turkey": -83
+    },
+    "oct_t": {
+      "China": 26,
+      "Poland": 17,
+      "Uzbekistan": 7,
+      "Czech Republic": 3,
+      "Georgia": 3,
+      "Russia": -9,
+      "Kazakhstan": -6,
+      "Turkey": -2
+    },
+    "q3_t": {
+      "China": 63,
+      "Poland": 40,
+      "Kazakhstan": 14,
+      "Uzbekistan": 14,
+      "Czech Republic": 5,
+      "Russia": -19
+    },
+    "poland_holdings_t": 690,
+    "poland_target": "NBP 700t 目标已达成（11/5）；行长 12/3 称拟提议 2027 年底达 1,000t（尚非董事会决议）",
+    "note": "按已披露口径，截至 10 月波兰 140t 仍高于中国 129t；中国单月最大（8、10 月），三季度也最大（63t 对 40t）。中国 11 月 +19.9t 使其截至 11 月累计 149t，波兰 11 月数据要等 WGC 1 月初统计，目前无法判定谁排第一。"
+  },
+  "unreported_estimates": {
+    "label": "估计值，不是披露数据",
+    "items": [
+      {
+        "who": "WGC / Metals Focus",
+        "what": "2026Q3 全球央行购金 321t，其中已披露 120t，约 63%（201t）为估算的未披露部分；该残差会被修订，如 7 月把 Q1 央行需求从 244t 下修到 57t（Kitco 2026-12-07）",
+        "date": "2026-11-03"
+      },
+      {
+        "who": "Goldman Sachs nowcast",
+        "what": "中国 5 月经伦敦场外市场买入 48t 以上，对比 PBoC 披露 10t；7 月约 35t，对比披露约 20t；全球央行 3 个月季调购金 91t/月（7 月），2022 年前均值 17t/月",
+        "date": "2026-07/09"
+      },
+      {
+        "who": "Goldman Sachs 乘数",
+        "what": "对中国年内披露量取保守 2 倍，推算上半年实际约 80t 对披露 40t",
+        "date": "2026-06"
+      },
+      {
+        "who": "瑞士海关（经 OunceDesk 转引，二手）",
+        "what": "近 12 个月瑞士对华出口黄金 524t；英国 2025 年对华出口 375 亿美元中贵金属占 203 亿美元",
+        "date": "2026-08"
+      },
+      {
+        "who": "Jan Nieuwenhuijs（经 OunceDesk 转引，二手）",
+        "what": "推算中国实际持有约 5,400t（2025 年底）对披露约 2,306t；其把约 80% 的全球未披露买盘归于中国，方法最弱处",
+        "date": "2026-08"
+      },
+      {
+        "who": "各行区间（经 OunceDesk 转引，二手）",
+        "what": "实际购金为披露的 2 到 10 倍，上端属推测",
+        "date": "2026-08"
+      }
+    ],
+    "caveat": "货币黄金在央行之间转移不进入贸易统计，海关数字只是下限的间接证据；以上都不能证明每一笔都是 PBoC。"
+  },
+  "source": "SAFE 官方储备资产（每月 7 日前后发布上月末）；经 t-goldream.com / goldprice.corgano.com 转录"
+}

@@ -1,0 +1,116 @@
+{
+  "ticker": "BRK.B",
+  "name": "Berkshire Hathaway B",
+  "markets": [
+    "US"
+  ],
+  "asset_class": "equity",
+  "currency": "USD",
+  "status": "watch",
+  "target_a": 470.0,
+  "target_b": 500.0,
+  "target_buy": 500.0,
+  "fair_value_band": {
+    "low": 465,
+    "high": 560
+  },
+  "thesis": "保险浮存+实业+现金弹药的质量复合体；Abel 上任后开始部署现金（回购、Taylor Morrison、增持权益）。用浅折扣买配置文化延续，不追近高，不把现金再投资叙事当已兑现高 ROE。",
+  "key_risks": [
+    "并购买贵或住房周期",
+    "P&C 承保恶化",
+    "权益组合回撤",
+    "再投资回报不及浮存成本",
+    "治理风格偏离纪律"
+  ],
+  "competitors": [],
+  "last_price": 577.37,
+  "last_price_at": "2026-12-08T13:00:02-08:00",
+  "last_analysis_at": "2026-12-02T05:50:00-08:00",
+  "analysis_summary": "08:37 PT：主席交棒落地（Howard/Abel）；维持等浅回撤 A$470/B$500。",
+  "latest_verdict": "巴菲特 12/1 去世，但 Abel 年初已接手资本配置、Howard Buffett 任董事长，经营与治理没有断层。真正的新变量是他约 18.2 万股 A 股转为 B 股后由家族基金会在 12–15 年内陆续卖出，年均供给有限，公司已表态低于内在价值时愿回购大宗。三季度回购约 96 亿美元仍是内在价值下沿的信号，质量复合体逻辑不变。",
+  "updates": [
+    {
+      "ts": "2026-12-02T05:50:00-08:00",
+      "title_zh": "巴菲特去世，交棒早已完成",
+      "text_zh": "巴菲特 12/1 去世，享年 96 岁；Abel 任 CEO 近一年、董事会已换届，市场反应远小于 2025 年宣布卸任时。遗产股票分多年由基金会出售，伯克希尔可回购吸收，情景概率不变。",
+      "detail_md": "- 伯克希尔 12/1 公告：Chairman Emeritus 巴菲特去世；董事长 Howard Buffett 声明公司「in excellent hands」\n- 持股：11/16 赠予后约 182,140 股 A + 1,162 股 B（约 30% 投票权、13.7% 经济权益，按 3 月 proxy），将转给四家家族基金会，A 转 B 比例 1:1500\n- 巴菲特 2020 年称全部股票进入市场需 12–15 年；Abel 股东信称低于内在价值时回购，可考虑从大股东手中买大宗\n- 盘前约 570（−0.6%），盘后 12/1 低约 567.5\n- 判断：关键人事件已在 2025-05 与 2026-09 两次交棒中消化；新增的是长期供给与「巴菲特溢价」消退，后者本就不在 base；详见 analysis/BRK.B.md 2026-12-02 节",
+      "has_detail": true
+    },
+    {
+      "ts": "2026-11-20T05:45:00-08:00",
+      "title_zh": "Argus 下调至持有",
+      "text_zh": "Argus 以估值为由把伯克希尔从买入下调到持有，称股价约为其 2027 年经营盈利的 25 倍；属估值判断。",
+      "detail_md": "- CNBC 11/20 分析师要点：Argus Buy→Hold，目标价未披露。",
+      "has_detail": true
+    },
+    {
+      "ts": "2026-11-09T06:05:00-08:00",
+      "title_zh": "Q3 财报：回购翻倍、承保下滑",
+      "text_zh": "运营盈利−5.8%、承保−43%，BNSF/BHE/实业增长；Q3回购约96亿、10月再约20亿；情景权重不变。",
+      "detail_md": "## 节点重估 · 2026-11-09 ~06:05 PT（Q3 财报，11/7 发布）\n- **数字（10-Q/新闻稿）**：运营盈利 **$127.05 亿**（同比 −5.8%）；保险承保 $13.52 亿（−43%）、保险投资收益 $27.34 亿（−14%）；BNSF $17.29 亿（+19%）、BHE $16.12 亿（+8%）、制造服务零售 $40.42 亿（+12%）。Q3 回购约 **$96 亿**（Q2 约 $45 亿的两倍多），10 月再回购约 $20 亿，年内累计约 $144 亿；现金及国债 9/30 约 **$3774 亿**（剔除铁路/能源与国债应付后约 $3523 亿，环比 −1.9%）。\n- **检查点作答**：(1) 现金：仍在缓慢投放，回购成为主要出口；(2) 承保：同比大降，主要是 GEICO 与再保利润回落、软周期迹象，属已证实的负面，但幅度在保险周期常态内；(3) BNSF/BHE：均增长，实业质量好于预期；(4) 回购：Abel 在约 $480–520 区间明显加码，说明管理层认定内在价值高于该区间。\n- **情景**：A（Abel 稳健配置）50% 不变；B（聪明并购）20% 不变；C（买贵/承保恶化）20% 不变——承保回落被实业增长与回购对冲；D 10% 不变。\n- **估值**：运营盈利年化约 $500 亿上下、承保下行使下一年利润偏平；回购价位为内在价值提供下沿参考，与 A **$470** / B **$500** 一致，**维持**（理由：负面的承保回落已在 C 情景权重内，回购价位反证 A 不需上调或下调）。\n- **下一检查点**：Q4（2027-02 末）承保综合成本率、2027 回购节奏、Taylor Morrison 交割后住房敏感度。",
+      "has_detail": true
+    },
+    {
+      "ts": "2026-09-30T12:12:00-07:00",
+      "title_zh": "现价触及操作轨 B500",
+      "text_zh": "LIVE ~$499.44 ≤B500（A470）；交棒后首次落入操作买点，thesis 未变。",
+      "detail_md": "- LIVE ~**$499.44**（日约 **-0.58%**）≤操作轨 B**500**（价值轨 A**470**）\n- 较午前 ~$501 刚穿 B；无新催化剂，属质量仓浅回撤纪律触发\n- 街带与 A/B 不动",
+      "has_detail": true
+    },
+    {
+      "ts": "2026-09-18T08:37:46-07:00",
+      "title_zh": "Buffett 卸任主席 · Howard 接任 / Abel 仍 CEO",
+      "text_zh": "公司公告：Warren Buffett 即日起卸任董事会主席改任主席 emeritus 并留任董事；Howard G. Buffett 当选主席；Greg Abel 续任 CEO。判断：治理交棒预期内落地，不改变「等浅回撤」纪律与 A/B。",
+      "detail_md": "## BRK.B · 主席交接 · 2026-09-18 ~08:37 PT\n\n- **公告**：Warren E. Buffett → Chairman Emeritus（仍董事）；**Howard G. Buffett** 当选 Chairman；**Greg Abel** 续任 CEO。\n- **股价**：约 **$507.7**（仍略高于操作轨 B**$500**）。\n- **判断**：文化与浮存金护城河未变；近端主裁判仍是 Abel 的现金部署/回购/并购回报，而非头衔更名。\n- **轨道**：维持 A**$470**/B**$500**。",
+      "has_detail": true
+    },
+    {
+      "ts": "2026-09-15T18:30:00-07:00",
+      "title_zh": "深分析：Abel配置检验·SOTP·承保周期",
+      "text_zh": "重写分析。现金开始工作是中期主线；买贵与承保是证伪点。维持双轨。",
+      "detail_md": "## BRK.B 深分析更新 · 2026-09-15 PT\n\n补齐护城河、Abel 部署日历、形态概率、SOTP 估值思路。\n\n**判断**：从「现金堆消极」转为「配置执行检验」；仍不追近高。\n\n**双轨**：维持 A$470 / B$500。",
+      "has_detail": true
+    },
+    {
+      "ts": "2026-09-15T14:05:00-07:00",
+      "title_zh": "初始建档 · 双轨 A/B",
+      "text_zh": "建档：A$470（价值）/ B$500（操作=target_buy）；公允带$465–$560。",
+      "detail_md": "## 双轨目标 A/B · 2026-09-15\n\n### 锚点\n- 现价约 **$516.76**（Yahoo/stockanalysis 收盘 2026-09-15）\n- 52周约 **$464–$538**（Yahoo 1y）\n- 街目标：均 **$547.67**、低 **$510**、高 **$604**（stockanalysis，4 家；UBS $604 / DBS $540）\n- MarketWatch 旁证均目标约 **$541**、CY EPS 估计约 **$22**（B 股口径需注意 A/B 换算）\n\n### A · 价值\n- 近 52 周低、对质量仓要求的账面/常态折扣耐心区 → **target_a = $470**\n\n### B · 操作\n- 贴近街低 $510 下方的浅回调操作带 → **target_b = $500**（= target_buy）\n\n### 公允带\n**$465–$560**",
+      "has_detail": true
+    }
+  ],
+  "notes": "Onboard 2026-09-15; Dual-track A=470 B=500; Yahoo symbol BRK-B; deep-analysis 2026-09-15 PT",
+  "street_pt_low": 510.0,
+  "street_pt_high": 628.0,
+  "street_pt_avg": 564.67,
+  "street_pt_source": "stockanalysis (S&P Global) sweep 2026-11-16",
+  "last_change_pct": 0.2,
+  "last_chg_pct": 0.2,
+  "price_as_of": "2026-10-28T10:00:00-07:00",
+  "prev_close": 542.99,
+  "last_price_as_of": "2026-10-28T10:00:00-07:00",
+  "last_price_source": "Yahoo chart meta 2026-10-28 盘中（09:59 PT）",
+  "last_price_ts": "2026-10-28T10:00:00-07:00",
+  "price_chg_pct": 0.2,
+  "price_source": "Yahoo chart meta BRK-B（previousClose 基准）",
+  "last_price_chg_pct": 0.2,
+  "last_alerted_at": "2026-10-01T12:08:00-07:00",
+  "last_alert_price": 498.72,
+  "last_alert_session": "美股常规盘 OPEN",
+  "last_alert_reason": "REALERT 窗口满~2h 仍≤目标",
+  "price": 544.09,
+  "last_alert_kind": "price_buy_zone_realert",
+  "as_of": "2026-10-28T10:00:00-07:00",
+  "chg_pct": 0.2,
+  "day_change_pct": 0.19,
+  "previous_close": 576.28,
+  "quote_as_of": "2026-10-28T10:00:00-07:00",
+  "quote_source": "Yahoo chart meta 2026-10-28 盘中（09:59 PT）",
+  "day_low": 539.228,
+  "day_high": 544.925,
+  "day_chg_pct": 0.2,
+  "updated_at": "2026-10-28T06:50:00-07:00",
+  "day_change_basis": "day",
+  "day_change_price": 577.37,
+  "day_change_as_of": "2026-12-08T13:00:02-08:00"
+}

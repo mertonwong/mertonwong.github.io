@@ -1,0 +1,47 @@
+{
+  "asof": "20261124",
+  "generated": "2026-11-25 21:30",
+  "unit": "trillion KRW unless noted (percent for ratios)",
+  "leverage_thermometer": {
+    "value": 60.87,
+    "weighted": 60.87,
+    "unit": "percent",
+    "anchor": "20240102",
+    "asof": "20261124",
+    "note": "(margin balance + leveraged-ETF cumulative net creation @cost) / investor deposits"
+  },
+  "r2_financing_ratio": {
+    "value": 31.54,
+    "pct_rank_10y": 22.9,
+    "unit": "percent",
+    "note": "credit margin balance / investor deposits (KOFIA daily)"
+  },
+  "forced_liquidation": {
+    "misu_bn_krw": 0.966,
+    "liq_5d_bn_krw": 141,
+    "pct_rank": 68
+  },
+  "indices": {
+    "kospi": 5006.03,
+    "spx": 7201.09
+  },
+  "alert": {
+    "level": "critical",
+    "metric": "leverage_thermometer",
+    "value": 60.87,
+    "thresholds": {
+      "warning": 40,
+      "critical": 45
+    },
+    "message": "KR杠杆温度计 60.9% — 高位报警(>45) · ETF修正Δ+29.3pp"
+  },
+  "freshness": {
+    "stale_days": 1,
+    "updates": "3x/day Beijing time (UTC+8): ~09:40 / ~14:16 / ~21:30 (generated is Beijing time)",
+    "daily_full_refresh_beijing": "14:16",
+    "recommended_poll": "once/day after 14:20 Beijing (06:20 UTC) — that run carries the day's fullest data incl. latest T+2 credit"
+  },
+  "source": "KOFIA FreeSIS + KSD SEIBro + Naver Finance (official daily statistics)",
+  "docs": "https://kimpremium.com/api",
+  "disclaimer": "Research visualization of public market statistics. Not investment advice."
+}

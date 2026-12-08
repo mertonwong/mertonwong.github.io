@@ -1,0 +1,88 @@
+{
+  "ticker": "ALAB",
+  "name": "Astera Labs",
+  "markets": [
+    "US"
+  ],
+  "asset_class": "equity",
+  "currency": "USD",
+  "status": "watch",
+  "target_a": 175,
+  "target_b": 220,
+  "target_buy": 220,
+  "fair_value_band": {
+    "low": 165,
+    "high": 400
+  },
+  "thesis": "主动出手：AI机架互联（Aries/Scorpio）兑现强，但fwd倍数与客户集中极高。中周期压缩定价值轨，高β回撤定操作轨；拒街均；未确认架构传闻不作base。",
+  "key_risks": [
+    "超大规模客户集中 / AI capex节奏",
+    "AVGO捆绑与MRVL/CRDO份额侵蚀",
+    "高fwd PE与β~3.8的倍数压缩",
+    "Scorpio量产/良率与产品线切换执行",
+    "标准演进（PCIe7/UALink/CXL）与NVLink自研替代"
+  ],
+  "competitors": [
+    "AVGO",
+    "MRVL",
+    "CRDO",
+    "MCHP"
+  ],
+  "last_price": 286.69,
+  "last_price_at": "2026-10-27T13:30:00-07:00",
+  "last_analysis_at": "2026-09-15T18:17:51-07:00",
+  "analysis_summary": "深写：Scorpio情景+竞争日历；维持A175/B220。",
+  "latest_verdict": "Scorpio 量产与指引仍显示产品力在兑现，但超大规模客户集中与同业替代压力未消，高增长已被贵价充分计价。Northland 今日以估值为由降至观望、不给目标价，与我们拒街均、等回撤的姿态同向；未确认架构传闻仍不作 base。",
+  "updates": [
+    {
+      "ts": "2026-10-09T08:31:43-07:00",
+      "title_zh": "Northland 降至观望：估值偏贵、无目标价",
+      "text_zh": "Northland Gus Richard 今日将 ALAB 由 Outperform 下调至 Market Perform，未给目标价，理由是估值；虽预期 Scorpio-X 放量后盈利上修、2028 年约 5 美元 EPS「可达成但非稳赢」。与我们拒街均、等回撤的观望姿态同向，不改 A175/B220。",
+      "detail_md": "## Northland 下调 · 2026-10-09 PT\n\n**来源**：TipRanks/TheFly、Investing.com、StreetInsider — Gus Richard，Outperform→Market Perform，**无 PT**。\n\n**标签**：confirmed 评级动作；论点为估值（非产品证伪）。\n\n**街带**：无新离群 PT → `street_pt_*` 数字不改（仍 190–500）。\n\n**不改** A$175 / B$220。现价 ≫ B → 不提醒。\n"
+    },
+    {
+      "ts": "2026-09-15T18:17:51-07:00",
+      "title_zh": "深分析重写：机架互联情景",
+      "text_zh": "补概率形态与竞争/标准日历；目标维持。",
+      "detail_md": "## 深分析 · 2026-09-15\nSemiAnalysis传闻仍未确认。Q3指引强。A/B维持，拒街均。\n"
+    },
+    {
+      "ts": "2026-09-15T15:34:00-07:00",
+      "title_zh": "SemiAnalysis传闻：Anthropic专属Triggerfish或弃OCS改电交换/Scorpio-X",
+      "text_zh": "9/13 SemiAnalysis行业闲聊：Anthropic或要求Google为其专属TPUv9i Triggerfish砍掉Boardfly+OCS，改全电ICI；交换机侧传言用ALAB Scorpio-X升级版(~320-radix/336G)。未官方确认；不调目标。",
+      "detail_md": "## SemiAnalysis 传闻（2026-09-13）· 核实 2026-09-15\n\n**来源**：@SemiAnalysis_ 推文串（行业 chatter），非 Anthropic/Google/Astera 官方。\n\n**要点**\n1. Google 下一代 TPUv9i 代号 **Triggerfish**（传 MediaTek 代工）。\n2. Anthropic 或要求其**专属 SKU** 放弃 **Boardfly + OCS（光电路交换）**，改 **全电交换 ICI**。\n3. 交换机侧传言：更新版 **ALAB Scorpio-X**（约 **320-radix**、**336G SerDes**；亦可多厂商制造）。\n4. 拓扑臆测：1-tier flattened；最大约 **1280** 互联 TPU；动机含腾出 die 面积、与 Trainium/GPU 网络统一。\n\n**对立面**：IEEE Micro / Google 公开材料仍强调 OCS 是 TPU 独有核心能力（可用性、切片、分批上线）。\n\n**对本票**：偏利叙事/期权催化剂；**不改** A$175 / B$220。现价仍高于 B。\n"
+    },
+    {
+      "ts": "2026-09-15T15:26:00-07:00",
+      "title_zh": "建档：双轨A175/B220",
+      "text_zh": "建档双轨：A$175（中周期压缩）/B$220（高β回撤操作）；街侧190–500均~390；现价高于B无alert。",
+      "detail_md": "## 双轨目标 A/B · 建档 2026-09-15\n\n**现价** ~$252.54（stockanalysis 收盘 2026-09-15；盘后 ~$254.54）  \n**规则**：A=价值投资耐心买点（中周期/常态化倍数）；B=周期回撤/动量/街侧操作买点（通常≥A）；`target_buy`=B。\n\n### 业务锚（有来源）\n- **定位**：机架级 AI 互联 — Aries PCIe/CXL 智能重定时器、Scorpio AI fabric 交换机、Taurus Ethernet/UALink 信号调理、Leo CXL 内存控制器 + COSMOS 软件（公司官网/Q2 稿）。\n- **Q2 FY2026**（截至 2026-06-30，公司 2026-08-04 稿）：营收 **$3.924亿**（环比+27%、同比+104%）；GAAP 毛利率 73.3% / 非GAAP 73.7%；非GAAP 稀释 EPS **$0.80**；GAAP 稀释 EPS **$0.83**。PCIe 6 产品（Scorpio+Aries）占比 **>50%**。\n- **指引**：Q3 营收 **$5.40–5.60亿**（中值环比约+40%），非GAAP EPS **$1.16–1.21**；Scorpio X 320-lane 进入量产，管理层称 Q3 将成最大产品线。\n- **共识**（stockanalysis / S&P，约 21–26 家）：FY26E 营收约 **$19.1亿**（+~124%）、非GAAP EPS 约 **$4.03**；FY27E EPS 约 **$6.39**。现价对 FY26E ~**63×**、对 FY27E ~**40×**；市值约 **$438亿**（约 1.735亿股）。\n\n### 街侧（stockanalysis 2026-09-15；S&P Global 26 家）\n| | USD |\n|--|--:|\n| 低 | **190** |\n| 均 | **389.95** |\n| 中位 | **425** |\n| 高 | **500** |\n\n交叉：MarketBeat（21 家，含更旧目标）均约 **$348**、低 **$153**、高 **$500** — 建档以 **stockanalysis** 为主锚。近例：RBC $500、Evercore $452、Jefferies $450、Needham $425、Susquehanna 维持 $310（Hold）。\n\n### A — 价值 → **$175**\n- 不按 ~40× FY27 / ~63× FY26 峰值成长溢价买。\n- 取 **~43×** FY26E $4.03 ≈ $175；约 **~27×** FY27E $6.39；约 **~16×** FY26E 销售。\n- 贴近街低上方、要求再压缩一档倍数的耐心线。\n- **A = $175**。\n\n### B — 周期/操作 → **$220**\n- 1Y 高约 **$499.48** → 现价已约 **−49%**；再回撤约 **13%** 至 **$220** 作第一枪操作带。\n- 对应约 **~55×** FY26 / **~34×** FY27 — 仍贵于价值轨，但相对街均 $390 有安全边际、契合高β（~3.8）波动买点。\n- **拒用街均作买点**；街低 $190 留作更深加仓参照（靠近 A）。\n- **B = $220** = `target_buy`。\n\n### 公允带\n**$165–$400**（低=价值压缩区；高≈街均/成长情景上沿）。\n\n**结论**：`target_a`=$175 · `target_b`=$220 · `target_buy`=$220 · band $165–$400。现价 **>$220** → 建档不触发 onboard alert。\n"
+    }
+  ],
+  "notes": "Onboard 2026-09-15: dual A=175 value / B=220 cycle-operative; target_buy=B; street stockanalysis 190/389.95/500",
+  "street_pt_low": 190,
+  "street_pt_high": 500,
+  "street_pt_avg": 389.95,
+  "street_pt_source": "stockanalysis 2026-09-15（190/390/500）；Northland Gus Richard 10/9 由 Outperform 降至 Market Perform，无目标价（估值偏贵，Scorpio-X 上修非稳赢）",
+  "last_change_pct": 10.47,
+  "last_chg_pct": 10.47,
+  "price_as_of": "2026-10-27T13:30:00-07:00",
+  "prev_close": 259.51,
+  "last_price_as_of": "2026-10-27T13:30:00-07:00",
+  "last_price_source": "Yahoo chart meta 2026-10-27 美股收盘 16:00 ET（盘后另注）",
+  "last_price_ts": "2026-10-27T13:30:00-07:00",
+  "price_chg_pct": 10.47,
+  "price_source": "Yahoo chart meta 2026-10-27 美股收盘 16:00 ET（盘后另注）",
+  "last_price_chg_pct": 10.47,
+  "price": 286.69,
+  "as_of": "2026-10-27T13:30:00-07:00",
+  "chg_pct": 10.47,
+  "day_change_pct": 10.47,
+  "previous_close": 259.51,
+  "quote_as_of": "2026-10-27T13:30:00-07:00",
+  "quote_source": "Yahoo chart meta 2026-10-27 美股收盘 16:00 ET（盘后另注）",
+  "day_low": 262.0,
+  "day_high": 288.3,
+  "day_chg_pct": 10.47,
+  "updated_at": "2026-10-27T13:30:00-07:00"
+}

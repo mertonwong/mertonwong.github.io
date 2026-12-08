@@ -1,0 +1,273 @@
+{
+  "generated_at": "2026-12-08T13:40:45-08:00",
+  "prices": {
+    "MSTR": {
+      "price": 64.16,
+      "as_of_text": "Dec 8, 2026 4:40 PM ET",
+      "close": 64.385,
+      "close_as_of_text": "prior close",
+      "prev_close": null,
+      "chg_pct": -0.35,
+      "session": "Global Trading Session",
+      "source": "Nasdaq.com real-time quote MSTR"
+    },
+    "STRC": {
+      "price": 89.69,
+      "as_of_text": "Dec 8, 2026 4:40 PM ET",
+      "close": 89.56,
+      "close_as_of_text": "prior close",
+      "prev_close": null,
+      "chg_pct": 0.15,
+      "session": "Global Trading Session",
+      "source": "Nasdaq.com real-time quote STRC"
+    },
+    "STRF": {
+      "price": 88.25,
+      "as_of_text": "Dec 8, 2026 4:40 PM ET",
+      "close": null,
+      "close_as_of_text": "prior close",
+      "prev_close": null,
+      "chg_pct": null,
+      "session": "Global Trading Session",
+      "source": "Nasdaq.com real-time quote STRF"
+    },
+    "STRK": {
+      "price": 53.2,
+      "as_of_text": "Dec 8, 2026 4:40 PM ET",
+      "close": 53.32,
+      "close_as_of_text": "prior close",
+      "prev_close": null,
+      "chg_pct": -0.23,
+      "session": "Global Trading Session",
+      "source": "Nasdaq.com real-time quote STRK"
+    },
+    "STRD": {
+      "price": 57.2,
+      "as_of_text": "Dec 8, 2026 4:40 PM ET",
+      "close": null,
+      "close_as_of_text": "prior close",
+      "prev_close": null,
+      "chg_pct": null,
+      "session": "Global Trading Session",
+      "source": "Nasdaq.com real-time quote STRD"
+    }
+  },
+  "btc": {
+    "price": 47395.0,
+    "as_of": "2026-12-08T13:40:45-08:00",
+    "source": "CoinGecko"
+  },
+  "holdings": {
+    "btc": 853000,
+    "prev_week_btc": 852500,
+    "usd_reserve_musd": 3700.0,
+    "usd_cash_musd": 813.5,
+    "pref_musd": 11947.7,
+    "debt_musd": 6714.0,
+    "fdso_m": 438.171,
+    "latest_8k": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526488929/mstr-20261207.htm",
+    "period_end": "December 6, 2026",
+    "weekly_since_base": [
+      {
+        "filed": "2026-12-07",
+        "doc": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526488929/mstr-20261207.htm",
+        "period_end": "December 6, 2026",
+        "btc": 853000,
+        "usd_reserve_musd": 3700.0,
+        "usd_cash_musd": 813.5,
+        "mstr_atm_shares": 4371371,
+        "pref_delta_musd": -303.3
+      }
+    ],
+    "base": {
+      "as_of": "2026-11-29",
+      "btc": 852500,
+      "usd_reserve_musd": 3715.0,
+      "usd_cash_musd": 810.6,
+      "debt_musd": 6714.0,
+      "pref_musd": 12251.0,
+      "fdso_m": 433.8,
+      "source": "strategy.com/debt + MSTR Investor Briefing 2026-11-29 + 8-K 2026-11-30"
+    }
+  },
+  "mnav": {
+    "btc_price": 47395.0,
+    "mstr_price": 64.16,
+    "mstr_price_as_of": "Dec 8, 2026 4:40 PM ET",
+    "btc_price_as_of": "2026-12-08T13:40:45-08:00",
+    "mstr_session": "Global Trading Session",
+    "mstr_close": 64.385,
+    "net_btc_per_share": 59.98,
+    "btc_nav_per_share_gross": 92.27,
+    "strategy_def": 1.07,
+    "strategy_def_at_close_px": 1.074,
+    "ev_based": 1.045,
+    "simple_mcap_over_btc_nav": 0.695,
+    "diluted_mcap_musd": 28113,
+    "btc_value_musd": 40428,
+    "inputs": {
+      "btc": 853000,
+      "usd_assets_musd": 4513.5,
+      "debt_musd": 6714.0,
+      "pref_musd": 11947.7,
+      "fdso_m": 438.171
+    },
+    "note": "strategy_def = price / Net BTC per share (strategy.com definition since 2026-07-23, NOT EV-based). ev_based and simple are our own cross-checks. Stock price may be older than the BTC price (weekend / after close): see the two as_of fields.",
+    "strategy_com_published_ref": {
+      "value": 1.03,
+      "as_of": "2026-12-04 16:00 ET close (extended 1.06x)",
+      "source": "strategy.com/btc (read manually 2026-12-06)"
+    }
+  },
+  "strc": {
+    "price": 89.69,
+    "par": 100.0,
+    "as_of": "Dec 8, 2026 4:40 PM ET",
+    "close": 89.56,
+    "close_as_of": "prior close",
+    "discount_to_par_pct": -10.31,
+    "chg_pct": 0.15,
+    "rate_pct": 12.0,
+    "rate_record_period": "December 1, 2026 – December 31, 2026",
+    "rate_announced_filed": "2026-11-16",
+    "rate_action": "maintain",
+    "current_yield_pct": 13.38,
+    "rate_source": "EDGAR 8-K (dividend rate per annum on STRC Stock)",
+    "next_rate_announcement_est": "约 12/15–12/16（上期为 2026-11-16 8-K；公司网站 strategy.com/strc 同步更新，Saylor 在 X 公布）",
+    "strategy_com_ref": {
+      "price": 87.06,
+      "effective_yield_pct": 13.78,
+      "notional_musd": 7315.2,
+      "rate_pct": 12.0,
+      "as_of": "2026-12-04 16:00 ET close",
+      "source": "strategy.com/strc (read manually 2026-12-06)"
+    }
+  },
+  "short": {
+    "si_latest": {
+      "settle": "2026-11-13",
+      "shares": 27408676,
+      "avg_vol": 16229696,
+      "dtc": 1.69
+    },
+    "si_prev": {
+      "settle": "2026-10-30",
+      "shares": 26819445,
+      "avg_vol": 18739528,
+      "dtc": 1.43
+    },
+    "si_history": [
+      {
+        "settle": "2026-11-13",
+        "shares": 27408676,
+        "avg_vol": 16229696,
+        "dtc": 1.69
+      },
+      {
+        "settle": "2026-10-30",
+        "shares": 26819445,
+        "avg_vol": 18739528,
+        "dtc": 1.43
+      },
+      {
+        "settle": "2026-10-15",
+        "shares": 29100241,
+        "avg_vol": 19010152,
+        "dtc": 1.53
+      },
+      {
+        "settle": "2026-09-30",
+        "shares": 29376814,
+        "avg_vol": 23816526,
+        "dtc": 1.23
+      },
+      {
+        "settle": "2026-09-15",
+        "shares": 30741182,
+        "avg_vol": 21661051,
+        "dtc": 1.42
+      },
+      {
+        "settle": "2026-08-31",
+        "shares": 32622124,
+        "avg_vol": 32853234,
+        "dtc": 1.0
+      },
+      {
+        "settle": "2026-08-14",
+        "shares": 31879835,
+        "avg_vol": 15527303,
+        "dtc": 2.05
+      },
+      {
+        "settle": "2026-07-31",
+        "shares": 32480941,
+        "avg_vol": 15066603,
+        "dtc": 2.16
+      }
+    ],
+    "si_change_vs_prev_pct": 2.2,
+    "si_peak_12m": {
+      "settle": "2026-06-30",
+      "shares": 42776693,
+      "avg_vol": 32519811,
+      "dtc": 1.32
+    },
+    "si_source": "Nasdaq official short interest (api.nasdaq.com), bi-monthly",
+    "next_reports": [
+      {
+        "settle": "2026-11-30",
+        "publish_est": "2026-12-09"
+      },
+      {
+        "settle": "2026-12-15",
+        "publish_est": "2026-12-24"
+      },
+      {
+        "settle": "2026-12-31",
+        "publish_est": "2027-01-11"
+      }
+    ],
+    "float_refs": [
+      {
+        "name": "ChartExchange float 401.6M (2026-11-13)",
+        "float_m": 401.61
+      },
+      {
+        "name": "Signal8 float 361.6M",
+        "float_m": 361.63
+      }
+    ],
+    "si_pct_float_range": [
+      6.82,
+      7.58
+    ],
+    "si_pct_shares_out": 6.44,
+    "borrow": {
+      "as_of_est": "2026-12-08 04:29:13 PM EST",
+      "shares_available": 10000000,
+      "fee_pct": 0.41,
+      "rebate_pct": 3.47,
+      "fee_max_30_changes": 0.41,
+      "source": "Interactive Brokers stock-loan file via ChartExchange (single lender; availability is capped at 10M in the feed)"
+    },
+    "finra_short_volume": [
+      {
+        "date": "2026-12-07",
+        "short_vol_ratio_pct": 28.2
+      },
+      {
+        "date": "2026-12-04",
+        "short_vol_ratio_pct": 29.5
+      },
+      {
+        "date": "2026-12-03",
+        "short_vol_ratio_pct": 25.3
+      }
+    ],
+    "interpretation": "SI(股数)=持仓；借券费=成本；FINRA 日度卖空成交占比=当日流量，不是持仓。SI 含对冲盘：可转债套利（6 只转债转股价 $105–672 全部深度价外，delta 小，现在对冲空头占比远低于 2024–25）、STRK/可转优先股对冲、做市商期权对冲、做多 BTC ETF/做空 MSTR 的溢价配对。因此 SI 不等于方向性看空；日覆盖天数低是因为 MSTR 成交极大。"
+  },
+  "errors": [
+    "edgar: HTTPError"
+  ]
+}

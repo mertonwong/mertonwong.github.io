@@ -1,0 +1,21 @@
+{
+  "value": 0.27,
+  "as_of": "2026-11-26",
+  "regime": "BARGAIN",
+  "streak_days": 19,
+  "streak_bargain": 19,
+  "ma200": 72772,
+  "source": "第三方 CoinGlass/swolecharts 约 0.27–0.28（200 日定投成本约 7.15 万、拟合估值约 18.7 万）",
+  "refreshed_at": "2026-11-26T00:40:00-08:00",
+  "checked_at": "2026-11-18T17:50:00-08:00",
+  "prior": {
+    "value": 0.28,
+    "as_of": "2026-11-23",
+    "regime": "BARGAIN"
+  },
+  "new_print": true,
+  "raw": 0.295,
+  "close": 61211,
+  "note": "11/5 起持续处于抄底区（<0.45）；11/20 0.258 为本轮新低，11/26 约 0.27",
+  "live_approx": null
+}

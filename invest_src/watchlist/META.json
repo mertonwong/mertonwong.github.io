@@ -1,0 +1,243 @@
+{
+  "ticker": "META",
+  "name": "Meta Platforms",
+  "markets": [
+    "US"
+  ],
+  "asset_class": "equity",
+  "currency": "USD",
+  "status": "watch",
+  "target_a": 545.0,
+  "target_b": 620.0,
+  "target_buy": 620.0,
+  "fair_value_band": {
+    "low": 545,
+    "high": 800
+  },
+  "thesis": "广告引擎+Reels/Advantage+仍强；近端CapEx（FY26指引$130–145B）几乎吃掉FCF。价值用中周期盈利，操作看峰值回撤。RL是长周期现金焚烧期权，不作近端利润引擎。",
+  "key_risks": [
+    "CapEx久期与FCF近零",
+    "广告价量换挡",
+    "Reality Labs持续亏损",
+    "监管/诉讼费用",
+    "短视频注意力分流"
+  ],
+  "competitors": [
+    "GOOG",
+    "SNAP",
+    "TTD",
+    "AMZN",
+    "ByteDance"
+  ],
+  "last_price": 660.62,
+  "last_price_at": "2026-12-08T13:00:01-08:00",
+  "last_analysis_at": "2026-12-03T06:50:00-08:00",
+  "analysis_summary": "11/9 收尾：A 545（10/26 增发后 16 × FY27E EPS 34，表头 560 已对齐）/ B 620 维持；El Paso 2028 年投产，不进 FY27；情景 35/46/12/7→33/48/12/7。",
+  "latest_verdict": "C类股因股东诉讼暂停，600亿美元ATM搁置到2027年4月庭审之后：2027年摊薄变小，但资本开支缺口要靠投资级债或合作融资补，在加息和利差走阔时成本更高，两者大致对冲。摩根大通把目标价从940降到775，担心的正是2027重投入与融资结构。1月四季报的2027资本开支和替代融资口径是下一个检验点。",
+  "updates": [
+    {
+      "ts": "2026-12-03T06:50:00-08:00",
+      "title_zh": "欧盟初步认定诈骗广告违规",
+      "text_zh": "欧盟委员会初步认定Meta未能评估和削减Facebook与Instagram上的诈骗广告，包括冒充名人的AI生成广告，违反《数字服务法》。这是初步结论，Meta可以申辩，最终罚款上限为全球营收的6%；实际罚款通常远低于上限，影响落在已有的监管与治理情景内。",
+      "detail_md": "## META · 12/3 欧盟 DSA 初步认定\n\n- 欧委会初步认定：未充分评估/缓解诈骗广告（含 AI 冒充名人广告）\n- 程序：Meta 可查阅案卷并书面答复，之后才有最终决定\n- 罚款上限：全球年营收 6%（约 120 亿美元量级上限）；历史 DSA/DMA 实罚远低于上限\n- 归入监管/治理 12% 情景，权重不变；A545/B620 维持\n- 开盘约 634，高于 B620",
+      "has_detail": true
+    },
+    {
+      "ts": "2026-12-02T05:50:00-08:00",
+      "title_zh": "丰业银行升至买入",
+      "text_zh": "丰业银行把 Meta 升到买入、目标价 650 提到 750，原先的街低随之上移；属估值与情绪改善，不涉及新的业务数据。",
+      "detail_md": "- TipRanks 12/1：Scotiabank Nat Schindler 升至 Buy，PT $650→$750\n- street_band_sweep 12/2 LOW_STALE 650→685，按 S&P 共识低同步\n- 情景与 A/B 不因此调整（价值轨不借用他人 PT）",
+      "has_detail": true
+    },
+    {
+      "ts": "2026-11-24T06:45:00-08:00",
+      "title_zh": "摩根大通降目标价，C 类股暂停补核",
+      "text_zh": "摩根大通维持增持、目标价940降到775，担心2027重投入与融资；C 类股暂停使600亿 ATM 搁置到庭审后，摊薄减轻但缺口要靠发债补，两者大致对冲。",
+      "detail_md": "- 11/18 SEC 申报：诉讼审前与庭审期间不发 C 类股，庭审 2027-04-19；600 亿 ATM 随之搁置\n- JPM 11/24：OW，PT 940→775\n- AMD 转售登记含可向 Meta 发行的 1.6 亿股认股权证\n- A/B 与情景 33/48/12/7 维持，详见 analysis/META.md 2026-11-24 节",
+      "has_detail": true
+    },
+    {
+      "ts": "2026-11-20T05:45:00-08:00",
+      "title_zh": "盘前区内再加深",
+      "text_zh": "操作区内再加深：七巨头随 AI 链去风险，C 类无投票权股发行暂停削弱了用股票为 AI 基建融资的弹性。",
+      "detail_md": "- 盘前 05:40 PT 约 569.6（上次提醒 596.22，-4.5%）。\n- AI 因子：Anthropic 上市次日回吐、英伟达加州传票、AMD 做空报告与 12 月加息定价叠加，周五盘前芯片和 AI 链继续去风险。\n- 原因：七巨头随 AI 链去风险，C 类无投票权股发行暂停削弱了用股票为 AI 基建融资的弹性。",
+      "has_detail": true
+    },
+    {
+      "ts": "2026-11-19T13:20:00-08:00",
+      "title_zh": "诉讼期间暂停发行C类无投票权股",
+      "text_zh": "Meta周三向特拉华法院表示诉讼进行期间不发行拟议的C类股，该方案原本让扎克伯格可分批减持而不失去控制权；案件定于4月开庭。属治理事项，不影响盈利与资本开支判断。",
+      "detail_md": "FT/Livemint 11/19：原告含 CalSTRS 与丹麦 PFA，争点为董事会独立性与新股结构是否损害普通股东。原计划 1 月起向现有股东派发 C 类无投票权股。",
+      "has_detail": true
+    },
+    {
+      "ts": "2026-11-19T06:45:00-08:00",
+      "title_zh": "暂停无投票权 C 类股发行",
+      "text_zh": "Meta 与起诉股东达成约定，在特拉华诉讼期间不发行无投票权 C 类股（含以股息形式），庭审定在 2027 年 4 月；治理风险延后，不影响经营判断。",
+      "detail_md": "- 11/18：Meta 同意在特拉华股东诉讼审结前暂停发行无投票权 C 类股，约定待法院批准，庭审 2027 年 4 月 19–23 日（Bloomberg Law/Benzinga/qz）\n- 原告指扎克伯格施压董事会通过该方案以巩固控制权\n- 判断：治理议题延后，不影响资本开支与广告变现的情景权重",
+      "has_detail": true
+    },
+    {
+      "ts": "2026-11-09T17:00:23-08:00",
+      "title_zh": "收尾复核：逐项检查后维持，价值位统一为545",
+      "text_zh": "A 545 = 16 × FY27E 34；El Paso 燃气电厂在 TCEQ 暂停范围内，但 2028 年投产不进 FY27。情景 35/46/12/7→33/48/12/7（16:45 版误用 10/22 的 37/43/13/7，已更正）。",
+      "detail_md": "## META · 2026-11-09 数据中心许可专题复核（17:00 PT 收尾版）\n\n本条替代今天 16:21 和 16:45 的同题条目：16:21 那条含无依据的敏感性数字，并把已触发的条件改得更远（已撤回）；16:45 那条把 0.6 写成了由证据推出的系数，另外 12 家留给周检（均已更正）。\n\n### 本标的\n- A 545 = 16 × FY27E EPS 34；B 620 = 离峰约 22%\n- El Paso 2028 年投产，不进 FY27；俄勒冈园区扩建许可状态未核实\n- 情景 35/46/12/7 → 33/48/12/7\n\n### 官方原文（本次实际抓取）\n- ERCOT 9/11 董事会材料第 4 页：「ERCOT has paused the energization of new Large Load data centers and crypto mining facilities until the completion of the verification and audit and community impact review.」范围是「not yet connected to the ERCOT system」，阈值 75MW。\n- ERCOT 8/20 致 PUCT 材料第 7 页：非数据中心的大负荷和 25–75MW 的中负荷不受影响；已走完全部 ERCOT 流程、只差通电批准的 17 个大负荷（6,608MW）也被卡住。\n- PUCT 59142 号案卷第 78 项（11/4）第 5 页：「ERCOT has not completed its review」，报告 12/10 提交。没有找到解除通知，由此推断暂停仍在。\n- TCEQ 10/19 回函：「TCEQ has paused the issuance of all permits related to the construction or development of infrastructure directly supporting data centers」，并在暂停免申请授权。州长办公室称停的是批准，不是处理（FracTracker，二手）。\n- 俄勒冈州长 10/9 信：「pause processing and issuance of air or water discharge permit applications until July 1, 2027 that involve new or expanded data center facilities」。\n- Hinojosa 10/22（Texas Tribune 引）：「I will issue a moratorium — a ban — on all data center approvals until laws can be passed by the Legislature」。找不到她说过「已获许可项目可以完成」。\n\n### 规模与方法\n- SemiAnalysis（11/1）：得州约占美国 2028 年净增的 30%（约 18.7GW / 62.2GW）；暂停派全胜则约 30GW 暴露。\n- 初稿里的「全球资本开支 3–6%」和各股精确敏感性数字已撤回。压力测试（不是预测）：价值里如有 x 推迟一年，按 10% 折现损失约 0.091·x；如果是永久丢失，损失就是 x。\n- 旧条件 A 写的是「任一大州正式暂停令」，这个条件在 11/5 设立时已被得州满足。MRVL/TSM/COHR/海力士在旧情景和事先写好的暂停情景之间，用**主观压力权重 λ=0.6** 重导。λ 不是经证据校准的价值损失系数，λ 取 0.4–0.8 的区间见专题 §7；得州约占暂停派暴露容量 0.62（SemiAnalysis）只作量级参照。\n- 另外 12 家逐家检查估值锚：MU A 600→570、LITE B 760→745，其余维持并写明依据（各自「完整分析」文末）。\n- 所有价位都是模型估计，不是精确内在价值，也不是公司指引。\n\n### All-In（11/7）\n\n已核（文字稿里有点名或直呼其名，能确定是谁说的）：\n- **Chamath**（[56:56](https://www.youtube.com/watch?v=2v8b062QzTI&t=3416s)、[59:14](https://www.youtube.com/watch?v=2v8b062QzTI&t=3554s)）：限建利好有现成产能的云厂，利空租算力的新云和模型公司；把 SpaceX 也算进云厂，认为它能借 90 天退出条款把给 Anthropic 的算力按现货重新定价。按 Anthropic S-1/A，这个条款要到 2027 年 1 月/3 月不可取消期结束后才生效。\n- **Sacks**（[1:07:22](https://www.youtube.com/watch?v=2v8b062QzTI&t=4042s)、[1:22:26](https://www.youtube.com/watch?v=2v8b062QzTI&t=4946s)）：民主党「100%」会大力推 AI 立法；1GW 级数据中心每座约 500 亿美元，到 2028 年管线会关闭或大幅缩小。\n- **Jason**（[54:32](https://www.youtube.com/watch?v=2v8b062QzTI&t=3272s)、[1:01:06](https://www.youtube.com/watch?v=2v8b062QzTI&t=3666s)、[1:06:08](https://www.youtube.com/watch?v=2v8b062QzTI&t=3968s)、[1:12:05](https://www.youtube.com/watch?v=2v8b062QzTI&t=4325s)）：以为 Hinojosa 会让项目建到 2028 年（她原话不支持）；数据中心可能搬到加拿大、墨西哥，美国会变成 token 净进口国；离岸数据中心会是未来两年的趋势；Friedberg 担心的极端情形只有约 1% 概率。\n- **Friedberg**（[1:02:37](https://www.youtube.com/watch?v=2v8b062QzTI&t=3757s)）：几乎不谈数据中心，担心的是立法限制 AI 本身的开发和使用，概率「远高于 10%」。\n\n推断（没有点名，只按前后论点一致性归属，不能当作确定）：\n- 最可能是 Sacks（[1:14:08](https://www.youtube.com/watch?v=2v8b062QzTI&t=4448s)–[1:17:37](https://www.youtube.com/watch?v=2v8b062QzTI&t=4657s)）：她没说在建项目受保护，在建项目未必拿齐每一张许可；许可齐全的项目 2027 年能完成。ERCOT 原文支持「在建也会被卡」。\n- 可能是 Jason（[1:17:37](https://www.youtube.com/watch?v=2v8b062QzTI&t=4657s)）：州政府更可能谈条件、榨取价值，而不是一刀切。\n- 可能是 Chamath（[1:10:33](https://www.youtube.com/watch?v=2v8b062QzTI&t=4233s)、[1:19:07](https://www.youtube.com/watch?v=2v8b062QzTI&t=4747s)）：供给会被卡得很紧，云厂受益、「租户」风险大；GPU 小时价格会大涨。\n\n无法确定：[57:40](https://www.youtube.com/watch?v=2v8b062QzTI&t=3460s) 的插话、[1:09:57](https://www.youtube.com/watch?v=2v8b062QzTI&t=4197s)「quid pro quo」、[1:15:34](https://www.youtube.com/watch?v=2v8b062QzTI&t=4534s) 的附和声。\n\n文字稿：https://podcasts.whipscribe.com/all-in-with-chamath-jason-sacks-friedberg/midterm-blood-bath-4t-ai-sell-off-data-center-freeze-whats-next-for-trump （无说话人标签）\n\n完整研究在 invest research/reflections/2026-11-09-dc-permits-midterms-research.md（不发布），本页「完整分析」文末 11/9 小节是同一结论。",
+      "has_detail": true
+    },
+    {
+      "ts": "2026-11-02T13:20:00-08:00",
+      "title_zh": "重回操作位下方",
+      "text_zh": "随大型科技和芯片股走弱再跌回操作位下方，较 10/27 提醒价低约 2%；甲骨文一次性完成 200 亿股债融资，市场继续惩罚靠外部融资扩产的公司，Meta 能自筹资金的定位未变，无公司新利空。",
+      "detail_md": "",
+      "has_detail": false
+    },
+    {
+      "ts": "2026-10-29T10:05:00-07:00",
+      "title_zh": "交割日回到操作位上方",
+      "text_zh": "普通股交割日结束五连跌，Ackman称被严重低估，股价回到操作位620上方；属情绪与资金面修复，情景不变。",
+      "detail_md": "- 10/29 盘中最高约 634.7、低 616.8，较前收约 +3.5%，结束五连跌\n- Pershing Square 的 Ackman 在 CNBC 称 Meta「incredibly undervalued」，理由是约 800 亿美元现金、无净负债，可自筹 AI 投入；并称近期下跌由杠杆交易和短线资金驱动（Investing.com / StreetInsider 10/29，分析师/KOL 观点非证实）\n- GuruFocus：ETF 10/27 净买入约 7070 万美元\n- 判断：交割日抛压被吸收，属资金面修复，不改情景权重；离开买区，不提醒",
+      "has_detail": true
+    },
+    {
+      "ts": "2026-10-27T13:30:00-07:00",
+      "title_zh": "跌破承销价，首次碰到操作位 620",
+      "text_zh": "收盘 620.19（-1.6%），日内低 619.21、盘后约 619，低于 625 承销价，放量约 2.6 倍；压力来自增发对冲与稀释供给，业务判断与 A545/B620 不改。",
+      "detail_md": "- 收盘 620.19，日内 619.21–628.46，成交约 5040 万股（约 20 日均量 2.6 倍）\n- 625 承销价成为短期压力位；远期销售由大摩/高盛借券卖给承销商，10/29 交割\n- 英伟达/AMD/博通意向认购最多 50 亿，路透与华尔街日报继续点名循环融资\n- 情景权重不变：广告兑现已证实，资本开支久期是主导风险；A 545 / B 620 不改",
+      "has_detail": true
+    },
+    {
+      "ts": "2026-10-27T06:05:00-07:00",
+      "title_zh": "承销定价 625 美元、扩容到 375 亿",
+      "text_zh": "普通股远期销售由 225 亿扩到 250 亿、定价 625（折价约1%），优先股 125 亿不变，合计含 ATM 约 975 亿；扩容影响可忽略，情景与 A545/B620 不改。",
+      "detail_md": "",
+      "has_detail": false
+    },
+    {
+      "ts": "2026-10-26T05:55:00-07:00",
+      "title_zh": "950 亿美元股权融资：A 下调到 545",
+      "text_zh": "Meta 宣布先承销350亿（普通股加强制可转换优先股），2027年一季度起再用最多600亿 ATM 发 C 类股，英伟达、AMD、博通有意认购最多50亿。约占市值6%，FY27 每股盈利中枢由35降到34，A 560→545，B 620 不改；盘前先涨约1.6%后转跌。",
+      "detail_md": "见 analysis/META.md「2026-10-26 节点重估 · 950 亿美元股权融资」：情景权重 35/46/12/7，供应商认购记为循环融资风险。",
+      "has_detail": true
+    },
+    {
+      "ts": "2026-10-22T08:05:00-07:00",
+      "title_zh": "Q3 节点重估：广告兑现证实，现金久期拉长",
+      "text_zh": "电话会后重估：广告量价与2027收入增长口径进 base，资本开支久期拉长情景升为最大（35%→43%），广告与 AI 回报兑现情景 40%→37%；FY27 每股盈利约34到36，A560/B620 不改，原因是收入上修被折旧与负自由现金流抵消、C 类股是潜在稀释工具。",
+      "detail_md": "见 analysis/META.md「2026-10-22 节点重估 · Q3 电话会后」：情景权重 37/43/13/7，检查点逐条回答，下一节点为明年1月 Q4 的 2027 资本开支。",
+      "has_detail": true
+    },
+    {
+      "ts": "2026-10-22T07:04:00-07:00",
+      "title_zh": "财报后反转：超预期仍跌约5.5%",
+      "text_zh": "10/22 开盘约659（−5.5%）、日低648：市场聚焦自由现金流转负、算力租约承诺较7月大增与2027资本开支未给数；巴克莱880、高盛860、小摩940、花旗905上调目标价（均在街带内），Muse 购物用户超四分之一、客单价逾200美元。",
+      "detail_md": "",
+      "has_detail": false
+    },
+    {
+      "ts": "2026-10-21T13:12:00-07:00",
+      "title_zh": "Q3 收入与指引超预期，自由现金流转负",
+      "text_zh": "收入646亿增26%，Q4 指引730到760亿高于预期；剔除98.9亿诉讼和解费用后每股7.40。当季资本开支349亿、自由现金流负21亿，全年资本开支1350到1450亿，未给2027数字，另设C类无投票权股。盘后约涨3%，电话会后按节点重估。",
+      "detail_md": "## 10/21 13:12 PT · Q3 公告（公司新闻稿，已证实）\n\n- 收入 **$64.60B（+26%，汇率中性 +26%）**，一致预期约 $63.3B，指引 $61–64B\n- 广告展示 **+10%**、单价 **+14%**；9 月日活跃人数 3.64B（+3%）\n- 营业利润 $12.99B（−37%），含 **$9.89B** 州检察长青少年诉讼和解费用；剔除后营业利润 $22.88B、每股 **$7.40**（GAAP $3.83）\n- 资本开支（含融资租赁本金）**$34.91B**；经营现金流 $32.79B；自由现金流 **−$2.12B**；长期债务 $80.9B（年初 $58.7B）；现金及有价证券 $82.45B；员工 66,775（−15%）\n- Q4 收入指引 **$73–76B**（美银预估 $71.5–74.5B）；2026 总费用 $175–179B；资本开支 **$135–145B**（原 $130–145B）；Reality Labs 2026 亏损 $18–19B、2027 约 $15B\n- 2027：不给收入与资本开支数字，称继续激进投资、收入维持强劲增长；MSL 投资回报慢于核心业务\n- 新设无投票权 C 类股，按 1:1 股息派发（约 2027-01-19 生效），用途含融资、员工薪酬、收购；与扎克伯格签 Founder Alignment Agreement\n- 盘后约 **$720.8（+3.3%）**（Yahoo 13:13 PT），电话会 13:30 PT\n- 检查点（analysis 10/13）：资本开支指引——下限上调、2027 未给；Muse 付费用户/ARPU——新闻稿未披露；广告量价——量 +10%、价 +14% 已证实。完整情景重估待电话会，由明早开盘前节点台账完成\n\n来源：https://www.stocktitan.net/news/META/meta-reports-third-quarter-2026-13ysmyjaxliq.html",
+      "has_detail": true
+    },
+    {
+      "ts": "2026-10-19T12:08:00-07:00",
+      "title_zh": "大摩目标价升至820，但点名 Muse 留存偏弱",
+      "text_zh": "摩根士丹利维持增持、目标价775升至820（在街带内），同时指出 Muse 美国日下载约30万、14日留存约20%，日活增长跟不上下载。说明 AI 代理仍处产品验证期，10/21 财报的资本开支与2027费用口径仍是关键，判断不变。",
+      "detail_md": "## 10/19 12:08 PT\n\n- 摩根士丹利（Stocktwits/Yahoo 10/19、Investing.com）：Overweight 维持，目标 **$775→$820**，理由是 AI 广告回报；同时称 Muse 美国日下载约 **30 万**，但 14 日留存约 **20%**，DAU 增速落后下载，需要更多用例与使用习惯。\n- 股价约 **705.7（−0.5%）**，pace RVOL 约 0.6，未放量；Stocktwits 散户情绪 bearish。\n- 街带：低 $580 / 高 $1050 / 均值约 $794 不变（820 在带内）。\n- 判断：Muse 订阅/代理变现仍 aspirational；Q3 指引收入 610–640 亿、全年 capex 1300–1450 亿，10/21 盘后看 2027 capex 与 opex。A560/B620 不改。",
+      "has_detail": true
+    },
+    {
+      "ts": "2026-10-14T09:08:00-07:00",
+      "title_zh": "街侧分歧：高盛降目标至762，瑞银/Guggenheim 上调",
+      "text_zh": "高盛买入不变、目标860→762，担心2027运营费用上行；瑞银715→884、Guggenheim 700→850 押 WhatsApp 商业代理与搜索广告；Muse 五周日活约130万。今日约−3%，订阅变现仍待10/21财报证实。",
+      "detail_md": "## 10/14 09:08 PT\n\n- 价格约 **738**（前收约 762.5，−3.2%）；pace RVOL 约 0.8，未放量。\n- 高盛（TheFly 10/14）：Buy 维持，目标 **$860→$762**；理由为 2027 opex 可能上行，但上调未来 6–18 个月收入预期。\n- 瑞银：目标 **$715→$884**（Business Agents + Muse → WhatsApp/Messenger 变现与搜索广告份额）。\n- Guggenheim：目标 **$700→$850**（Apptopia：Muse 五周日活约 130 万，<0.05% DAU）。\n- Cantor 10/12：$860→$840；Pythia（SA）10/13 降为 Hold。\n- 街带：均值约 $794、低 $580、高 $1050 不变（以上均在带内）。\n- 判断：订阅/代理变现仍 aspirational；10/21 Q3 看 2026–27 capex 与 opex 指引。A560/B620 不改。",
+      "has_detail": true
+    },
+    {
+      "ts": "2026-10-13T07:22:00-07:00",
+      "title_zh": "Muse Wonder 订阅定价 + 两日约+7%",
+      "text_zh": "Muse Wonder/Full 上线并设 20/100 美元月订阅，AI 首次有标价；Truist 目标升至 1000（点名街高）、Pivotal 790→930。订阅规模未进指引，仍属 aspirational；10/21 财报看资本开支与付费口径。A/B 不改。",
+      "detail_md": "## 10/12–13 Muse Wonder\n\n- 10/12 发布 Muse Wonder / Wonder Full，扎克伯格称已到 AI「前沿」；付费层 **$20 / $100 每月**。\n- 股价：10/12 +3.4% 至约 743，10/13 早盘再 +3.4% 至约 768（日高 768.5，52 周高 779.8）。\n- 街：Truist 目标升至 **$1,000**（Investing.com 称点名街高）；Pivotal Buy $790→**$930**。stockanalysis 汇总高 $1,050 仍保留为 street_pt_high（aspirational）。\n- 判断：订阅定价=已证实的产品动作，收入规模=unverified；base 仍是广告+Reels；10/21 Q3 财报为节点。",
+      "has_detail": true
+    },
+    {
+      "ts": "2026-10-08T09:15:00-07:00",
+      "title_zh": "街高同步至1050（看多上限）",
+      "text_zh": "stockanalysis 汇总的街高从1000升到1050，具体机构未点名；建立在 AI 广告与 Muse 变现继续加速上，属看多上限而非 base。Yorkville Ives 10/7 首评买入、目标900。A/B 不改。",
+      "detail_md": "",
+      "has_detail": false
+    },
+    {
+      "ts": "2026-09-22T00:09:40-07:00",
+      "title_zh": "Muse 榜一 + Petal 海缆（9/21 盘面）",
+      "text_zh": "产品热度与市值叙事上修一格；Agent 收入仍 aspirational；A/B 未改。",
+      "detail_md": "",
+      "has_detail": false
+    },
+    {
+      "ts": "2026-09-21T10:35:00-07:00",
+      "title_zh": "Muse 代理热度 + Wells 上调目标",
+      "text_zh": "判断上移一格：产品叙事强化、近端情绪改善；货币化与 capex 仍待 Connect/指引验证，不上修 A/B。",
+      "detail_md": "## 2026-09-21 ~10:35 PT · 判断更新\n\n- **催化剂**：Meta Muse 个人 AI 代理早期采用报道；Wells Fargo 上调目标价至约 **$796**（Connect 前「有故事可讲」）。\n- **市场反应**：现价约 **$737.7（+10.9%）**；连带 ARM/INTC 等 CPU 叙事跟涨。\n- **判断位移**：广告现金牛之上的 AI 产品期权权重略升；**不改 A560/B620**——agent 货币化未进指引前仍属 aspirational。\n- **证伪**：Connect 后使用/变现数据疲软，或 capex 再大幅上修而无收入路径。",
+      "has_detail": true
+    },
+    {
+      "ts": "2026-09-15T18:30:00-07:00",
+      "title_zh": "深度重写",
+      "text_zh": "广告价量仍强，但扩产把季FCF压到近乎为零，市场已用「广告强、现金弱」定价；RL亏损与诉讼费用抬升费用指引，投资纪律是等中周期现金回报路径清晰后再加，而非追广告动量。",
+      "detail_md": "## 深度重写 · 2026-09-15 PT\n\n深度重写：情景广告+AI ROI兑现40%/CapEx久期长35%/监管注意力受损15%/双杀10%。双轨维持A560/B620。广告真、现金弱，拒用TTM FCF倍数。\n\n**Verdict:** 广告价量仍强，但扩产把季FCF压到近乎为零，市场已用「广告强、现金弱」定价；RL亏损与诉讼费用抬升费用指引，投资纪律是等中周期现金回报路径清晰后再加，而非追广告动量。\n\n详见 `analysis/META.md`（情景概率、事件日历、证伪条件）。A/B **未修订**。",
+      "has_detail": true
+    },
+    {
+      "ts": "2026-09-15T14:05:00-07:00",
+      "title_zh": "初始建档 · 双轨 A/B",
+      "text_zh": "建档：A$560（价值）/ B$620（操作=target_buy）；公允带$560–$800。",
+      "detail_md": "## 双轨目标 A/B · 2026-09-15\n\n### 锚点\n- 现价约 **$670.24**（stockanalysis 2026-09-15）\n- 52周约 **$520–$791**（Yahoo）\n- 街目标：均 **$757**、低 **$580**、高 **$1,000**（stockanalysis，62 家）\n- FY2026/27 EPS 约 **$31.20 / $34.96**；FY26 收入约 **$254B**；街侧 FY26 FCF 共识偏负（扩产）\n\n### A · 价值\n- 约 **16×** FY27E ≈ **$560**；贴近街低 $580 → **target_a = $560**\n\n### B · 操作\n- 约 **22%** 离峰值 $791 ≈ **$617** → **target_b = $620**（= target_buy）\n\n### 公允带\n**$560–$800**",
+      "has_detail": true
+    }
+  ],
+  "notes": "Onboard 2026-09-15; Dual-track A=560 B=620",
+  "street_pt_low": 685.0,
+  "street_pt_high": 1050.0,
+  "street_pt_avg": 849.55,
+  "street_pt_source": "stockanalysis (S&P Global) sweep 2026-12-02 街低 $685（LOW_STALE 650→685：原低点 Scotiabank $650 已于 12/1 升至买入/$750）；stockanalysis (S&P Global) sweep 2026-11-16；12/7 MS 维持增持 720（带内，不动带）",
+  "last_change_pct": -0.97,
+  "last_chg_pct": -0.97,
+  "price_as_of": "2026-10-28T10:00:00-07:00",
+  "prev_close": 620.19,
+  "last_price_as_of": "2026-10-28T10:00:00-07:00",
+  "last_price_source": "Nasdaq premarket",
+  "updated_at": "2026-11-09T17:00:23-08:00",
+  "last_price_ts": "2026-10-28T10:00:00-07:00",
+  "price_chg_pct": -0.97,
+  "price_source": "Yahoo chart meta META（previousClose 基准）",
+  "last_price_chg_pct": -0.97,
+  "price": 635.62,
+  "as_of": "2026-10-28T10:00:00-07:00",
+  "chg_pct": -0.97,
+  "day_change_pct": 1.54,
+  "previous_close": 650.6,
+  "quote_as_of": "2026-11-05T05:49:43-08:00",
+  "quote_source": "Nasdaq premarket",
+  "day_low": 611.0,
+  "day_high": 624.42,
+  "day_chg_pct": -0.97,
+  "last_alerted_at": "2026-11-20T05:45:00-08:00",
+  "last_alert_price": 569.6,
+  "day_change_basis": "day",
+  "day_change_price": 660.62,
+  "day_change_as_of": "2026-12-08T13:00:01-08:00",
+  "prev_alert_price": 596.22,
+  "last_alert_session": "us_preopen_20261120",
+  "last_alert_reason": "盘前较提醒价-4.5%（因子）",
+  "last_alert_kind": "deepen",
+  "session_deepen_count": {
+    "2026-11-02-us": 1
+  },
+  "zone": "操作区",
+  "zone_reason": "盘前约622，略高于操作位620",
+  "last_checked_at": "2026-11-06T07:45:00-08:00",
+  "last_checked_session": "us_open",
+  "zone_as_of": "2026-11-06T10:05:00-08:00"
+}

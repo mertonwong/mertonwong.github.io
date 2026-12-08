@@ -1,0 +1,177 @@
+{
+  "ticker": "MU",
+  "name": "Micron",
+  "markets": [
+    "US"
+  ],
+  "asset_class": "equity",
+  "currency": "USD",
+  "status": "watch",
+  "target_buy": 775,
+  "fair_value_band": {
+    "low": 550,
+    "high": 1150
+  },
+  "thesis": "主动出手：在周期恐慌价买入「AI抬升后的中周期 DRAM/HBM 商」。护城河是工艺+封装验证+SCA，不是永续短缺；HBM 三强已齐供 Vera Rubin，定价权向客户倾斜。拒用峰值 EPS×成长倍数；中周期 $45–55 EPS×11–13×定价值轨。",
+  "key_risks": [
+    "Peak-cycle EPS fade (FY27E ~$156 not mid-cycle)",
+    "HBM ASP / SCA renegotiation",
+    "Capex intensity (~$27B class) vs FCF",
+    "AI capex slowdown narrative",
+    "Customer concentration (NVIDIA ecosystem)"
+  ],
+  "competitors": [
+    "000660.KS",
+    "005930.KS"
+  ],
+  "last_price": 707.7,
+  "last_price_at": "2026-11-23T13:00:01-08:00",
+  "last_analysis_at": "2026-11-23T09:50:00-08:00",
+  "analysis_summary": "11/9 收尾：中周期 EPS 45–55→43–52（中点 50→47.5，主观假设），A 600→570（47.5 × 12）；B 775 维持；情景 40/27/23/10→37/27/26/10。模型估计。",
+  "latest_verdict": "内存是价格接受者，核心风险是美国新建后移把需求推到2028年以后、正好撞上三家新增供给。管理层称2027年产能约75%已售出、多年期供货协议约320亿美元，与英伟达3900亿美元内存采购承诺互证，锁量降低了需求后移的概率，但价格条款未披露、NAND现货已走弱。12月下旬一季报的毛利率与长约定价是重写分析的节点。",
+  "updates": [
+    {
+      "ts": "2026-10-07T08:20:00-07:00",
+      "title_zh": "街高上移：DA Davidson 目标价 3000",
+      "text_zh": "DA Davidson 把目标价从 2100 提到 3000（19 倍 FY27 盈利），核心论据是长约覆盖约一半需求、2027–28 供不应求，属倍数重估的看多上限，不进 base；峰值周期纪律不变，A/B 不改。",
+      "detail_md": "## 街高同步 · 2026-10-07\n\n- **来源**：CNBC、TipRanks/TheFly、MT Newswires（10/7）。DA Davidson 分析师 Gil Luria 维持买入，目标价 **$2,100 → $3,000**（新街高，较 10/6 收盘 1,045.56 隐含约 +187%），按其 FY27 EPS 的 **19 倍**。\n- **论据**：与 IR 会面后认为投资者低估了 3–5 年增长；AI 推理/长上下文拉动存储需求，2027–28 供给仍短缺；约 **50%** 收入锁定在长期战略协议（SCA）；CHIPS 限制解除后 100% 富余现金回购。\n- **定性**：aspirational——建立在峰值盈利获得市场倍数的假设上，与我们中周期剃头框架相反；SCA 覆盖率是已证实部分（9/30 财报已入分析），倍数重估未证实。\n- **处理**：street_pt_high 2200→3000；A 600 / B 775 不改（峰值周期 B 纪律，现价约 1,069 远高于操作区）。\n"
+    },
+    {
+      "ts": "2026-10-05T09:40:00-07:00",
+      "title_zh": "周检补录：SCA 26 份覆盖 >35% 收入至 FY30",
+      "text_zh": "财报检查点答案补进分析：长约约 320 亿美元财务承诺，抬高中周期地板，紧平衡情景 35→40%；峰值纪律不松，不改 A/B。",
+      "detail_md": "## 周检补录 · 2026-10-05\n\n- 9/30 财报的分析检查点含「SCA 覆盖率」，但当日只写了营收/指引。补录：SCA **26** 份，覆盖 FY30 前 **>35%** 预期收入，财务承诺约 **$320 亿**（部分至 2031）。\n- Goldman 升 PT 至 $1,250 但维持 Neutral（2028 供给风险）；多家 $1,400–2,100。\n- **Bayes：** 紧平衡+SCA 平滑情景 35→40%，分化 30→27%，过剩 25→23%；A600/B775 不改（峰值周期 B 纪律）。\n"
+    },
+    {
+      "ts": "2026-09-30T13:13:00-07:00",
+      "title_zh": "FY26Q4 超预期 + FY27Q1 指引显著高于街侧 · 不改中周期买点",
+      "text_zh": "收盘后：营收 $54.23B、non-GAAP EPS $33.42、毛利率约 87%；指引 FY27Q1 营收 $61.5B±$1.5B、non-GAAP EPS $38.15±$1.00——短线峰值周期再证实，但中周期剃头纪律不变，A600/B775 不追高。",
+      "detail_md": "## MU FY26Q4 / FY27Q1 guide · 2026-09-30 ~13:13 PT（收盘后）\n\n**来源：** Micron GlobeNewswire PR（FinancialContent 转载）· 盘后约 16:01 ET\n\n### 打印\n- 营收 **$54.23B**（QoQ $41.46B / YoY $11.32B）vs 公司指引约 **$50B±$1B**、街侧旁证约 **$50.9–51.5B**\n- GAAP EPS **$32.87** · non-GAAP EPS **$33.42**（街侧旁证约 **$31.5–31.8**）\n- non-GAAP 毛利率约 **87.0%**（GAAP 86.8%）\n- FY26 全年营收 **$133.19B** · non-GAAP EPS **$75.52**\n- 经营现金流 Q4 **$43.97B** · 现金+投资等约 **$73.48B** · 季息 **$0.15**\n\n### 指引（FY27Q1）\n- 营收 **$61.5B ± $1.5B**（街侧旁证约 **$56–58B** 一带——显著更高）\n- non-GAAP 毛利率约 **86.25%** · non-GAAP EPS **$38.15 ± $1.00**\n\n### 叙事\n- CEO Mehrotra：AI→「Super Intelligence」；加码技术/产能；**Strategic Customer Agreements** 增强耐久信心\n- 产品：HBM/高密 DDR5/服务器 LPDDR 等续强（PR 要点）\n- 电话会约 **14:30 MT ≈ 13:30 PT**（本轮收盘后刚出数，盘后价 CNBC AH ~**$1069（+0.37%）** 反应偏克制）\n\n### 贝叶斯 / 买点\n- **证实：** 峰值周期定价权与 FY27 近端需求强于「减速恐慌」空头叙事\n- **未改：** 峰值毛利/EPS **不是**中周期特许；三强 HBM 齐供与 capex 强度仍要求剃头\n- **A$600 / B$775 维持**；现价 ≫B——不因爆表打印放宽买点或抬轨\n"
+    },
+    {
+      "ts": "2026-09-15T18:16:54-07:00",
+      "title_zh": "深分析重写：HBM三强竞争与中周期情景",
+      "text_zh": "补形态概率与日历；最新证据强化「峰值不可永续」，目标维持。",
+      "detail_md": "## 深分析 · 2026-09-15\n\n- Counterpoint：HBM 份额海力士~50%/三星~33%/MU~18%；常规 DRAM MU 距海力士仅~1.6pt。\n- 公司：HBM4 量产、Q4 毛利率指引极厚、SCA 叙事强。\n- 判断：三强齐供削弱短缺溢价；估值仍用中周期剃头。A/B 维持。\n"
+    },
+    {
+      "ts": "2026-09-15T13:45:00-07:00",
+      "title_zh": "双轨目标：中周期价值 / 周期回撤",
+      "text_zh": "双轨：A$600（中周期常态化）/ B$775（原目标作操作轨）；忌用FY27峰值EPS估值。",
+      "detail_md": "## 双轨目标 A/B · 2026-09-15\n\n**现价** ~$927.6（Yahoo 1y chart close 2026-09-15）  \n**规则**：A=价值投资耐心买点（中周期/DCF/常态化倍数）；B=周期回撤/动量/街侧操作买点（通常≥A）；`target_buy`=B。\n\n### 数据锚\n- **街侧**（stockanalysis / S&P Global）：均价目标 **$1,513**，低 $361 / 中位 $1,540；近期 GS Hold **$1,100**、Bernstein **$1,300**（2026-09）。\n- **盈利共识**：FY26E EPS **~$73.4**，FY27E **~$156**（stockanalysis）——显著峰值周期。\n- **价格**：1y 峰值 ~**$1,214**，回撤约 **−24%**（Yahoo）；现价 ~$927.6。\n\n### A — 价值（中周期常态化）\n- **假设**：FY27E $156 **不是**中周期。HBM 结构抬升后中周期 EPS 取 **~$45–55**（远高于历史中枢，仍远低于峰值）。\n- 周期股中周期倍数 **~11–13×** → **~$500–700** 中枢。\n- **A = $600**（~$50×12×）。\n\n### B — 周期/操作\n- 原目标 **$775** ≈ 峰值回撤 ~36%；约 **~10.5×** FY26E（仍不用峰值 FY27）。\n- 街低 $361 过苛/可能陈旧，**不采用**为 B。\n- **B = $775** = `target_buy`。\n\n### 公允带\n**$550–$1,150**。街均 $1513 为动量/叙事目标，非价值买点。\n\n**结论**：`target_a`=$600 · `target_b`=$775 · `target_buy`=$775 · band $550–$1,150。\n"
+    },
+    {
+      "ts": "2026-09-10T17:55:00-07:00",
+      "text_zh": "初始建档；目标买入 775 USD。"
+    },
+    {
+      "ts": "2026-10-13T07:22:00-07:00",
+      "title_zh": "长鑫服务器 DDR5 叙事：两日约 −8%",
+      "text_zh": "长鑫 4F² DRAM 突破（未证实）+年底服务器 DDR5 计划压美光两日约 −8%；ARK Cathie Wood 称存储周期「凶险」。属估值倍数冲击，当季供需未变；Netlist 和解（5年共6亿美元，10/6）消除 HBM 337 尾部。A/B 不改。",
+      "detail_md": "## 10/12–13 存储回撤\n\n- 10/12 −3.9%，10/13 早盘约 −4%（约 949.5）。\n- 机制：CXMT 称 4F² 高密度 DRAM 突破（彭博称 unsubstantiated）+ 年底服务器 DDR5 RDIMM；韩股外资撤离（KOSPI 10/13 −5.5%、海力士 −10%）；Cathie Wood 香港称存储业 boom-bust「凶险」、中国扩产恶化周期。\n- 已知成本：Netlist 和解 $30M/季 × 20 季 = $600M（10/6），解除 ITC/HBM 诉讼。\n- 检查点：长鑫量产/客户认证？未证实 → 不改 base。峰值周期 B775 不上调不下调。"
+    },
+    {
+      "ts": "2026-10-20T08:05:00-07:00",
+      "title_zh": "台湾工会 10/22 一天罢工",
+      "text_zh": "桃园工会（约 2400 名会员）定 10/22 声援台中工会罢工一天，同日第二次调解；工会要求营业利润 15% 按季分给员工，并要 83 个月薪资的一次性奖金，公司此前提出至多 68 个月被拒。一天停工属可控，分润制是对毛利率的结构性尾部，待调解结果。A/B 不改。",
+      "detail_md": "来源：中央社/Focus Taiwan 10/20、Nikkei Asia 10/20、FMT（法新社）10/20。\n\n- 桃园约 3000 名员工、工会约 2400 人；台中约 12300 名员工、工会约 11000 人；10/7 桃园罢工授权 1994/2012 票\n- 诉求：取消现行 IPP，改为营业利润 15% 按季分配；一次性奖金 83 个月薪资（公司提 68 个月被拒）\n- 美光回应：尊重合法权利，与两工会持续建设性沟通\n- 美光约 50–60% 芯片在台湾生产（法新社）\n\n判断：单日罢工不改当季 DRAM/HBM 紧缺；若 15% 营业利润分润落地，按当前利润规模属每年数十亿美元级成本，对峰值 EPS 有摊薄，属峰值周期 B775 的又一个下行理由而非上调理由。检查点：10/22 调解结果、罢工是否延长。"
+    },
+    {
+      "ts": "2026-11-05T05:52:55-08:00",
+      "note": "盘前约756.22首次≤B775；韩股存储抛售传导，中周期A600/B775不改。"
+    },
+    {
+      "ts": "2026-11-05T06:55:00-08:00",
+      "title_zh": "桃园Fab 11E传暂停施工",
+      "text_zh": "彭博称美光因桃园工会劳资纠纷暂停30亿–45亿美元的Fab 11E施工（原定2028投产）；公司称台湾营运正常，11/6再谈。供给侧偏紧、人力成本是新的利润率风险点，情景权重暂不改。",
+      "detail_md": "- 来源：Bloomberg/Reuters/Tom's Hardware/中央社 11/5\n- 事实：Fab 11E 仅保留安全性工程；桃园工会要求 15% 营业利润分享且全现金；台中工会已签约但部分员工不满，可能推翻；11/6 双方再谈\n- 判断：2028 年 HBM/DRAM 增量产能推迟 → 行业供给更紧（价格面中性偏多）；人力成本上行与协议被推翻是利润率下行风险，列为新证伪观察项\n- 情景与 A600/B775 暂不改；若工会扩大罢工影响现有台湾产线（约占美光常规 DRAM 六成），再重导"
+    },
+    {
+      "ts": "2026-11-09T17:00:23-08:00",
+      "title_zh": "收尾复核：价值位600→570",
+      "text_zh": "内存价格接受者，美国需求后移撞上 2028 年新增供给。中周期 EPS 中点 50→47.5（约 −5%，小于海力士），A = 47.5 × 12 = 570；B 775 维持。",
+      "detail_md": "## MU · 2026-11-09 数据中心许可专题复核（17:00 PT 收尾版）\n\n本条替代今天 16:21 和 16:45 的同题条目：16:21 那条含无依据的敏感性数字，并把已触发的条件改得更远（已撤回）；16:45 那条把 0.6 写成了由证据推出的系数，另外 12 家留给周检（均已更正）。\n\n### 本标的\n- 中周期 EPS 45–55 → 43–52，中点 50 → 47.5（主观假设）\n- A = 47.5 × 12 = **570**（原 600）；B 775 维持\n- 情景 40/27/23/10 → 37/27/26/10\n\n### 官方原文（本次实际抓取）\n- ERCOT 9/11 董事会材料第 4 页：「ERCOT has paused the energization of new Large Load data centers and crypto mining facilities until the completion of the verification and audit and community impact review.」范围是「not yet connected to the ERCOT system」，阈值 75MW。\n- ERCOT 8/20 致 PUCT 材料第 7 页：非数据中心的大负荷和 25–75MW 的中负荷不受影响；已走完全部 ERCOT 流程、只差通电批准的 17 个大负荷（6,608MW）也被卡住。\n- PUCT 59142 号案卷第 78 项（11/4）第 5 页：「ERCOT has not completed its review」，报告 12/10 提交。没有找到解除通知，由此推断暂停仍在。\n- TCEQ 10/19 回函：「TCEQ has paused the issuance of all permits related to the construction or development of infrastructure directly supporting data centers」，并在暂停免申请授权。州长办公室称停的是批准，不是处理（FracTracker，二手）。\n- 俄勒冈州长 10/9 信：「pause processing and issuance of air or water discharge permit applications until July 1, 2027 that involve new or expanded data center facilities」。\n- Hinojosa 10/22（Texas Tribune 引）：「I will issue a moratorium — a ban — on all data center approvals until laws can be passed by the Legislature」。找不到她说过「已获许可项目可以完成」。\n\n### 规模与方法\n- SemiAnalysis（11/1）：得州约占美国 2028 年净增的 30%（约 18.7GW / 62.2GW）；暂停派全胜则约 30GW 暴露。\n- 初稿里的「全球资本开支 3–6%」和各股精确敏感性数字已撤回。压力测试（不是预测）：价值里如有 x 推迟一年，按 10% 折现损失约 0.091·x；如果是永久丢失，损失就是 x。\n- 旧条件 A 写的是「任一大州正式暂停令」，这个条件在 11/5 设立时已被得州满足。MRVL/TSM/COHR/海力士在旧情景和事先写好的暂停情景之间，用**主观压力权重 λ=0.6** 重导。λ 不是经证据校准的价值损失系数，λ 取 0.4–0.8 的区间见专题 §7；得州约占暂停派暴露容量 0.62（SemiAnalysis）只作量级参照。\n- 另外 12 家逐家检查估值锚：MU A 600→570、LITE B 760→745，其余维持并写明依据（各自「完整分析」文末）。\n- 所有价位都是模型估计，不是精确内在价值，也不是公司指引。\n\n### All-In（11/7）\n\n已核（文字稿里有点名或直呼其名，能确定是谁说的）：\n- **Chamath**（[56:56](https://www.youtube.com/watch?v=2v8b062QzTI&t=3416s)、[59:14](https://www.youtube.com/watch?v=2v8b062QzTI&t=3554s)）：限建利好有现成产能的云厂，利空租算力的新云和模型公司；把 SpaceX 也算进云厂，认为它能借 90 天退出条款把给 Anthropic 的算力按现货重新定价。按 Anthropic S-1/A，这个条款要到 2027 年 1 月/3 月不可取消期结束后才生效。\n- **Sacks**（[1:07:22](https://www.youtube.com/watch?v=2v8b062QzTI&t=4042s)、[1:22:26](https://www.youtube.com/watch?v=2v8b062QzTI&t=4946s)）：民主党「100%」会大力推 AI 立法；1GW 级数据中心每座约 500 亿美元，到 2028 年管线会关闭或大幅缩小。\n- **Jason**（[54:32](https://www.youtube.com/watch?v=2v8b062QzTI&t=3272s)、[1:01:06](https://www.youtube.com/watch?v=2v8b062QzTI&t=3666s)、[1:06:08](https://www.youtube.com/watch?v=2v8b062QzTI&t=3968s)、[1:12:05](https://www.youtube.com/watch?v=2v8b062QzTI&t=4325s)）：以为 Hinojosa 会让项目建到 2028 年（她原话不支持）；数据中心可能搬到加拿大、墨西哥，美国会变成 token 净进口国；离岸数据中心会是未来两年的趋势；Friedberg 担心的极端情形只有约 1% 概率。\n- **Friedberg**（[1:02:37](https://www.youtube.com/watch?v=2v8b062QzTI&t=3757s)）：几乎不谈数据中心，担心的是立法限制 AI 本身的开发和使用，概率「远高于 10%」。\n\n推断（没有点名，只按前后论点一致性归属，不能当作确定）：\n- 最可能是 Sacks（[1:14:08](https://www.youtube.com/watch?v=2v8b062QzTI&t=4448s)–[1:17:37](https://www.youtube.com/watch?v=2v8b062QzTI&t=4657s)）：她没说在建项目受保护，在建项目未必拿齐每一张许可；许可齐全的项目 2027 年能完成。ERCOT 原文支持「在建也会被卡」。\n- 可能是 Jason（[1:17:37](https://www.youtube.com/watch?v=2v8b062QzTI&t=4657s)）：州政府更可能谈条件、榨取价值，而不是一刀切。\n- 可能是 Chamath（[1:10:33](https://www.youtube.com/watch?v=2v8b062QzTI&t=4233s)、[1:19:07](https://www.youtube.com/watch?v=2v8b062QzTI&t=4747s)）：供给会被卡得很紧，云厂受益、「租户」风险大；GPU 小时价格会大涨。\n\n无法确定：[57:40](https://www.youtube.com/watch?v=2v8b062QzTI&t=3460s) 的插话、[1:09:57](https://www.youtube.com/watch?v=2v8b062QzTI&t=4197s)「quid pro quo」、[1:15:34](https://www.youtube.com/watch?v=2v8b062QzTI&t=4534s) 的附和声。\n\n文字稿：https://podcasts.whipscribe.com/all-in-with-chamath-jason-sacks-friedberg/midterm-blood-bath-4t-ai-sell-off-data-center-freeze-whats-next-for-trump （无说话人标签）\n\n完整研究在 invest research/reflections/2026-11-09-dc-permits-midterms-research.md（不发布），本页「完整分析」文末 11/9 小节是同一结论。"
+    },
+    {
+      "ts": "2026-11-11T09:58:00-08:00",
+      "title_zh": "大摩点名存储、股价回到操作位上方",
+      "text_zh": "大摩 Moore 称存储估值回落后风险收益改善、把存储列为仅次于算力的第二偏好；美光另以约 10 亿美元参与 Anthropic IPO 私募。股价重回操作位 775 上方、离开买区，判断仍等 12 月一季报。",
+      "detail_md": "## MU · 2026-11-11 盘中\n\n- 大摩 Moore 称存储估值回落后风险收益改善、把存储列为仅次于算力的第二偏好；美光另以约 10 亿美元参与 Anthropic IPO 私募。股价重回操作位 775 上方、离开买区，判断仍等 12 月一季报。\n- 来源：TradingKey/Tiger 转述大摩 Joseph Moore 报告；Investing.com（Anthropic 招股书私募名单）。\n- 判断：卖方情绪改善 + CoreWeave 需求再确认，属情绪修复；估值与情景不改。"
+    },
+    {
+      "ts": "2026-11-13T09:50:00-08:00",
+      "title_zh": "重回操作区",
+      "text_zh": "英伟达换帅冲击外溢到存储，周五跌回操作位下方；没有公司层面新消息，英伟达是最大客户，11/17 英伟达财报是第一个检查点。",
+      "detail_md": "- 触发：盘中约 764.8 < B775（11/11 离区后首次重回）\n- 归因：英伟达换帅第二天，半导体普跌；Motley Fool 指英伟达是美光最大客户；Saxo Chanana 称英伟达若再出问题，海力士、美光 HBM 首当其冲\n- 存储价格：大摩 Shawn Kim 称 512Gb TLC 现货两周跌约20%；TrendForce 仍预计四季度 DRAM 合约价涨10–15%\n- 判断：无订单或指引变化，属因子冲击；检查点为 11/17 英伟达 FY28 出货口径与新云采购"
+    },
+    {
+      "ts": "2026-11-19T06:45:00-08:00",
+      "title_zh": "2027 年产能已售出 75%",
+      "text_zh": "管理层在 TomorrowX 峰会称 2027 年产能约 75% 已售出、多年期供货协议约 320 亿美元；锁量降低 2027 年价格回落风险，但价格条款未披露，判断仍等 12 月一季报。",
+      "detail_md": "- 11/18 TomorrowX 峰会：美光称 2027 年产能约 75% 已售出，签有约 320 亿美元多年期供货协议（Investing.com 转述）\n- RBC 维持跑赢、目标 1500，认为 2027–28 年供给更紧\n- 美光参与 Anthropic IPO 同价私募约 10 亿美元\n- 判断：与英伟达 3900 亿美元多年期内存采购承诺互证，降低 2027 年需求后移撞上新增供给的情景权重；但锁量不等于锁价，NAND 现货自 10 月跌近 20%，中周期 EPS 假设暂不改，12 月一季报（毛利率与长约定价）是节点\n- 开盘回到操作位 775 下方附近的反弹（约 747），仍在操作区，未加深"
+    },
+    {
+      "ts": "2026-11-20T05:45:00-08:00",
+      "title_zh": "盘前区内再加深",
+      "text_zh": "操作区内再加深：TrendForce NAND 2027 年下行预测与芯片因子，HBM 锁量未变。",
+      "detail_md": "- 盘前 05:40 PT 约 656.99（上次提醒 695.19，-5.5%）。\n- AI 因子：Anthropic 上市次日回吐、英伟达加州传票、AMD 做空报告与 12 月加息定价叠加，周五盘前芯片和 AI 链继续去风险。\n- 原因：TrendForce NAND 2027 年下行预测与芯片因子，HBM 锁量未变。"
+    },
+    {
+      "ts": "2026-11-20T06:45:00-08:00",
+      "title_zh": "操作区内再加深",
+      "text_zh": "TrendForce、广发证券预测 2027 年 NAND 供过于求，叠加 AI 链抛售压低存储股；美光以 DRAM/HBM 为主、多年合约锁量，受 NAND 下行的冲击小于闪存为主的同行。",
+      "detail_md": "- 11/20 开盘约638（B775、A570）\n- 驱动：TrendForce 预计 NAND 合约价 2027Q1 起跌；广发证券警示 2027 NAND glut（TIKR/Benzinga 11/20）；STX −5%\n- 检验点：HBM 长约价格与 FQ2 毛利率指引"
+    },
+    {
+      "ts": "2026-11-23T09:50:00-08:00",
+      "title_zh": "英伟达复职 · 花旗量化融资风险",
+      "text_zh": "花旗估算英伟达客户融资即便完全停止，DRAM 需求只降约12%、NAND 约7%；叠加黄仁勋复职，融资链断裂情景概率小幅下调，但量减对价格的冲击仍可放大。",
+      "detail_md": "- 花旗：英伟达相关融资完全暂停 → DRAM 需求约 −12%、NAND 约 −7%（卖方测算）\n- 管理层口径：2027 年产能约 75% 已锁定；战略客户协议含价格下限\n- 情景：紧平衡 37→38、过剩+资本开支放缓 26→25\n- A570/B775 维持，理由见 analysis/MU.md 11/23 节"
+    }
+  ],
+  "notes": "Dual-track A/B set 2026-09-15: A=600 value / B=775 cycle-operative; target_buy=B；2026-11-09 A 600→570（中周期 EPS 中点 50→47.5，限建后移撞上 2028 年供给，主观假设）；B 775 维持。",
+  "target_a": 570,
+  "target_b": 775,
+  "street_pt_low": 361,
+  "street_pt_high": 3000,
+  "street_pt_avg": 1536,
+  "street_pt_source": "stockanalysis (S&P Global) 2026-10-05 均 $1,536; 街高 DA Davidson（Gil Luria）买入 $2,100→$3,000（10/7，CNBC/TipRanks/MT Newswires，19 倍 FY27 EPS，aspirational 倍数重估）；财报后：Rosenblatt $1,900、Barclays/Cantor $2,000、Mizuho $1,400、Goldman Neutral $1,250；JLPascual 10/19 维持卖出 PT$621（街带内，高于街低 361）；10/26 sweep：Fubon 首评（10/22），带内",
+  "last_change_pct": 4.66,
+  "last_chg_pct": 4.66,
+  "price_as_of": "2026-10-28T10:00:00-07:00",
+  "prev_close": 928.76,
+  "last_price_as_of": "2026-10-28T10:00:00-07:00",
+  "last_price_source": "Nasdaq premarket",
+  "last_price_ts": "2026-10-28T10:00:00-07:00",
+  "price_chg_pct": 4.66,
+  "price_source": "Yahoo chart meta MU（previousClose 基准）",
+  "last_price_chg_pct": 4.66,
+  "ah_price": 1069.0,
+  "ah_change_pct": 0.37,
+  "ah_as_of": "2026-09-30T13:13:00-07:00",
+  "price": 756.22,
+  "as_of": "2026-10-28T10:00:00-07:00",
+  "chg_pct": 4.66,
+  "day_change_pct": 19.04,
+  "previous_close": 594.51,
+  "quote_as_of": "2026-11-05T05:49:43-08:00",
+  "quote_source": "Nasdaq premarket",
+  "day_low": 959.34,
+  "day_high": 979.8,
+  "day_chg_pct": 4.66,
+  "updated_at": "2026-11-09T17:00:23-08:00",
+  "day_change_basis": "day",
+  "day_change_price": 707.7,
+  "day_change_as_of": "2026-11-23T13:00:01-08:00",
+  "last_alerted_at": "2026-11-20T09:55:00-08:00",
+  "last_alert_price": 602.755,
+  "last_alert_kind": "deepen",
+  "last_alert_reason": "较开盘提醒638.42再低5.6%（超过因子上限后≥5%）",
+  "last_alert_session": "us-2026-11-20",
+  "zone": "操作区",
+  "zone_reason": "开盘约685≤B775",
+  "last_checked_at": "2026-11-06T07:45:00-08:00",
+  "last_checked_session": "us_open",
+  "zone_as_of": "2026-11-23T06:45:00-08:00",
+  "prev_alert_price": 638.42
+}

@@ -1,0 +1,117 @@
+{
+  "ticker": "GLW",
+  "name": "Corning",
+  "markets": [
+    "US"
+  ],
+  "asset_class": "equity",
+  "currency": "USD",
+  "status": "watch",
+  "target_buy": 115,
+  "fair_value_band": {
+    "low": 60,
+    "high": 90
+  },
+  "thesis": "主动出手：材料平台质量尚可，近端靠AI/企业光纤，但ATM稀释与显示周期限制溢价。用FCF地板与街低操作线，不追光纤叙事。",
+  "key_risks": [
+    "ATM/股权稀释overhang",
+    "光纤订单波动",
+    "显示周期",
+    "利率压制久期估值",
+    "Solar兑现不及预期"
+  ],
+  "competitors": [
+    "Prysmian",
+    "CommScope",
+    "显示玻璃同业"
+  ],
+  "last_price": 126.3,
+  "last_price_at": "2026-10-27T13:30:00-07:00",
+  "last_analysis_at": "2026-10-27T06:05:00-07:00",
+  "analysis_summary": "10/27 Q3 节点重估：光通信 +44%、Q4 指引超预期；B 按中周期压缩重导 130→115，A85 不改。",
+  "latest_verdict": "Q3 光通信增长加速到44%、Q4 指引高于预期，还新签 Verizon、AT&T 等四份多年长约，光纤需求底座被证实，乐观情景权重升到四成多。按峰值周期纪律把操作位从没打折的街低130重导到115（中周期盈利约3.8乘30倍），现价约127已不在操作区；价值位85待明年1月的2027资本开支与现金流指引再复核。",
+  "updates": [
+    {
+      "ts": "2026-09-15T18:17:51-07:00",
+      "title_zh": "深分析重写：材料平台情景",
+      "text_zh": "覆盖ATM稀释与光纤订单日历；目标维持。",
+      "detail_md": "## 深分析 · 2026-09-15\n价值带$60–90；B取街低。ATM overhang仍是近端估值盖子。\n"
+    },
+    {
+      "ts": "2026-09-15T13:45:00-07:00",
+      "title_zh": "双轨目标A/B落地",
+      "text_zh": "设双轨：A$85（独立价值）/B$130（街低）；alert=B。",
+      "detail_md": "## 双轨目标 A/B · 2026-09-15\n\n### 输入\n- 现价 / 1Y 高：约 **$144** / **$272**；离峰约 **47%**（含 ATM 冲击）\n- 街目标（StockAnalysis，16 家）：低 **$129** / 均 **$191** / 高 **$226**\n- 独立价值（`GLW_valuation_2026-09-14.md`）：公允 **$60–90**，耐心 **$85**\n\n### A → **$85**（沿用）\n### B → **$130**\n≈ 街低 **$129** 取整。拒用街均 ~$191。离峰已深，B 不作「再减 20% 离峰」上抬。\n\n**target_buy = $130**。\n"
+    },
+    {
+      "ts": "2026-09-14T11:25:00-07:00",
+      "title_zh": "独立估值深挖",
+      "text_zh": "独立估值：目标$150→$85；公允约$60–90；现价偏贵。",
+      "detail_md": "## 独立估值与业务结论 · 2026-09-14\n\n### 业务\nOptical（Q2 ~$20.7亿 +32%，Enterprise +65%）为近端主引擎；显示平淡；Solar 爬坡。Springboard **20/30/40**。近端压力含 **$2B ATM** overhang。\n\n### 财务要点\nTTM FCF ~**$2.4B**；净债约 **$5.9–6.9B**；WASO ~**875M**；股息 **$1.12**。Ke=**10.65%**（rf 4.9%，β 1.15）。\n\n### 估值\n| 方法 | 隐含价 |\n|------|------:|\n| Bear/Base/Bull Gordon FCF | $35 / $58 / $85 |\n| Base ×18–22 FCF 退出 | $76–$90 |\n| P/FCF、EV/EBITDA、中周期 PE | 多落在 **$45–$70** |\n| Bull 叙事上沿（高退出倍数） | $141–$156（接近现价） |\n| **价值公允带** | **$60–$90** |\n\n现价 ~$145 ≈ Bull FCF + 高退出倍数。**target_buy：`$85`**（原 `$150` 废）；深价值关注 `$60–70`。\n\n详见 `analysis/GLW_valuation_2026-09-14.md`。\n"
+    },
+    {
+      "ts": "2026-09-10T17:55:00-07:00",
+      "title_zh": "初始建档；目标买入 $150。",
+      "text_zh": "初始建档；目标买入 $150。",
+      "detail_md": "初始建档；目标买入 $150。"
+    },
+    {
+      "ts": "2026-09-22T00:09:40-07:00",
+      "title_zh": "Petal 海缆 → 光纤二阶（9/21）",
+      "text_zh": "基础设施叙事利好；峰值操作轨纪律不变。"
+    },
+    {
+      "ts": "2026-09-30T08:06:05-07:00",
+      "title_zh": "AT&T 逾 30 亿美元光纤供货协议（9/29）",
+      "text_zh": "多年代纤/光缆协议支持 AT&T 至约 2030 年 6000 万点位；强化光学底座，不放宽 A/B（仍远高于 B130）。"
+    },
+    {
+      "ts": "2026-10-22T07:04:00-07:00",
+      "title_zh": "新进操作区：光通信普跌，跌破130",
+      "text_zh": "10/22 开盘约128.8（−4.5%）、日低126.5，首次跌破操作位130；光通信全线下跌（Coherent、Lumentum、Ciena、应用光电同跌），摩根大通目标价170降到165维持中性；无公司新闻，10/27 Q3 是下一个验证点。"
+    },
+    {
+      "ts": "2026-10-27T06:05:00-07:00",
+      "title_zh": "Q3 节点重估：光通信加速，操作位重导到115",
+      "text_zh": "光通信 +44%、核心 EPS 0.91 超预期、Q4 指引 0.96–1.00 高于一致预期；按中周期盈利压缩把 B 从原始街低 130 重导到 115（还周检方法债），现价约127 离开操作区，A85 不改。",
+      "detail_md": "见 analysis/GLW.md「2026-10-27 节点重估 · Q3 财报」。情景 42/32/16/10；B=FY27E 核心 EPS 约4.3、中周期约3.8×30≈114，街低129×0.9≈116 交叉核对；A 待 2027-01 Q4 指引复核。"
+    }
+  ],
+  "notes": "Independent VALUE re-rating 2026-09-14: target 150→85; AB dual-track 2026-09-15: A=85 B=130; 2026-10-26 weekly audit: METHOD DEBT — B equals raw street low (no haircut), missed by 10/19 retro scan; re-derive B with mid-cycle compression at 10/27 Q3 (do not cut B mid-selloff); 2026-10-27 Q3 node: B re-derived 130→115 (FY27E core EPS ~4.3, mid-cycle ~3.8 x30 ≈114; street low 129 x0.9 ≈116) — method debt closed",
+  "last_alerted_at": "2026-10-22T08:05:00-07:00",
+  "last_alert_price": 123.815,
+  "target_a": 85,
+  "target_b": 115,
+  "street_pt_low": 129,
+  "street_pt_high": 238,
+  "street_pt_avg": 187.71,
+  "street_pt_source": "stockanalysis 2026-09-15；街均 194.31→187.71（stockanalysis S&P，2026-10-07）",
+  "last_change_pct": -1.13,
+  "last_chg_pct": -1.13,
+  "price_as_of": "2026-10-27T13:30:00-07:00",
+  "prev_close": 127.74,
+  "last_price_as_of": "2026-10-27T13:30:00-07:00",
+  "last_price_source": "Yahoo chart meta 2026-10-27 美股收盘 16:00 ET（盘后另注）",
+  "updated_at": "2026-10-27T13:30:00-07:00",
+  "last_price_ts": "2026-10-27T13:30:00-07:00",
+  "price_chg_pct": -1.13,
+  "price_source": "Yahoo chart meta 2026-10-27 美股收盘 16:00 ET（盘后另注）",
+  "last_price_chg_pct": -1.13,
+  "price": 126.3,
+  "as_of": "2026-10-27T13:30:00-07:00",
+  "chg_pct": -1.13,
+  "day_change_pct": -1.13,
+  "previous_close": 127.74,
+  "quote_as_of": "2026-10-27T13:30:00-07:00",
+  "quote_source": "Yahoo chart meta 2026-10-27 美股收盘 16:00 ET（盘后另注）",
+  "day_low": 121.75,
+  "day_high": 128.48,
+  "day_chg_pct": -1.13,
+  "last_alert_session": "2026-10-22 us_cash",
+  "last_alert_reason": "因子冲击加深：较上次提醒价 128.79 再低 3.9%（AI 硬件链早盘二次下杀，美股 10/22 08:05 PT）",
+  "last_alert_kind": "deepen",
+  "session_deepen_count": {
+    "2026-10-22-us": 1
+  },
+  "prev_alert_price": 128.79
+}

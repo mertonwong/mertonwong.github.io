@@ -1,0 +1,218 @@
+{
+  "as_of": "2026-12-08T13:24:00-08:00",
+  "session": "us_close",
+  "fear_greed": {
+    "value": 30.7,
+    "classification": "Fear",
+    "label": "Fear",
+    "as_of": "2026-12-08T13:24:00-08:00",
+    "source": "CNN graphdata",
+    "prior": 32.0,
+    "note": "30.7 恐惧（CNN 21:12Z；前收32.0）"
+  },
+  "vix": {
+    "last": 21.7,
+    "chg_pct": -6.71,
+    "note": "收盘约21.7",
+    "source": "Yahoo ^VIX",
+    "as_of": "2026-12-08T13:24:00-08:00"
+  },
+  "sp500": {
+    "last": 7256.97,
+    "chg_pct": 0.48,
+    "note": "收盘",
+    "source": "Yahoo ^GSPC",
+    "as_of": "2026-12-08T13:24:00-08:00"
+  },
+  "ndx": {
+    "last": 26691.38,
+    "chg_pct": 0.9,
+    "note": "收盘",
+    "source": "Yahoo ^NDX",
+    "as_of": "2026-12-08T13:24:00-08:00"
+  },
+  "dow": {
+    "last": 50774.94,
+    "chg_pct": 1.18,
+    "note": "收盘 +591.99 点",
+    "source": "Yahoo ^DJI",
+    "as_of": "2026-11-27T13:20:00-08:00"
+  },
+  "soxx": {
+    "last": 9186.71,
+    "chg_pct": 4.69,
+    "note": "收盘，日内8789–9214",
+    "source": "Yahoo ^SOX",
+    "as_of": "2026-11-27T13:20:00-08:00"
+  },
+  "brent": {
+    "last": 96.15,
+    "chg_pct": 0.74,
+    "note": "1月合约今日到期 96.15（+0.7%，路透 10:46 GMT）；活跃2月约91.3；11月料跌约18%",
+    "source": "Reuters",
+    "as_of": "2026-11-30T05:40:00-08:00"
+  },
+  "wti": {
+    "last": 83.08,
+    "chg_pct": -0.7,
+    "source": "MarketWatch/CNBC",
+    "as_of": "2026-11-27T13:20:00-08:00",
+    "note": "1月合约结算83.08（较周三，周−0.4%）"
+  },
+  "ust10y": {
+    "last": 4.936,
+    "chg_pct": null,
+    "as_of": "2026-11-27T13:20:00-08:00",
+    "note": "收约4.94%（较周三+8.8bp；GDP 4.3%+股市反弹抽走避险需求，债市14:00 ET收；12月加息25bp约94–97%）",
+    "source": "Yahoo ^TNX/Bloomberg"
+  },
+  "dxy": {
+    "last": 104.04,
+    "chg_pct": 0.12,
+    "source": "Yahoo DX-Y.NYB",
+    "as_of": "2026-11-27T13:20:00-08:00",
+    "note": "约104.0（+0.4%）"
+  },
+  "gold": {
+    "last": 3668.5,
+    "chg_pct": -2.44,
+    "source": "Yahoo GC=F",
+    "as_of": "2026-11-27T13:20:00-08:00",
+    "note": "期金约3668（+2.9%）"
+  },
+  "crypto": {
+    "btc": {
+      "last": 59696,
+      "chg_pct_24h": -2.52,
+      "vs_B": "≤B76000 ≈A60000",
+      "alert": "去重（11/20 提醒价58933）"
+    },
+    "eth": {
+      "last": 1677,
+      "chg_pct_24h": -1.86
+    },
+    "etf_flow": {
+      "date": "2026-11-23",
+      "btc_m": -569.7,
+      "source": "Farside"
+    },
+    "ahr999": {
+      "value": 0.434,
+      "as_of": "2026-11-05",
+      "regime": "BARGAIN",
+      "live_approx": 0.429
+    },
+    "as_of": "2026-11-24T13:22:00-08:00",
+    "fg": {
+      "value": 11,
+      "label": "Extreme Fear",
+      "source": "alternative.me",
+      "as_of": "2026-11-23"
+    }
+  },
+  "btc": {
+    "last": 59818,
+    "chg_pct": -1.63,
+    "note": "CoinGecko 24h；Yahoo 24h 高59,746 低57,613",
+    "source": "CoinGecko",
+    "as_of": "2026-11-27T13:20:00-08:00"
+  },
+  "eth": {
+    "last": 1666.25,
+    "chg_pct": -1.27,
+    "note": "Yahoo ETH-USD，日内低1,617",
+    "source": "Yahoo",
+    "as_of": "2026-11-27T13:20:00-08:00"
+  },
+  "run_id": "20261127T1320-usclose",
+  "asia": {
+    "as_of": "2026-11-27T00:40:00-08:00",
+    "kospi": {
+      "last": 4915.68,
+      "chg_pct": 4.34,
+      "note": "收盘；外资+机构净买，稳市基金扩容预期"
+    },
+    "hsi": {
+      "last": 22694.77,
+      "chg_pct": 2.11,
+      "note": "收盘"
+    },
+    "hstech_chg_pct": 6.45,
+    "sse": {
+      "last": 3606.49,
+      "chg_pct": 3.73
+    },
+    "szse_chg_pct": 7.24,
+    "chinext_chg_pct": 11.61,
+    "csi300_chg_pct": 4.17,
+    "note": "11/27 收盘；国常会首提国家队类平准基金→A股成交>2万亿；韩国拟扩大10万亿韩元稳市基金；Brent约96"
+  },
+  "premarket": {
+    "as_of": "2026-11-24T05:45:00-08:00",
+    "note": "盘前：QQQ 约−2.1%、SPY 约−1.2%（Yahoo 5m）；期货 NQ 约−1.2~−2%、ES 约−0.5~−1%；NVDA 约156.7（−5%）；Brent 约88.6（8/27来最低）；10Y 约4.89–4.93%；CME 12月+25bp 95–98%",
+    "source": "Yahoo chart/CNBC/Yahoo Finance live"
+  },
+  "brent_asia": 96,
+  "futures_note": "10/29 盘前：标普期货 −0.4%、纳指期货 −1.3%、道指期货 −0.2%；VIX 17.1；10Y 5.00%；Brent 前月约 113–114；9 月 PCE 3.6%（核心 3.1%）符合预期，Q3 GDP 3.4%（预期 3.1–3.2%）",
+  "premarket_note_zh": "11/06 05:55 PT 盘前：纳指期货约+1.3%、标普期货约+0.1%、道指期货约−1.0%；VIX约26.9；10Y约4.90；Brent约98.7；非农+16.5万已落地；芯片盘前反弹。",
+  "premarket_note_at": "2026-11-06T05:55:00-08:00",
+  "futures": {
+    "es_pct": 0.5,
+    "nq_pct": 1.0,
+    "ym_pct": 0.3,
+    "note": "盘前约 ES +0.5%、NQ +1%、YM +0.3%（CNBC/Yahoo/Investing 05:40–08:10 ET）",
+    "as_of": "2026-11-30T05:40:00-08:00"
+  },
+  "note_zh": "收盘：纳指约+1.4%、标普约+0.3%、道指约−0.5%、费半约+4.2%；VIX约25.7；10Y约4.86；Brent约98；F&G约23极度恐惧；芯片反弹消化11/5抛售，限建叙事未撤；周线三大指数仍负。",
+  "nfp": {
+    "as_of": "2026-11-06T05:55:00-08:00",
+    "period": "2026-10",
+    "payrolls_k": 165,
+    "consensus_k": 65,
+    "unemployment_pct": 4.1,
+    "ahe_mom_pct": 0.4,
+    "ahe_yoy_pct": 3.1,
+    "revisions_2m_k": 84,
+    "note_zh": "10月非农+16.5万（预期约+6.5万），失业率4.1%，时薪+0.4%/+3.1%，前两月上修合计+8.4万；偏鹰，抬升12月加息辩论"
+  },
+  "volume_note": "11/25 开盘 fetch_volume us n=22 无 flags",
+  "preopen_futures": {
+    "es_chg_pct": -0.3,
+    "nq_chg_pct": -0.9,
+    "us10y": 4.94,
+    "note": "10月CPI环比0.4%/核心0.3%均高于预期，沃勒称核心≥0.3%应考虑加息50基点",
+    "as_of": "2026-11-10T05:50:00-08:00",
+    "source": "Yahoo ES=F/NQ=F/^TNX；Reuters/CoinDesk"
+  },
+  "premarket_note": {
+    "as_of": "2026-11-11T05:50:00-08:00",
+    "text_zh": "盘前 ES 约+0.8%、NQ 约+1.9%；VIX 期货约18.4；Brent 约92.8；退伍军人节美债现货休市"
+  },
+  "premarket_2026_11_12": {
+    "as_of": "2026-11-12T05:55:00-08:00",
+    "es_pct": -0.4,
+    "nq_pct": -0.86,
+    "dow_pct": 0.03,
+    "source": "Reuters 07:03 ET",
+    "brent": 94.25,
+    "ust2y": 4.76,
+    "ust10y": 4.99,
+    "claims": 200000,
+    "note": "英伟达罢免黄仁勋悬而未决拖累科技期货；特朗普称不需要伊朗协议油价反弹"
+  },
+  "preopen": {
+    "as_of": "2026-11-25T05:50:00-08:00",
+    "note": "10月PCE 3.8%/核心3.3%（预期3.2%）；Q3 GDP上修4.3%；初请18.9万（预期20.1万）；12月加息约97%、1月约60%；USTR 301提议14经济体；安霸Q4指引7000-7500万远低于1.12亿",
+    "source": "CNBC/Seeking Alpha/BEA/Reuters"
+  },
+  "us10y": {
+    "last": 4.93,
+    "note": "盘前约4.93%（周五收约4.94%）",
+    "as_of": "2026-11-30T05:40:00-08:00"
+  },
+  "fed": {
+    "dec_hike_prob": 98.9,
+    "note": "CME FedWatch 12/9 加息25bp约98.9%",
+    "as_of": "2026-11-30T05:40:00-08:00"
+  }
+}

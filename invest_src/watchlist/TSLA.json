@@ -1,0 +1,186 @@
+{
+  "ticker": "TSLA",
+  "name": "Tesla",
+  "markets": [
+    "US"
+  ],
+  "asset_class": "equity",
+  "currency": "USD",
+  "status": "watch",
+  "target_buy": 340.0,
+  "fair_value_band": {
+    "low": 125,
+    "high": 600
+  },
+  "thesis": "整车+能源地板与FSD/Robotaxi期权分层。概率表：纯OEM30%/混合渐进40%/Robotaxi雏形20%/机器人叙事10%。利润与FCF弱，非经典价值；NHTSA对Cybercab形态是近端硬节点。",
+  "key_risks": [
+    "Cybercab监管卡住",
+    "汽车毛利/FCF恶化",
+    "FSD/Robotaxi兑现不及",
+    "价格战与竞争",
+    "治理与稀释"
+  ],
+  "competitors": [
+    "BYD",
+    "GM",
+    "F"
+  ],
+  "last_price": 364.7,
+  "last_price_at": "2026-12-08T13:00:00-08:00",
+  "last_analysis_at": "2026-12-07T05:50:00-08:00",
+  "analysis_summary": "2026-12-07 合并谈判终止（8-K），签约分支移除；溢价从未进 base，情景 30/40/20/10 与 A200/B340 维持。",
+  "latest_verdict": "与 SpaceX 合并谈判终止后，卖方开始只按独立业务定价，法巴降至跑输大盘，理由是未来几年数百亿美元的现金消耗和 AI 进展兑现风险。基准估值从未计入合并溢价，判断不变。下一个硬节点是12月15日欧盟 FSD 全境批准表决，通过会改善欧洲需求，否决则可能波及现有12国的 FSD 准入。",
+  "updates": [
+    {
+      "ts": "2026-12-08T05:50:00-08:00",
+      "title_zh": "法巴降至跑输大盘，欧盟 FSD 表决定在12月15日",
+      "text_zh": "法巴把特斯拉从中性降到跑输大盘、目标价268，只因移除约152美元每股的合并溢价，盈利预测不变。我方基准从未计入溢价，不调整。新增12月15日欧盟 FSD 表决为检查点，结果双向影响欧洲需求和现有准入。",
+      "detail_md": "## 2026-12-08 开盘前\n- 法巴 Exane：Neutral→Underperform，PT $268；现金消耗 2026 约 40 亿、至 2028 累计约 290 亿\n- 街低维持 GLJ $25（钉住）\n- 检查点：2026-12-15 欧盟 FSD 表决",
+      "has_detail": true
+    },
+    {
+      "ts": "2026-12-07T05:50:00-08:00",
+      "title_zh": "与 SpaceX 合并谈判终止",
+      "text_zh": "特斯拉 8-K 称双方未能就估值等条款达成一致，终止合并讨论、解散特别委员会；溢价从未计入基准，情景与估值不变。",
+      "detail_md": "- 8-K 12/7：未能就估值等关键条款达成一致，终止讨论，特别委员会解散、顾问聘用结束\n- 盘前约 375，回吐此前两周约 23% 涨幅的大部分\n- 判断：合并溢价从未进 base，情景 30/40/20/10 不改\n- 检查点：Robotaxi 扩城、Cybercab 交付、1 月初四季度交付",
+      "has_detail": true
+    },
+    {
+      "ts": "2026-12-04T05:45:00-08:00",
+      "title_zh": "年会未公布合并条款",
+      "text_zh": "12/3 年会董事长称与 SpaceX 尚无协议、不能保证合并；两家委员会目标圣诞前宣布全股票交易，换股比例仍是核心分歧，情景不改。",
+      "detail_md": "- 事实：Denholm 称顾问有进展但未达成协议；CNBC 称独立委员会目标圣诞前宣布\n- 条款：按现价约 3.05 股 SPCX 换 1 股 TSLA，特斯拉股东要约 20% 溢价（约 3.66 股）\n- 判断：溢价仍以 SPCX 股票兑现，签约前不计入；情景权重不改\n- 检查点：圣诞前是否签约、换股比例、中国审批",
+      "has_detail": true
+    },
+    {
+      "ts": "2026-11-30T05:40:00-08:00",
+      "title_zh": "合并条款区间见报，年会成节点",
+      "text_zh": "WSJ：与SpaceX接近全股票合并，需约20%溢价、约3.6股SPCX换1股，部分参与者希望12/3年会前谈定。溢价以SPCX股票支付，签约前不进基准；签约后B取340与换股比例乘SPCX的B两者中较低者。",
+      "detail_md": "- 事实：WSJ 11/29；特斯拉作价约1.9万亿美元；需全部已发行股份过半赞成（Musk约20%投票权）；欧盟、中国（SpaceX军方合同）、德州候任AG审查。\n- 判断：情景权重不改；A/B维持。签约后 B = min(340, 比例×SPCX B 105)，3.6倍时约378仍取340，比例低于约3.2倍时以换算值为准。\n- 检查点：12/3年会是否公布条款、是否含现金、中国业务隔离方案。\n- 已写入 analysis/TSLA.md 11/30 节点记录。",
+      "has_detail": true
+    },
+    {
+      "ts": "2026-11-24T06:45:00-08:00",
+      "title_zh": "合并谈判正式化",
+      "text_zh": "FT：两家由五名独立董事组成特别委员会谈判全股票合并，Evercore 为特斯拉顾问，仍无条款；UBS 目标价升至430。",
+      "detail_md": "- 特斯拉委员会：Denholm、Wilson-Thompson、Hartung（Evercore）\n- SpaceX 委员会：Botha、Glein（摩根士丹利、高盛）\n- 合并体约 3.5 万亿美元，评估换股比例\n- UBS 中性 PT 425→430；街低 GLJ $25 pinned 未动",
+      "has_detail": true
+    },
+    {
+      "ts": "2026-11-24T05:45:00-08:00",
+      "title_zh": "Seaport 首次覆盖给买入",
+      "text_zh": "Seaport Global 首次覆盖特斯拉给买入、目标475，落在街带内；属卖方情绪，不改情景权重。",
+      "detail_md": "- Benzinga 11/24：Seaport Global（Ron Jewsikow）首次覆盖 Buy，PT $475\n- 街带 $25（GLJ Sell，pinned）– $600 不变；S&P 均值约 417.5",
+      "has_detail": true
+    },
+    {
+      "ts": "2026-11-23T13:20:00-08:00",
+      "title_zh": "FSD v15 推送早期用户",
+      "text_zh": "FSD v15 开始推送给早期体验用户、12 月更广泛开放，马斯克称安全关键场景处理提升 25 倍；属产品叙事，尚未体现为付费率或 Robotaxi 运营数据，情景权重不调。",
+      "detail_md": "- Investing.com 11/23：FSD v15 端到端架构重写、视觉编码器升级，先推 Early Access，12 月扩大\n- 马斯克称安全关键场景处理提升 25 倍（未经第三方验证）\n- 同日 SpaceX 收购特斯拉的炒作延续（未证实，无条款）；汇丰 11/20 已升持有\n- 街低仍为 GLJ Sell $25（pinned）",
+      "has_detail": true
+    },
+    {
+      "ts": "2026-11-20T05:45:00-08:00",
+      "title_zh": "汇丰上调至持有",
+      "text_zh": "汇丰把评级从减持上调到持有，理由是 SpaceX 合并审议让股价叙事转向潜在收购价，但称合并战略逻辑不清、融资可能更难，假设动机是控制权。",
+      "detail_md": "- CNBC 11/20 分析师要点：HSBC Reduce→Hold；目标价未披露。\n- 街低仍为 GLJ Sell $25（11/13），不覆盖。\n- 合并仍处特别委员会谈判阶段，无条款；情景权重不调。",
+      "has_detail": true
+    },
+    {
+      "ts": "2026-11-16T05:55:00-08:00",
+      "title_zh": "街低同步 GLJ 卖出目标25",
+      "text_zh": "GLJ Research 11/13 维持卖出、目标25，是街上唯一的极端看空派，理由一贯是汽车主业利润萎缩、估值靠 Robotaxi 与机器人想象。共识区间没有变化，记作看空离群值，不改变我们对汽车主业中周期盈利的判断。",
+      "detail_md": "- GLJ Research（Gordon Johnson）Sell，维持 $25（2026-11-13，TipRanks）\n- S&P 汇总：低 128.11 / 均 412.48 / 高 600（stockanalysis 2026-11-16）\n- 处理：按 Sell 离群值同步 street_pt_low（同 VRT GLJ $188 先例），A/B 未受影响",
+      "has_detail": true
+    },
+    {
+      "ts": "2026-11-12T17:55:00-08:00",
+      "title_zh": "合并谈判推进，最早12月宣布",
+      "text_zh": "彭博称与SpaceX合并谈判推进，最早12月宣布、也可能推到2027年初；关键变量是特斯拉股东能换到多少SpaceX股票，以及中国业务如何隔离。无条款前仍按并购想象处理，不进base。",
+      "detail_md": "- 来源：Bloomberg 11/12 美东傍晚（经 Investing.com、The Verge、Yahoo/Stocktwits 转载）\n- 进展：董事会与顾问敲定条款与治理结构；时间表最早 12 月，备选 2027 年初；未达成最终协议\n- 障碍：特斯拉中国制造与 SpaceX 美国政府/国防合同的隔离（摩根大通 Gupta 10 月报告）；民主党国会调查马斯克\n- 判断：并购节点由「讨论」升到「推进中」，但无换股比例，双方情景权重暂不调整；签约当天按并购配对规则重导（目标/收购方合并为一个提醒单位）",
+      "has_detail": true
+    },
+    {
+      "ts": "2026-10-26T05:55:00-07:00",
+      "title_zh": "Barclays 升至增持、目标 450",
+      "text_zh": "Barclays 10/26 把特斯拉从均配升到增持、目标370→450，理由是 SpaceX 并购想象和 Robotaxi 进展，属叙事型上调、在街带内，盘前涨约2%。A/B 不改。",
+      "detail_md": "",
+      "has_detail": false
+    },
+    {
+      "ts": "2026-10-22T08:05:00-07:00",
+      "title_zh": "Q3 节点重估：Robotaxi 进度上调，Optimus 推迟",
+      "text_zh": "电话会后重估：2026资本开支降到约200亿、自由现金流15.3亿；无安全员里程增8倍、Cybercab 扩城，Robotaxi 平台情景 20%→23%；Optimus 外部交付推到2027年底，机器人叙事情景 10%→8%；Terafab 长期投入可能超1000亿并备300亿借款额度，计入未来稀释与杠杆风险。A200/B340 不改。",
+      "detail_md": "见 analysis/TSLA.md「2026-10-22 节点重估 · Q3 电话会后」：情景权重 29/40/23/8，检查点逐条回答。",
+      "has_detail": true
+    },
+    {
+      "ts": "2026-10-21T13:12:00-07:00",
+      "title_zh": "Q3 自由现金流意外转正",
+      "text_zh": "收入280.5亿基本持平预期，调整后每股0.48（预期0.44），自由现金流15.3亿远好于预期的负49亿，原因是当季资本开支47亿低于预期；全年资本开支仍超250亿。盘后约涨1%，明早按节点复核。",
+      "detail_md": "## 10/21 13:12 PT · Q3 公告\n\n- 收入 $28.05B（彭博一致预期 $28.13B）；调整后每股 **$0.48**（预期 $0.44）；调整后 EBITDA $3.90B（预期 $3.66B）\n- 自由现金流 **$1.53B**（预期 −$4.92B）；资本开支 **$4.73B**（预期 $7.96B）；全年资本开支指引仍 >$25B（Optimus、AI 算力、Cybercab、与 SpaceX 合建 Terafab）\n- Q3 交付 486,532（−2%，共识 463k）；储能 13.7GWh\n- 马斯克：SpaceX 与特斯拉各设特别委员会讨论合并，不应视为确定\n- NHTSA Cybercab 自我认证 21 项问询，答复 10/30 到期\n- 盘后约 $390.5（+1.0%）（Yahoo 13:13 PT）；电话会 17:30 ET\n- 注：另有一篇发布时间早于财报的第三方稿称每股 0.50 不及预期、盘后跌 4%，与公司数据不符，未采用\n\n来源：https://finance.yahoo.com/markets/stocks/article/tesla-reports-q3-earnings-beat-free-cash-flow-and-capex-better-than-expected-200715033.html",
+      "has_detail": true
+    },
+    {
+      "ts": "2026-10-02T09:08:00-07:00",
+      "title_zh": "Q3交付486,532 beat · 欧暖对冲美中",
+      "text_zh": "交付486,532（共识~46.2万）；欧洲回暖旁证；不改A200/B340；现价≫B。",
+      "detail_md": "## 判断更新（2026-10-02 ~09:08 PT）\n\n- **事实：** 特斯拉披露 Q3'26 交付 **486,532**、产量 **464,391**；共识约 **461,974**（Investing/TechCrunch）。\n- **机制：** 欧洲注册回暖（法 Model Y 等）对冲美/中偏弱；同比仍低于去年同期冲刺季 ~497k。\n- **贝叶斯：** 汽车现金引擎「偏弱」权重略下修，但市值仍主要由自动驾驶/机器人期权支撑——单季交付beat≠打开OEM倍数重估。\n- **轨：** A**200**/B**340** 不变；现价 ~$373 ≫ B，不入买区提醒。\n- **近端：** **10/15** Roadster 再发布 · **10/20** 财报。",
+      "has_detail": true
+    },
+    {
+      "ts": "2026-09-15T18:30:00-07:00",
+      "title_zh": "深度重写",
+      "text_zh": "市值仍主要由自动驾驶/机器人期权支撑，而汽车现金引擎偏弱；Cybercab量产叙事与NHTSA合法性质询对撞，近端应按概率加权OEM地板而非把管理层交付时间表当基准。",
+      "detail_md": "## 深度重写 · 2026-09-15 PT\n\n深度重写：Robotaxi vs OEM概率表落地；双轨维持A200/B340。Cybercab生产与监管质询并存，已实现FSD ARR撑不起大部分市值。\n\n**Verdict:** 市值仍主要由自动驾驶/机器人期权支撑，而汽车现金引擎偏弱；Cybercab量产叙事与NHTSA合法性质询对撞，近端应按概率加权OEM地板而非把管理层交付时间表当基准。\n\n详见 `analysis/TSLA.md`（情景概率、事件日历、证伪条件）。A/B **未修订**。",
+      "has_detail": true
+    },
+    {
+      "ts": "2026-09-15T13:45:00-07:00",
+      "title_zh": "双轨目标A/B落地",
+      "text_zh": "设双轨：A$200（车+能源地板）/B$340（约30%离峰）；alert=B。",
+      "detail_md": "## 双轨目标 A/B · 2026-09-15\n\n### 输入\n- 现价 / 1Y 高：约 **$357** / **$499**；离峰约 **28.5%**\n- 街目标（StockAnalysis，46 家）：低 **$125** / 均 **$390** / 高 **$600**\n- FSD 备忘（`TSLA_FSD_valuation_2026-09-14.md`）：车+能源地板耐心线 **$200**\n\n### A → **$200**（沿用车+能源地板）\n### B → **$340**\n≈ **30% 离峰**（$499×0.70≈$349）取整偏严；低于街均 $390，**不用**极端街低 $125（卖方极端空）。\n\n**target_buy = $340**。公允带维持街离散 **$125–600** 作期权/尾部参照。",
+      "has_detail": true
+    },
+    {
+      "ts": "2026-09-10T17:55:00-07:00",
+      "title_zh": "初始建档；目标买入 $200。",
+      "text_zh": "初始建档；目标买入 $200。",
+      "detail_md": "",
+      "has_detail": false
+    }
+  ],
+  "notes": "Research batch D 2026-09-10; AB dual-track 2026-09-15: A=200 B=340",
+  "target_a": 200.0,
+  "target_b": 340.0,
+  "street_pt_low": 25.0,
+  "street_pt_high": 600.0,
+  "street_pt_avg": 421.98,
+  "street_pt_source": "stockanalysis (S&P Global) sweep 2026-11-16; recent: Gordon Johnson GLJ Research GLJ Research | Sell Maintains $25 Nov 13, 2026；12/8 法巴 Exane 降至跑输大盘 PT $268（James Picariello，仅移除合并溢价；高于钉住街低 GLJ $25，街低不变）；Baird 中性 475→375、摩根大通 430→380、Wedbush 500（12/7）",
+  "last_change_pct": -1.31,
+  "last_chg_pct": -1.31,
+  "price_as_of": "2026-10-28T10:00:00-07:00",
+  "prev_close": 407.46,
+  "last_price_as_of": "2026-10-28T10:00:00-07:00",
+  "last_price_source": "Nasdaq premarket",
+  "last_price_ts": "2026-10-28T10:00:00-07:00",
+  "price_chg_pct": -1.31,
+  "price_source": "Yahoo chart meta TSLA（previousClose 基准）",
+  "last_price_chg_pct": -1.31,
+  "price": 376.3,
+  "as_of": "2026-10-28T10:00:00-07:00",
+  "chg_pct": -1.31,
+  "day_change_pct": -0.93,
+  "previous_close": 368.12,
+  "quote_as_of": "2026-11-05T05:49:43-08:00",
+  "quote_source": "Nasdaq premarket",
+  "day_low": 397.18,
+  "day_high": 410.85,
+  "day_chg_pct": -1.31,
+  "updated_at": "2026-10-28T06:50:00-07:00",
+  "day_change_basis": "day",
+  "day_change_price": 364.7,
+  "day_change_as_of": "2026-12-08T13:00:00-08:00",
+  "street_pt_low_pinned": true
+}

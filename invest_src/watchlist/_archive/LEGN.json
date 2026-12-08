@@ -1,0 +1,120 @@
+{
+  "ticker": "LEGN",
+  "name": "Legend Biotech",
+  "markets": [
+    "US"
+  ],
+  "asset_class": "equity",
+  "currency": "USD",
+  "status": "watch",
+  "target_a": 14,
+  "target_b": 20,
+  "target_buy": 20,
+  "fair_value_band": {
+    "low": 14,
+    "high": 50
+  },
+  "thesis": "CARVYKTI（JNJ）商业化BCMA CAR-T；强季报后倍数仍压缩。主动定价：06增发@$29.35稀释、07黄颖辞任/09张Ingrid接任、年末GILD/ACLX anito-cel PDUFA~12/23。价值留竞争失败折扣，操作贴街低下方。",
+  "key_risks": [
+    "anito-cel 2026-12-23 PDUFA",
+    "CARVYKTI份额与毛利波动",
+    "新CEO执行",
+    "再融资/稀释",
+    "双抗路径替代"
+  ],
+  "competitors": [
+    "JNJ",
+    "GILD",
+    "BMY",
+    "ACLX"
+  ],
+  "last_price": 22.46,
+  "last_price_at": "2026-10-29T10:01:23-07:00",
+  "last_analysis_at": "2026-09-15T18:30:00-07:00",
+  "analysis_summary": "深度重写：情景份额守住35%/侵蚀仍在30%/竞品重创25%/再融资困境10%。双轨维持A14/B20。$14压力测试仍可支持。",
+  "latest_verdict": "传奇生物近期下跌没有公司层面原因，更像生物医药随利率与风险偏好承压；FDA放行LB2501在体CAR-T临床、HC Wainwright上调Q3与Q4盈利预估都偏正面。CARVYKTI Q3约7.1亿美元的放量斜率仍在。下一检验是Q3财报与anito-cel审批。",
+  "updates": [
+    {
+      "ts": "2026-10-16T08:15:00-07:00",
+      "title_zh": "操作区加深约2.6% · 重提醒",
+      "text_zh": "现价约18.80（-5.1%）仍≤B20，较07:13提醒价19.3再弱约2.6%，达加深门槛。无新公司催化剂；近端仍看 anito-cel PDUFA（约12/23）与 CARVYKTI 放量。A14/B20不改。",
+      "source": "us_cash poll",
+      "kind": "buy_deepen"
+    },
+    {
+      "ts": "2026-10-12T13:16:00-07:00",
+      "title_zh": "操作买区加深约2.1% · 重提醒",
+      "text_zh": "现价约17.8（−4.4%）仍≤B20，较10/8提醒价18.18再弱约2.1%，达加深门槛。无新公司催化剂；近端仍看anito-cel PDUFA（约12/23）与CARVYKTI五年耐久。A14/B20不改。"
+    },
+    {
+      "ts": "2026-10-02T10:03:00-07:00",
+      "title_zh": "CARTITUDE-2 五年耐久 · 买区同会话去重",
+      "text_zh": "五年随访约50%存活且无进展（无维持）；加固耐久叙事，不改A14/B20。LIVE~$18.70≤B20（DEDUPED vs09:08）。",
+      "detail_md": "### 临床\n- CARTITUDE-2 Cohort A 五年随访（Simply Wall St/二次源 2026-10-02）：约 **50%** R/R MM 患者单次 CARVYKTI 后五年仍存活且无进展、无需维持治疗。\n- 与既有前线推进（CARTITUDE-5/6）叙事同向；**不**单独解除竞品 PDUFA 折价。\n\n### 价\n- LIVE ~**$18.70**（约 **-3.2%**）≤操作轨 B**20**（A**14**）\n- 较 09:08 提醒价 **$18.97** 约 **−1.4%** → 同会话去重，不重推\n\n### 判断\n- 耐久数据上调「特许经营驻留」权重；近端仍盯 anito-cel **PDUFA~12/23** 与制造/准入执行\n- **不改** A**14**/B**20**\n"
+    },
+    {
+      "ts": "2026-09-15T18:30:00-07:00",
+      "title_zh": "深度重写",
+      "text_zh": "盈利拐点已被快速计价，股价更反映年末anito-cel PDUFA与治理换帅后的证明期；增发加固了现金却留下高位稀释记忆，强打印不等于打开倍数，竞争折价解除前只按残值与现金纪律分批。",
+      "detail_md": "## 深度重写 · 2026-09-15 PT\n\n深度重写：情景份额守住35%/侵蚀仍在30%/竞品重创25%/再融资困境10%。双轨维持A14/B20。$14压力测试仍可支持。\n\n**Verdict:** 盈利拐点已被快速计价，股价更反映年末anito-cel PDUFA与治理换帅后的证明期；增发加固了现金却留下高位稀释记忆，强打印不等于打开倍数，竞争折价解除前只按残值与现金纪律分批。\n\n详见 `analysis/LEGN.md`（情景概率、事件日历、证伪条件）。A/B **未修订**。\n"
+    },
+    {
+      "ts": "2026-09-15T14:35:00-07:00",
+      "title_zh": "深挖：竞品PDUFA·CEO·增发·$14压力测试",
+      "text_zh": "维持A$14/B$20。anito-cel PDUFA~12/23；Huang辞任后张Ingrid接任；增发@$29.35；财报反弹后再跌至~$18。$14仍可作失败底。",
+      "detail_md": "## LEGN 深挖更新 · 2026-09-15\n\n### 竞争（年末 FDA）\n- **Gilead/Kite–Arcellx anito-cel**：4L+ R/R MM，**PDUFA ~2026-12-23**。叙事：疗效可比、延迟神经毒性更少、门诊+Kite 产能。CARVYKTI 仍有 2L+ 与 OS 领先，但是明确日历风险。\n- 存量：Abecma、BCMA/双抗路径竞争。\n\n### CEO\n- **07-24/27**：Ying Huang 辞任 → Alan Bash 临时 CEO；当日约 **-13%**。\n- **09-15**：Novartis 背景 **Ingrid Zhang** 任永久 CEO；Bash 回 CARVYKTI 总裁。\n\n### 增发稀释\n- **06-17**：7.7M ADS @ **$29.35**，净募约 **$212M**（现价远低于增发价 → 高位稀释体感强，但现金加固）。\n\n### 价格路径\n- Q2 盈利拐点（营收 ~$387.5M、净利 ~$33.2M、CARVYKTI 净贸易 ~$657M）→ **08-11** 反弹至约 **$22** 一带。\n- 随后竞争/治理/倍数压缩 → **09-15 收 $17.67**（靠近 52 周低）。\n\n### $14 压力测试 → **维持 A/B**\n- 现金+定存 ~$965M ≈ **~$5**/ADS（~194.5M ADS）；账面权益 ~$6.3/ADS。\n- 竞争/临床失败时仍有 CARVYKTI+JNJ 残值 → 深度压力约 **$10–14**。\n- **A $14 仍可支持**；极端清算更近 $4–7，但非基准。**不修订** A $14 / B $20。\n"
+    },
+    {
+      "ts": "2026-09-15T14:05:00-07:00",
+      "title_zh": "初始建档 · 双轨 A/B",
+      "text_zh": "建档：A$14（价值）/ B$20（操作=target_buy）；公允带$14–$50。",
+      "detail_md": "## 双轨目标 A/B · 2026-09-15\n\n### 锚点\n- 现价约 **$17.67**（Yahoo/stockanalysis 2026-09-15）\n- 52周约 **$16.24–$37.50**（Yahoo）\n- 街目标：均 **$49.25**、低 **$24**、高 **$78**（stockanalysis，15 家）；UBS Hold $28、MS $48、GS $41\n- Q2'26 营收约 **$387.5M**、EPS **$0.18**（公司报告/二次源）；下季指引侧偏软\n\n### A · 价值\n- 临床/竞争失败与融资稀释的耐心底 → **target_a = $14**（低于 52 周低）\n\n### B · 操作\n- 街低 $24 再打折的操作带（已接近现价）→ **target_b = $20**（= target_buy）\n\n### 公允带\n**$14–$50**（价值底 → 街中枢附近）\n"
+    },
+    {
+      "ts": "2026-10-13T07:22:00-07:00",
+      "title_zh": "CARVYKTI Q3 初步净销售约7.1亿美元",
+      "text_zh": "6-K：Q3 净贸易销售约7.1亿美元（Q2 约6.57亿，环比约+8%，Janssen 口径、未审计）；确认放量未被竞品预期打断，形态「份额守住+管线推进」35%→38%；A/B 不改。",
+      "detail_md": "## 10/13 CARVYKTI 初步季销\n\n- Legend 10/13 6-K：Q3'26 CARVYKTI 净贸易销售约 **$710M**（Q2 约 $657M，环比约 +8%）；数据来自 Janssen，初步未审计，公司确认的收入/毛利可能不同。\n- 股价反应：约 17.86（+0.3%），市场仍为 anito-cel PDUFA（约 12/23）与新 CEO 证明期折价。\n- 街：JPMorgan 近期目标下调至 $33、维持 Neutral（街带内）。\n- 情景：份额守住+管线推进 35→**38%**；竞争侵蚀 30%；显著分流 25→**22%**；再融资/合作恶化 10%。\n- A14/B20 不改：一季环比增长不改变年末竞品硬日历，B 仍是街低下方操作线。"
+    },
+    {
+      "ts": "2026-10-19T07:07:00-07:00",
+      "title_zh": "无新消息续跌，操作区加深",
+      "text_zh": "开盘约18.36，较10/16提醒价18.80再低约2.3%；近期 FDA 放行 LB2501 IND、HC Wainwright 上调盈利预估均偏正面，跌因是板块与风险偏好。",
+      "detail_md": "- 价格：10/19 07:07 PT 约 18.36（前收 18.48），较 10/16 08:15 提醒价 18.80 低约 2.3%，≤B20、>A14\n- 消息：当日无公司公告；10/15 FDA 放行 LB2501（CD19/CD20 双靶在体 CAR-T）IND；HC Wainwright 维持买入 $65、Q3 EPS −0.02→0.02、Q4 0.06→0.08；Barclays 10/13 74→68（增持）；RBC 10/8 58→56\n- 判断：thesis 未变，属板块与风险偏好拖累"
+    }
+  ],
+  "notes": "Onboard 2026-09-15; Dual-track A=14 B=20; deep dive 2026-09-15 keeps A/B; CARVYKTI/JNJ; Arabic digits in verdict",
+  "last_alerted_at": "2026-10-19T07:07:00-07:00",
+  "last_alert_price": 18.36,
+  "street_pt_low": 24.0,
+  "street_pt_high": 68.0,
+  "street_pt_avg": 45.73,
+  "street_pt_source": "stockanalysis (S&P Global) sweep 2026-10-13（高 74→68、均 46.9→45.73，共识高下修非具名离群）；JPMorgan Neutral 降至 $33（10/12 前后，街带内）",
+  "last_change_pct": 3.99,
+  "last_chg_pct": 3.99,
+  "price_as_of": "2026-10-28T10:00:00-07:00",
+  "prev_close": 21.56,
+  "last_price_as_of": "2026-10-28T10:00:00-07:00",
+  "last_price_source": "Yahoo chart meta 2026-10-28 盘中（09:59 PT）",
+  "last_price_ts": "2026-10-28T10:00:00-07:00",
+  "last_alert_session": "us_cash",
+  "last_alert_reason": "操作区加深≥2%（18.36 vs 18.80），无公司新闻",
+  "price_chg_pct": 3.99,
+  "price_source": "Yahoo chart meta LEGN（previousClose 基准）",
+  "last_price_chg_pct": 3.99,
+  "last_alert_kind": "deepen",
+  "price": 22.42,
+  "as_of": "2026-10-28T10:00:00-07:00",
+  "chg_pct": 3.99,
+  "day_change_pct": -0.31,
+  "previous_close": 22.53,
+  "quote_as_of": "2026-10-28T10:00:00-07:00",
+  "quote_source": "Yahoo chart meta 2026-10-28 盘中（09:59 PT）",
+  "day_low": 20.911,
+  "day_high": 22.98,
+  "day_chg_pct": 3.99,
+  "updated_at": "2026-10-28T06:50:00-07:00",
+  "day_change_basis": "day",
+  "day_change_price": 22.46,
+  "day_change_as_of": "2026-10-29T10:01:23-07:00"
+}

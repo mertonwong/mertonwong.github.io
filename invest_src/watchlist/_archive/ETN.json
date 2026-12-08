@@ -1,0 +1,99 @@
+{
+  "ticker": "ETN",
+  "name": "Eaton / 伊顿",
+  "markets": [
+    "US"
+  ],
+  "asset_class": "equity",
+  "currency": "USD",
+  "status": "watch",
+  "target_buy": 335,
+  "target_a": 265,
+  "target_b": 335,
+  "fair_value_band": {
+    "low": 260,
+    "high": 480
+  },
+  "street_pt_low": 333,
+  "street_pt_high": 534,
+  "street_pt_avg": 479.57,
+  "street_pt_source": "stockanalysis / S&P Global 2026-09-25 (27 analysts); TipRanks recent-11 low~$392 avg~$490 high$534",
+  "thesis": "电气化+AI 数据中心配电/UPS/母线/预集成机柜（含 Fibrebond/Boyd）与航空双引擎，电气美洲高利润率与厚 backlog 真实；但现价约 32× 前瞻调整盈利、峰值工业倍数，Mobility RMT 前仍混杂汽车拖累。按中周期剃峰定价值轨，操作轨用约 30% 离峰+街低剃头，拒在现价把超大规模 CapEx 永续化。",
+  "key_risks": [
+    "超大规模/托管 DC CapEx 放缓或订单延期取消",
+    "峰值倍数（约 32×+ fwd 调整 PE）与 AI 电力叙事退潮",
+    "Schneider/ABB/Vertiv/Hubbell 等扩产压缩电气稀缺租金",
+    "Boyd Thermal / Fibrebond / Ultra PCS 整合与商誉/摊销拖累",
+    "Mobility–Dana RMT 交割延期、条款变动或分拆后利润率光学",
+    "关税/贸易政策与公用事业/住宅商业周期下行",
+    "客户集中（超大规模）与项目确认时点波动"
+  ],
+  "competitors": [
+    "SCHN",
+    "ABB",
+    "VRT",
+    "HUBB",
+    "NVT",
+    "SIEMENS",
+    "LEGRAND"
+  ],
+  "last_price": 336.88,
+  "last_price_at": "2026-11-16T13:00:02-08:00",
+  "last_price_as_of": "2026-10-28T10:00:00-07:00",
+  "last_price_ts": "2026-10-28T10:00:00-07:00",
+  "last_price_source": "Nasdaq premarket",
+  "prev_close": 384.2,
+  "price_chg_pct": 2.68,
+  "last_price_chg_pct": 2.68,
+  "last_chg_pct": 2.68,
+  "last_change_pct": 2.68,
+  "price_as_of": "2026-10-28T10:00:00-07:00",
+  "price_source": "Yahoo chart meta ETN（previousClose 基准）",
+  "last_analysis_at": "2026-11-09T17:00:23-08:00",
+  "analysis_summary": "11/9 收尾：A 265（中周期 EPS 11.0 × 24，对指引中枢剃 20%）/ B 335 维持；情景 30/40/15/15→28/42/15/15。",
+  "latest_verdict": "美国新机房推迟会压低数据中心订单的斜率，积压在手的项目更可能推迟交付而不是取消；对冲是公用事业输配电投资，要求数据中心为电网付费的许可改革和州一级规则都在推高这部分需求。价值位用的中周期盈利已比本年指引中枢剃掉两成，正是为人工智能资本开支放缓准备的，限建属于同一类风险，没有超出，所以价值位和操作位维持，情景里挪两个百分点到中周期回归。2月初四季报的数据中心订单是检验点。",
+  "updates": [
+    {
+      "ts": "2026-09-25T13:40:00-07:00",
+      "title_zh": "初始深写建档 · 峰值周期保守双轨",
+      "text_zh": "首次纳入观察：电气化+AI 机房配电/UPS；A$260 中周期 / B$335 离峰+街低剃头；现价约$440 高于操作轨。",
+      "detail_md": "## ETN 初始深写 · 2026-09-25 PT\n\n### 现价与街侧\n- 收盘 **$439.98**（约平；Yahoo/stockanalysis 2026-09-25 美股收盘）；盘后 Nasdaq 旁证约 **$435**\n- 52 周高 **$478**（约 **−8%** 离峰）；阶段收盘高约 **$460**（2026-08-12 一带）\n- 街侧（stockanalysis / S&P Global，约 27 家，2026-09-25）：低 **$333** / 均 **$479.57** / 中位 **$487** / 高 **$534**\n- TipRanks 近 3 月（约 11 家）：低 **$392** / 均 **~$490** / 高 **$534** — 操作参考用近期低档 **$392**，S&P 全样本低档 **$333** 含更旧/偏空尾\n- 近期动作：UBS 升至 **$515**（9/7）、MS **$520**、Bernstein **$534**、BofA **$490**（9/25）、Wells 新开 **$503**（9/24）\n\n### 业绩锚（公司 8-K / Exhibit 99 · 2026-07-31）\n- **Q2 FY26**：销售额 **$85.3 亿**（+21%；有机 +14%）；调整 EPS **$3.15**（GAAP **$2.11**）；分部利润率 **23.1%**\n- Electrical Americas：**$39.5 亿**（有机 +18%），利润率 **27.5%**（序增 +190bp）；12 月滚动订单有机 +**41%**；backlog +**33%** YoY\n- Electrical Global：**$25.2 亿**（有机 +18% + Boyd Thermal 并表约 +25%）；订单 +**33%**；backlog +**103%**（含 Boyd）\n- Aerospace：**$12.2 亿**（有机 +7%）；订单 +**17%**；backlog +**28%**；book-to-bill **1.2**\n- Mobility（原 Vehicle+eMobility）：**$8.41 亿**（有机 −2%）— 已公告与 Dana 的 RMT，预计 **2027 Q1** 交割\n- 电气板块 DC：订单约 **+85%**、收入约 **+65%** YoY（分析师材料旁证）；美国 DC backlog 叙事约 **307 GW** / ~15 年建造节奏（仅约 20% 近端转化）\n- **FY26 指引**：有机增长 **11–13%**；分部利润率 **24.1–24.5%**；调整 EPS **$13.40–13.60**；GAAP EPS **$10.36–10.56**；Q3 调整 EPS **$3.46–3.56**\n- 街侧 FY26E 调整 EPS ~**$13.55**、营收 ~**$326 亿** → 现价 fwd PE ~**32.5×**；FY27E EPS 旁证 ~**$16.1**；FCF 指引约 **$39–43 亿** → FCF 收益率约 **2.3–2.5%**；fwd EV/EBITDA 旁证约 **22×** 量级\n\n### A → $260（中周期价值）\n- 假设：AI/超大规模 CapEx 斜率回落后，调整 EPS 向 **~$10.5–11** 常态化（相对峰值指引约剃 **20%**，仍保留电气化/公用事业/航空结构增速）× 优质工业 **~23–25×** → 约 **$240–275**\n- 交叉：约 **19×** 峰值 FY26 调整 EPS $13.50 ≈ **$257**（拒用峰值 30×+）\n- **A = $260**\n\n### B → $335（峰值周期操作 · 保守）\n- **$478 × 0.70 ≈ $335**（约 **30%** 离峰）\n- TipRanks 近期街低 **$392** 再剃约 **15%** → ~**$333**；与 S&P 全样本低档 **$333** 重合带\n- **B = $335** = `target_buy`；**刻意低于近期街侧活跃低档**，避免现价附近松 B 立刻告警后再砍轨\n- 现价 **$440 ≫ B** → **不触发**买入区\n\n### 公允带\n**$260–$480**（上沿贴近街均下方，不作买入锚）\n\n详见 `analysis/ETN.md` 与 `ETN_AB_targets_2026-09-25.md`。\n"
+    },
+    {
+      "ts": "2026-11-03T06:05:00-08:00",
+      "title_zh": "三季度超预期并上调全年指引",
+      "text_zh": "有机增长、利润率、订单与积压全面超过 Q3 检查点；情景改为 30/40/15/15，价值位 260→265，操作位 335 维持。",
+      "detail_md": "- 销售 $8.9B（+28%），有机 +19%（检查点 13.5–15.5%），调整 EPS $3.68（检查点 $3.46–3.56）\n- 分部利润率 25.3% 创纪录，电气美洲 29.8%\n- 12 个月滚动订单：电气美洲 +39%、电气全球 +51%、航空 +20%；积压电气 +46%、航空 +33%；电气 book-to-bill 约 1.2\n- 指引：FY26 有机 13–15%、调整 EPS $13.70–13.80；Q4 有机 13–15%、EPS $4.05–4.15；收购 COL Group（欧洲中压分销）\n- 情景：A 25→30% / B 40% / C 20→15% / D 15%\n- 价值位 $265：中周期 EPS 约 $11（指引中枢 $13.75 剃 20%）× 24 倍；操作位 $335 维持（峰值周期纪律，约离峰 30%）\n- 盘前约 $375–379（+2% 至 +3.4%）"
+    },
+    {
+      "ts": "2026-11-09T17:00:23-08:00",
+      "title_zh": "收尾复核：逐项检查估值锚后维持",
+      "text_zh": "A 的 20% 剃头已覆盖资本开支放缓；数据中心订单放慢与电网投资加快对冲。情景 30/40/15/15→28/42/15/15。",
+      "detail_md": "## ETN · 2026-11-09 数据中心许可专题复核（17:00 PT 收尾版）\n\n本条替代今天 16:21 和 16:45 的同题条目：16:21 那条含无依据的敏感性数字，并把已触发的条件改得更远（已撤回）；16:45 那条把 0.6 写成了由证据推出的系数，另外 12 家留给周检（均已更正）。\n\n### 本标的\n- A 265 = 11.0 × 24；B 335 = 离峰约 30%\n- 情景 30/40/15/15 → 28/42/15/15\n\n### 官方原文（本次实际抓取）\n- ERCOT 9/11 董事会材料第 4 页：「ERCOT has paused the energization of new Large Load data centers and crypto mining facilities until the completion of the verification and audit and community impact review.」范围是「not yet connected to the ERCOT system」，阈值 75MW。\n- ERCOT 8/20 致 PUCT 材料第 7 页：非数据中心的大负荷和 25–75MW 的中负荷不受影响；已走完全部 ERCOT 流程、只差通电批准的 17 个大负荷（6,608MW）也被卡住。\n- PUCT 59142 号案卷第 78 项（11/4）第 5 页：「ERCOT has not completed its review」，报告 12/10 提交。没有找到解除通知，由此推断暂停仍在。\n- TCEQ 10/19 回函：「TCEQ has paused the issuance of all permits related to the construction or development of infrastructure directly supporting data centers」，并在暂停免申请授权。州长办公室称停的是批准，不是处理（FracTracker，二手）。\n- 俄勒冈州长 10/9 信：「pause processing and issuance of air or water discharge permit applications until July 1, 2027 that involve new or expanded data center facilities」。\n- Hinojosa 10/22（Texas Tribune 引）：「I will issue a moratorium — a ban — on all data center approvals until laws can be passed by the Legislature」。找不到她说过「已获许可项目可以完成」。\n\n### 规模与方法\n- SemiAnalysis（11/1）：得州约占美国 2028 年净增的 30%（约 18.7GW / 62.2GW）；暂停派全胜则约 30GW 暴露。\n- 初稿里的「全球资本开支 3–6%」和各股精确敏感性数字已撤回。压力测试（不是预测）：价值里如有 x 推迟一年，按 10% 折现损失约 0.091·x；如果是永久丢失，损失就是 x。\n- 旧条件 A 写的是「任一大州正式暂停令」，这个条件在 11/5 设立时已被得州满足。MRVL/TSM/COHR/海力士在旧情景和事先写好的暂停情景之间，用**主观压力权重 λ=0.6** 重导。λ 不是经证据校准的价值损失系数，λ 取 0.4–0.8 的区间见专题 §7；得州约占暂停派暴露容量 0.62（SemiAnalysis）只作量级参照。\n- 另外 12 家逐家检查估值锚：MU A 600→570、LITE B 760→745，其余维持并写明依据（各自「完整分析」文末）。\n- 所有价位都是模型估计，不是精确内在价值，也不是公司指引。\n\n### All-In（11/7）\n\n已核（文字稿里有点名或直呼其名，能确定是谁说的）：\n- **Chamath**（[56:56](https://www.youtube.com/watch?v=2v8b062QzTI&t=3416s)、[59:14](https://www.youtube.com/watch?v=2v8b062QzTI&t=3554s)）：限建利好有现成产能的云厂，利空租算力的新云和模型公司；把 SpaceX 也算进云厂，认为它能借 90 天退出条款把给 Anthropic 的算力按现货重新定价。按 Anthropic S-1/A，这个条款要到 2027 年 1 月/3 月不可取消期结束后才生效。\n- **Sacks**（[1:07:22](https://www.youtube.com/watch?v=2v8b062QzTI&t=4042s)、[1:22:26](https://www.youtube.com/watch?v=2v8b062QzTI&t=4946s)）：民主党「100%」会大力推 AI 立法；1GW 级数据中心每座约 500 亿美元，到 2028 年管线会关闭或大幅缩小。\n- **Jason**（[54:32](https://www.youtube.com/watch?v=2v8b062QzTI&t=3272s)、[1:01:06](https://www.youtube.com/watch?v=2v8b062QzTI&t=3666s)、[1:06:08](https://www.youtube.com/watch?v=2v8b062QzTI&t=3968s)、[1:12:05](https://www.youtube.com/watch?v=2v8b062QzTI&t=4325s)）：以为 Hinojosa 会让项目建到 2028 年（她原话不支持）；数据中心可能搬到加拿大、墨西哥，美国会变成 token 净进口国；离岸数据中心会是未来两年的趋势；Friedberg 担心的极端情形只有约 1% 概率。\n- **Friedberg**（[1:02:37](https://www.youtube.com/watch?v=2v8b062QzTI&t=3757s)）：几乎不谈数据中心，担心的是立法限制 AI 本身的开发和使用，概率「远高于 10%」。\n\n推断（没有点名，只按前后论点一致性归属，不能当作确定）：\n- 最可能是 Sacks（[1:14:08](https://www.youtube.com/watch?v=2v8b062QzTI&t=4448s)–[1:17:37](https://www.youtube.com/watch?v=2v8b062QzTI&t=4657s)）：她没说在建项目受保护，在建项目未必拿齐每一张许可；许可齐全的项目 2027 年能完成。ERCOT 原文支持「在建也会被卡」。\n- 可能是 Jason（[1:17:37](https://www.youtube.com/watch?v=2v8b062QzTI&t=4657s)）：州政府更可能谈条件、榨取价值，而不是一刀切。\n- 可能是 Chamath（[1:10:33](https://www.youtube.com/watch?v=2v8b062QzTI&t=4233s)、[1:19:07](https://www.youtube.com/watch?v=2v8b062QzTI&t=4747s)）：供给会被卡得很紧，云厂受益、「租户」风险大；GPU 小时价格会大涨。\n\n无法确定：[57:40](https://www.youtube.com/watch?v=2v8b062QzTI&t=3460s) 的插话、[1:09:57](https://www.youtube.com/watch?v=2v8b062QzTI&t=4197s)「quid pro quo」、[1:15:34](https://www.youtube.com/watch?v=2v8b062QzTI&t=4534s) 的附和声。\n\n文字稿：https://podcasts.whipscribe.com/all-in-with-chamath-jason-sacks-friedberg/midterm-blood-bath-4t-ai-sell-off-data-center-freeze-whats-next-for-trump （无说话人标签）\n\n完整研究在 invest research/reflections/2026-11-09-dc-permits-midterms-research.md（不发布），本页「完整分析」文末 11/9 小节是同一结论。"
+    }
+  ],
+  "notes": "Initial deep-write 2026-09-25 PT; peak AI/electrical cycle → conservative B=$335 (~30% off $478 peak; ~15% under TipRanks recent low $392); A=$260 mid-cycle; target_buy=B; no alert at spot ~$440; Mobility RMT w/ Dana expected 2027Q1",
+  "price": 345.74,
+  "as_of": "2026-10-28T10:00:00-07:00",
+  "chg_pct": 2.68,
+  "day_change_pct": -4.56,
+  "previous_close": 352.97,
+  "quote_as_of": "2026-11-05T05:49:43-08:00",
+  "quote_source": "Nasdaq premarket",
+  "day_low": 388.22,
+  "day_high": 399.3,
+  "day_chg_pct": 2.68,
+  "updated_at": "2026-11-09T17:00:23-08:00",
+  "day_change_basis": "day",
+  "day_change_price": 336.88,
+  "day_change_as_of": "2026-11-16T13:00:02-08:00",
+  "target_value": 265,
+  "last_alerted_at": "2026-11-05T09:55:00-08:00",
+  "last_alert_price": 329.45,
+  "zone": "上方",
+  "zone_reason": "盘中约335.7，略高于操作位335",
+  "last_checked_at": "2026-11-06T07:45:00-08:00",
+  "last_checked_session": "us_open",
+  "zone_as_of": "2026-11-06T10:05:00-08:00",
+  "archived_at": "2026-11-16T14:48:00-08:00"
+}

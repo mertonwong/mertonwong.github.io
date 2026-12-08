@@ -1,0 +1,142 @@
+{
+  "generated_at": "2026-12-08T13:38:39-08:00",
+  "ticker": "XAU",
+  "unit": "USD/oz",
+  "manual": {
+    "as_of": "2026-12-08",
+    "central_bank": {
+      "q3_2026_t": 321.2,
+      "q3_2025_t": 226.3,
+      "ytd_2026_t": 675,
+      "five_yr_q_avg_t": 227,
+      "reported_q3_t": 120,
+      "source": "World Gold Council Gold Demand Trends Q3 2026 (2026-11-03)"
+    },
+    "pboc": {
+      "holdings_t": 2455.3,
+      "nov_2026_add_t": 19.9,
+      "latest_month": "2026-11",
+      "latest_added_t": 19.9,
+      "ytd_2026_add_t": 148.9,
+      "streak_months": 25,
+      "as_of": "2026-11",
+      "source": "SAFE 官方储备资产（每月 7 日前后发布上月末）；经 t-goldream.com / goldprice.corgano.com 转录"
+    },
+    "etf": {
+      "global_holdings_t": 4254,
+      "nov_2026_flow_busd": -1.6,
+      "ytd_flow_busd": 40,
+      "ytd_change_t": 225,
+      "gld_t": 1032.44,
+      "as_of": "2026-11-30",
+      "source": "World Gold Council Gold ETF Flows Nov 2026 (2026-12-08); GLD tonnes via rutantrade"
+    },
+    "comex_net_long_t": {
+      "value": 471,
+      "as_of": "2026-11-24",
+      "source": "WGC / CFTC"
+    },
+    "aisc": {
+      "industry_avg_q2_2026": 1930,
+      "median_q3_2026": 2016,
+      "p90_q3_2026": 2775,
+      "source": "WGC Q3 2026 supply (Metals Focus, Q2 data); Q3 median of 44 miners: silvertrade 2026-11-28; p90 own calc from the same list"
+    },
+    "above_ground_t": {
+      "value": 219891,
+      "as_of": "2025-12-31",
+      "source": "World Gold Council"
+    },
+    "global_debt_usd_tn": {
+      "value": 372,
+      "as_of": "2026-Q3",
+      "source": "IIF Global Debt Monitor"
+    }
+  },
+  "spot": {
+    "price": 3755.23999,
+    "as_of": "2026-12-08T13:38:26-08:00",
+    "source": "gold-api.com XAU/USD spot",
+    "is_spot": true
+  },
+  "gc_futures": {
+    "price": 3782.3,
+    "prev_close": 3784.8,
+    "chg_pct": -0.07,
+    "as_of": "2026-12-08T13:28:32-08:00"
+  },
+  "gld": {
+    "price": 344.61,
+    "prev_close": 346.38,
+    "chg_pct": -0.51,
+    "as_of": "2026-12-08T13:00:00-08:00",
+    "per_oz": 0.0918,
+    "usd_per_gld_share_equiv": null
+  },
+  "dxy": {
+    "price": 104.738,
+    "prev_close": 104.644,
+    "chg_pct": 0.09,
+    "as_of": "2026-12-08T13:28:34-08:00"
+  },
+  "brent": {
+    "price": 90.75,
+    "prev_close": 89.89,
+    "chg_pct": 0.96,
+    "as_of": "2026-12-08T13:28:01-08:00"
+  },
+  "real_10y": {
+    "pct": 2.89,
+    "as_of": "2026-12-07",
+    "source": "FRED DFII10"
+  },
+  "nominal_10y": {
+    "pct": 5.01,
+    "as_of": "2026-12-07",
+    "source": "FRED DGS10"
+  },
+  "breakeven_10y_pct": 2.12,
+  "m2": {
+    "usd_bn": 23532.8,
+    "as_of": "2026-10-01",
+    "source": "FRED M2SL"
+  },
+  "derived": {
+    "gold_stock_mcap_usd_tn": 26.55,
+    "share_of_global_debt_pct": 7.1,
+    "gold_to_m2": 0.16,
+    "gold_to_m2_ref": {
+      "median_2000_2026": 0.0958,
+      "peak_2011_09": 0.1696,
+      "dec_2025": 0.1944,
+      "note": "price per oz / M2SL (USD bn), monthly GC=F close vs M2SL, own calc"
+    },
+    "aisc_multiple_median_q3": 1.86,
+    "anchor_values": {
+      "gold_oil_wti": 45.64,
+      "gold_oil_brent": 41.38,
+      "gold_silver": 83.053,
+      "gold_spx": 0.517,
+      "as_of": "2026-12-08T13:38:26-08:00"
+    }
+  },
+  "errors": [],
+  "wti": {
+    "price": 82.28,
+    "prev_close": 81.59,
+    "chg_pct": 0.85,
+    "as_of": "2026-12-08T13:28:20-08:00"
+  },
+  "silver": {
+    "price": 45.215,
+    "prev_close": 45.062,
+    "chg_pct": 0.34,
+    "as_of": "2026-12-08T13:28:09-08:00"
+  },
+  "spx": {
+    "price": 7257.08,
+    "prev_close": 7222.54,
+    "chg_pct": 0.48,
+    "as_of": "2026-12-08T13:27:48-08:00"
+  }
+}

@@ -1,0 +1,110 @@
+{
+  "ticker": "ANET",
+  "name": "Arista Networks",
+  "markets": [
+    "US"
+  ],
+  "asset_class": "equity",
+  "currency": "USD",
+  "status": "watch",
+  "target_buy": 185,
+  "fair_value_band": {
+    "low": 160,
+    "high": 260
+  },
+  "thesis": "AI 数据中心以太网织物领先者，EOS+利润率是护城河；超大规模集中与 NV scale-up 是边界。用中周期 FCF/EPS 倍数定价值轨，街低作操作轨；标普100纳入是资金流非基本面拐点。",
+  "key_risks": [
+    "超大规模 CapEx 放缓",
+    "Cisco/NVIDIA 竞争",
+    "客户集中",
+    "倍数自高四十倍压缩",
+    "光学供应链"
+  ],
+  "competitors": [
+    "CSCO",
+    "NVDA",
+    "DELL",
+    "HPE"
+  ],
+  "last_price": 187.0,
+  "last_price_at": "2026-10-27T13:30:00-07:00",
+  "last_analysis_at": "2026-09-15T18:30:00-07:00",
+  "analysis_summary": "深写：四情景（以太网赢家40%/CapEx喘息30%/双线挤压20%/校园第二曲线10%）。指引~$126亿；9/21入标普100。维持A$160/B$185。",
+  "latest_verdict": "AI 以太网龙头仍在操作区上沿：上周随 AI 硬件放量抛售被压，10/19 随芯片反弹收复一部分但没站回 B 线；BNP Paribas Exane 10/16 上调至强力买入，卖方对份额与利润率的看法没有转弱。跌因是加息与 AI 融资成本压倍数而非订单，11/3 财报看 AI 后端网络收入与毛利。",
+  "updates": [
+    {
+      "ts": "2026-09-15T18:30:00-07:00",
+      "title_zh": "深分析：Etherlink·竞争边界·标普100",
+      "text_zh": "重写中文深分析。质量成立，浅回撤不够价值；维持双轨。",
+      "detail_md": "## ANET 深分析更新 · 2026-09-15 PT\n\n补齐护城河、街论、形态概率、9/21标普100与光学/竞争日历。\n\n**判断**：基本面强、回撤浅→操作可盯、价值未到。\n\n**双轨**：维持 A$160 / B$185。\n"
+    },
+    {
+      "ts": "2026-09-15T13:45:00-07:00",
+      "title_zh": "双轨目标：倍数压缩A / 街低B",
+      "text_zh": "双轨：A$160（中周期FCF/倍数压缩）/ B$185（街低=原目标）；现价贴B。",
+      "detail_md": "## 双轨目标 A/B · 2026-09-15\n\n**现价** ~$192.84（Yahoo 1y chart close 2026-09-15）  \n**规则**：A=价值投资耐心买点（中周期/DCF/常态化倍数）；B=周期回撤/动量/街侧操作买点（通常≥A）；`target_buy`=B。\n\n### 数据锚\n- **街侧**（stockanalysis）：均价 **~$241**，低 **$185** / 高 **$289**（低档=原目标）。\n- **盈利**：FY26E EPS **~$4.11**，营收 **~$12.7B**（+~41%）；FY26E FCF 共识约 **~$5.7B**。\n- **价格**：1y 峰值 ~**$211**（仅约 **−8%**）——回撤浅。\n\n### A — 价值\n- **假设**：精英复合器，但 ~47× fwd 需倍数压缩。取 **~35–40×** FY26E 或 FCF ~30–35× 带 → **~$145–165**。\n- **A = $160**。\n\n### B — 周期/操作\n- **B = $185**（街低）= `target_buy`。\n\n### 公允带\n**$160–$260**。旁证 **2026-09-21** 入标普100（日历事件，非基本面拐点）。\n\n**结论**：`target_a`=$160 · `target_b`=$185 · `target_buy`=$185 · band $160–$260。\n"
+    },
+    {
+      "ts": "2026-09-10T17:55:00-07:00",
+      "text_zh": "初始建档；目标买入 $185。"
+    },
+    {
+      "ts": "2026-10-13T08:09:00-07:00",
+      "title_zh": "轮动日 −5.5%：CEO 计划内售股+新品无订单",
+      "text_zh": "10/13 约199.4（低197.6，前收210.88）；Ullal 10/7 10b5-1 卖出96,992股@约217；OCP 机架级以太网发布未附订单；Barclays 8/5 目标289。属情绪/轮动，业务未证伪。A160/B185 不改。",
+      "detail_md": "## 10/13 08:09 PT\n\n- 价格 **199.36**（−5.5%，低 197.60），52 周 114.5–217.4。\n- 归因：AI 硬件第二天抛售（ALAB −4~6%、MRVL −2~5%、MU −5%）；CEO Jayshree Ullal 10/7 依 10b5-1 计划售 96,992 股、均价约 217.14、约 2,110 万美元（MarketBeat 10/12）；OCP 新机架级以太网架构无订单/出货量披露（TradingKey）。\n- 判断：计划内售股信号弱；竞争端英伟达 Spectrum-X/自家网络为长期天花板，非新信息。\n- 节点：11/3 Q3（Q2 营收 30.4 亿，+37.7%）。A160/B185 不改。"
+    },
+    {
+      "ts": "2026-10-15T07:08:00-07:00",
+      "title_zh": "首次跌入操作区：AI 硬件抛售压倍数，非订单证伪",
+      "text_zh": "10/15 07:08 PT 约 181.7（−7.0%，日内低 178.5），首次≤B185。费半约 −3.7%（连跌第 8 日），Anthropic Q3 环比增速放缓到约 45% 被读成算力需求减速，PPI 远超预期加重加息押注；CEO Ullal 10/7–10/9 计划内售股（10b5-1）情绪延续。B 取街低操作、A160 按中周期 FCF，A/B 不改。"
+    },
+    {
+      "ts": "2026-10-16T10:03:00-07:00",
+      "title_zh": "AI 硬件放量抛售再压约2%，卖方反而上调评级",
+      "text_zh": "10/16 10:03 PT 约 178.87（−3.6%，日低 178.56），较 07:13 提醒价 182.54 低约 2.0%。SMH 时间加权量能约 2.1 倍；BNP Paribas Exane 上调至 Strong Buy（10/16）。A160/B185 不改。"
+    },
+    {
+      "ts": "2026-10-27T10:05:00-07:00",
+      "title_zh": "涨回操作位上方",
+      "text_zh": "随芯片和网络股反弹涨约 6% 到 187 左右（日低 180），站回 B185 上方；无公司新消息，市场在 11/3 财报前提前布局。A/B 不改。"
+    }
+  ],
+  "notes": "Dual-track A/B set 2026-09-15: A=160 value / B=185 cycle-operative; target_buy=B; deep-analysis 2026-09-15 PT; 2026-10-26 weekly audit: METHOD DEBT — B equals raw street low (no haircut), missed by 10/19 retro scan; re-derive B with mid-cycle compression at 11/3 Q3 (do not cut B mid-selloff)",
+  "target_a": 160,
+  "target_b": 185,
+  "street_pt_low": 185,
+  "street_pt_high": 289,
+  "street_pt_avg": 241.04,
+  "street_pt_source": "stockanalysis 2026-09-15；10/19 TD Cowen 维持买入、目标价 250→205，BNP Paribas Exane 升至 290（均在带内，街带不动）",
+  "last_change_pct": 5.51,
+  "last_chg_pct": 5.51,
+  "price_as_of": "2026-10-27T13:30:00-07:00",
+  "prev_close": 177.24,
+  "last_price_as_of": "2026-10-27T13:30:00-07:00",
+  "last_price_source": "Yahoo chart meta 2026-10-27 美股收盘 16:00 ET（盘后另注）",
+  "last_price_ts": "2026-10-27T13:30:00-07:00",
+  "price_chg_pct": 5.51,
+  "price_source": "Yahoo chart meta 2026-10-27 美股收盘 16:00 ET（盘后另注）",
+  "last_price_chg_pct": 5.51,
+  "price": 187.0,
+  "as_of": "2026-10-27T13:30:00-07:00",
+  "chg_pct": 5.51,
+  "day_change_pct": 5.51,
+  "previous_close": 177.24,
+  "quote_as_of": "2026-10-27T13:30:00-07:00",
+  "quote_source": "Yahoo chart meta 2026-10-27 美股收盘 16:00 ET（盘后另注）",
+  "day_low": 180.145,
+  "day_high": 189.27,
+  "day_chg_pct": 5.51,
+  "last_alerted_at": "2026-10-22T08:05:00-07:00",
+  "last_alert_price": 172.0,
+  "last_alert_session": "2026-10-22 us_cash",
+  "last_alert_reason": "因子冲击加深：较上次提醒价 178.87 再低 3.8%（AI 硬件链早盘二次下杀，美股 10/22 08:05 PT）",
+  "last_alert_kind": "deepen",
+  "updated_at": "2026-10-27T13:30:00-07:00",
+  "session_deepen_count": {
+    "2026-10-22-us": 1
+  },
+  "prev_alert_price": 178.87
+}

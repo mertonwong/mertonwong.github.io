@@ -1,0 +1,136 @@
+{
+  "ticker": "PLTR",
+  "name": "Palantir",
+  "markets": [
+    "US"
+  ],
+  "asset_class": "equity",
+  "currency": "USD",
+  "status": "watch",
+  "target_buy": 147.0,
+  "fair_value_band": {
+    "low": 80,
+    "high": 205
+  },
+  "thesis": "Gotham+AIP 已证明美商业与主权需求，切换成本高；但远期倍数极端。只在大幅倍数压缩后的价值轨买平台质量，操作轨仅作动量回撤工具，不把街均当安全垫。",
+  "key_risks": [
+    "增速均值回归触发倍数崩塌",
+    "政府/大客户集中",
+    "云厂与开源替代",
+    "SBC 与稀释",
+    "估值拥挤与卖压"
+  ],
+  "competitors": [
+    "MSFT",
+    "AMZN",
+    "SNOW",
+    "DDOG"
+  ],
+  "last_price": 184.42,
+  "last_price_at": "2026-12-08T13:00:00-08:00",
+  "last_analysis_at": "2026-11-03T06:05:00-08:00",
+  "analysis_summary": "深写：四情景（平台化30%/增速回归40%/客户冲击20%/替代10%）。Q2美商业约+149%、指引上修至~$81.5亿，但百倍前瞻仍无价值安全边际。维持A$95/B$147。",
+  "latest_verdict": "Palantir 三季度收入近翻倍、美国商业收入首次超过政府、全年收入和自由现金流指引上调，平台需求真实。但总合同额只增 6%、美国商业合同额增速从上季 153% 掉到 11%，长期履约义务环比下降，收入跑在订单前面，均值回归情景上调到 45%。价值位仍按增速回落后的约 40 倍远期盈利定，不因收入超预期放宽。",
+  "updates": [
+    {
+      "ts": "2026-11-20T06:45:00-08:00",
+      "title_zh": "开盘回到操作位上方",
+      "text_zh": "盘前跌入操作区后，开盘回到操作位 147 上方，未触发新提醒；AI 软件估值压缩的判断未变。",
+      "detail_md": "- 11/20 开盘约147.8（B147、A95）",
+      "has_detail": true
+    },
+    {
+      "ts": "2026-11-20T05:45:00-08:00",
+      "title_zh": "盘前首次跌入操作位下方",
+      "text_zh": "首次跌入操作位 147 下方。驱动是 AI 软件估值随 AI 链整体去风险被压缩，并非公司利空；三季度订单放缓（总合同额只增 6%）是它比同业更早被卖的原因。",
+      "detail_md": "- 盘前 05:40 PT 约 146.73（前收 153.68），首次 ≤B147，A95。\n- AI 因子：Anthropic 上市次日回吐、英伟达加州传票、AMD 做空报告与 12 月加息定价叠加，周五盘前芯片和 AI 链继续去风险。\n- 公司层面无新事件；11/19 跌破 200 日线（MarketBeat），内部人减持持续。\n- 二阶渠道：AI 软件溢价跟随「AI 投入回报」叙事；美国商业合同额增速从 153% 降到 11% 是本股特有弱点。\n- 改变 B 的检验点：Q4 总合同额回到双位数增长、长期 RPO 回升；反之若订单继续放缓，B 需按 30 倍远期盈利下移。",
+      "has_detail": true
+    },
+    {
+      "ts": "2026-11-03T06:05:00-08:00",
+      "title_zh": "三季度节点收口：收入强、订单弱",
+      "text_zh": "电话会后补完检查点：收入、利润率和净留存率全面超预期，但新签合同额增速断崖、长期履约义务下降。情景改为 30/45/15/10，价值位 95、操作位 147 维持。",
+      "detail_md": "- 检查点：美国商业增速未着陆（+148%）、调整后经营利润率 62%、净留存率 165% —— 通过\n- 订单：总 TCV $2.918B +6%（上季 +49%），美商业 TCV $1.463B +11%（上季 +153%），RPO 约 $4.9B 环比持平，长期 RPO 2.81→2.74B —— 未通过\n- 管理层：主权 AI 首期合同期限变短；Piper 认为是期限扰动，William Blair 点名 TCV 放缓\n- 情景：A 平台化 30% / B 均值回归 40→45% / C 政府冲击 20→15% / D 10%\n- 价值位 $95 维持：FY27E 盈利上修被订单前瞻放缓抵消，增长期限溢价不扩张；操作位 $147 维持（约峰值回撤 30%）\n- 街侧：RBC 跑输大市、目标 90→130；Wedbush 230；Deutsche 重申买入\n- 盘前约 $162–168（−6% 至 −8%），仍高于操作位",
+      "has_detail": true
+    },
+    {
+      "ts": "2026-11-02T13:20:00-08:00",
+      "title_zh": "Q3 大超预期并上调全年指引",
+      "text_zh": "Q3 收入约 23.1 亿美元、同比增约 96%，美国商业收入首次超过美国政府；全年收入指引上调到约 85.3 亿、调整后自由现金流 48–50 亿。盘后小涨，节点重估待电话会后补完检查点。",
+      "detail_md": "- 收入 $2.313B（+96% YoY，+20% QoQ），调整后 EPS $0.44 vs 预期 $0.41（LSEG）\n- 美商业 $984M（+148% YoY，+29% QoQ）超过美政府 $953M（+96%）\n- TCV $2.918B 仅 +6% YoY；美商业 RDV $6.517B（+79% YoY、+4% QoQ）——订单增速明显慢于收入增速，是倍数压缩情景的关键检查点\n- 调整后经营利润率 62%，调整后 FCF $1.216B\n- 指引：Q4 收入 $2.649–2.653B；FY26 收入 $8.530–8.534B（+91%）、美商业 >$3.559B（+143%）、调整后 FCF $4.8–5.0B\n- 收盘 $178.34（−3.1%），盘后约 $182\n- 待办：电话会后补 analysis 检查点（TCV/RDV 放缓、净留存、政府预算节奏），重跑情景",
+      "has_detail": true
+    },
+    {
+      "ts": "2026-10-12T08:23:00-07:00",
+      "title_zh": "街侧：Phillip 降至中性 目标 215",
+      "text_zh": "Phillip Securities 10/12 把 Palantir 从买入降到中性、目标 215，属软件板块重估后的估值调整；街带仍为 80–265，A/B 不改。",
+      "detail_md": "",
+      "has_detail": false
+    },
+    {
+      "ts": "2026-10-09T08:31:43-07:00",
+      "title_zh": "街高上修：Barclays 首评超配目标 265",
+      "text_zh": "Barclays Anthony Valentini 对 PLTR 首评超配、目标 265 美元（防务科技「工业化」叙事），街带高点自 255 同步至 265；属 aspirational 街侧上限，不改我们 A95/B147 价值/操作轨。现价约 205 仍远高于 B。",
+      "detail_md": "## 街带同步 · Barclays 首评 · 2026-10-09 PT\n\n**来源**：Barclays（Anthony Valentini）对航空航天与防务组覆盖；PLTR Overweight / PT **$265**（Business Insider / TipRanks / MarketScreener，约 10/8–10/9）。同批 SpaceX OW PT$254。\n\n**标签**：aspirational（防务科技工业化 + AI 平台溢价叙事，未改我们的倍数压缩主矛盾）。\n\n**动作**：`street_pt_high` 255→**265**；均值随 sweep 刷新约 **203.35**；低仍 **80**。\n\n**不改** A$95 / B$147。现价 ≫ B → 不提醒。",
+      "has_detail": true
+    },
+    {
+      "ts": "2026-09-15T18:30:00-07:00",
+      "title_zh": "深分析：AIP平台 vs 百倍压缩情景",
+      "text_zh": "重写分析。基本面强但价值锚仍要求大幅倍数压缩；维持双轨。",
+      "detail_md": "## PLTR 深分析更新 · 2026-09-15 PT\n\n补齐护城河、街论、形态概率、客户集中与财报敏感日历。\n\n**判断**：商业验证↑，安全边际结论不变——现价透支。\n\n**双轨**：维持 A$95 / B$147。",
+      "has_detail": true
+    },
+    {
+      "ts": "2026-09-15T14:15:00-07:00",
+      "title_zh": "双轨目标 A/B",
+      "text_zh": "设双轨：A$95（价值）/ B$147（操作=target_buy）；原$147保留为B。",
+      "detail_md": "## 双轨目标 A/B · 2026-09-15\n\n### 锚点\n- 现价约 **$173**；峰值/52周高约 **$207.52**（2025-11-03，StockScan/Barchart）\n- 街均目标约 **$194**，低 **$80**，高 **$255**（stockanalysis）；UBS 2026-09-15 上调至 **$250**\n- FY26E 收入约 **$8.2B**、EPS 约 **$1.61**、FCF 预期约 **$4.6B**（stockanalysis 预测表）\n- 前瞻 PE 仍约 **100×+**（现价）\n\n### A · 价值\n- 即使给高增软件 **~40×** FY27E EPS~$2.33 或 **~45–50×** 预期 FCF，隐含约 **$80–100**\n- **target_a = $95**（贴近街低上方的耐心区）\n\n### B · 操作\n- 峰值回撤约 **29%**：$207.5×0.71 ≈ **$147**\n- **target_b = $147**（= 原 target_buy）\n\n### 公允带\n**$80–$205**",
+      "has_detail": true
+    },
+    {
+      "ts": "2026-09-10T17:55:00-07:00",
+      "title_zh": "初始建档；目标买入 $147。",
+      "text_zh": "初始建档；目标买入 $147。",
+      "detail_md": "",
+      "has_detail": false
+    }
+  ],
+  "notes": "Research batch B/C 2026-09-10; Dual-track 2026-09-15: A=95 B=147; deep-analysis 2026-09-15 PT",
+  "target_a": 95.0,
+  "target_b": 147.0,
+  "street_pt_low": 80.0,
+  "street_pt_high": 274.0,
+  "street_pt_avg": 223.66,
+  "street_pt_source": "stockanalysis (S&P) 2026-10-09 sweep 均约203.35、低80；街高 Barclays Overweight 首评 $265（Anthony Valentini 10/8–10/9，防务科技工业化叙事，aspirational）；Phillip Securities 降 Neutral $215（10/12，估值）；10/30 sweep 均值漂移同步 212.5（JPM 首评买入 262，带内）；11/4 sweep 街高同步 265→273（stockanalysis S&P 汇总，未点名，带内上沿漂移）；Jefferies Thill 11/3 维持 Sell $80（街低不变）；12/1 sweep：Bernstein Peter Weed 11/30 首评跑赢 $274 成新街高、Stifel 首评买入 $205，均值 223.66",
+  "last_change_pct": -2.36,
+  "last_chg_pct": -2.36,
+  "price_as_of": "2026-10-28T10:00:00-07:00",
+  "prev_close": 198.73,
+  "last_price_as_of": "2026-10-28T10:00:00-07:00",
+  "last_price_source": "Nasdaq premarket",
+  "last_price_ts": "2026-10-28T10:00:00-07:00",
+  "price_chg_pct": -2.36,
+  "price_source": "Yahoo chart meta PLTR（previousClose 基准）",
+  "last_price_chg_pct": -2.36,
+  "price": 166.75,
+  "as_of": "2026-10-28T10:00:00-07:00",
+  "chg_pct": -2.36,
+  "day_change_pct": 3.86,
+  "previous_close": 177.56,
+  "quote_as_of": "2026-11-05T05:49:43-08:00",
+  "quote_source": "Nasdaq premarket",
+  "day_low": 193.35,
+  "day_high": 198.72,
+  "day_chg_pct": -2.36,
+  "updated_at": "2026-10-28T06:50:00-07:00",
+  "day_change_basis": "day",
+  "day_change_price": 184.42,
+  "day_change_as_of": "2026-12-08T13:00:00-08:00",
+  "prev_alert_price": null,
+  "last_alerted_at": "2026-11-20T13:25:00-08:00",
+  "last_alert_price": 143.49,
+  "last_alert_session": "us_preopen_20261120",
+  "last_alert_kind": "b_zone_new",
+  "last_alert_reason": "盘前首次≤B147（AI 因子；订单放缓）"
+}

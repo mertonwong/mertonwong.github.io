@@ -1,0 +1,133 @@
+{
+  "ticker": "AMZN",
+  "name": "Amazon",
+  "markets": [
+    "US"
+  ],
+  "asset_class": "equity",
+  "currency": "USD",
+  "status": "watch",
+  "target_a": 205.0,
+  "target_b": 230.0,
+  "target_buy": 230.0,
+  "fair_value_band": {
+    "low": 205,
+    "high": 330
+  },
+  "thesis": "AWS积压+自研硅是基础增长引擎（非泛AI CapEx），广告是高利润第二引擎；近端2200亿级CapEx与Anthropic循环融资折价压制FCF/EPS光学。价值看中周期经营利润与分部加总，操作看街低/峰值回撤；股权重估与Trainium外销不进base。",
+  "key_risks": [
+    "AI CapEx久期与负FCF",
+    "Anthropic循环融资/利用率",
+    "AWS份额流失vs Azure/GCP",
+    "折旧/重估扭曲EPS光学",
+    "FTC反垄断救济",
+    "关税/劳动抬升履约成本",
+    "Kuiper CapEx噪音"
+  ],
+  "competitors": [
+    "MSFT",
+    "GOOG",
+    "ORCL",
+    "META",
+    "WMT"
+  ],
+  "last_price": 259.43,
+  "last_price_at": "2026-12-08T13:00:01-08:00",
+  "last_analysis_at": "2026-12-04T05:45:00-08:00",
+  "analysis_summary": "11/9 收尾：A 205（19.5 × FY27E 10.5）/ B 230 维持，条件 A 190 保留；情景 38/34/16/12→36/36/16/12。",
+  "latest_verdict": "AWS在新云产能紧张时可能接回客户，但俄勒冈暂停到2027年7月的新建扩建许可可能卡住那里的扩建，宾州是附条件许可，佐治亚、俄亥俄新州长倾向暂停。逐项复核后，价值位所依据的2027年盈利主要来自已投运产能，限建方向上是压低而不是抬高资本开支，条件价值位的触发不会因此成立，所以价值位和操作位维持，只把两个百分点从复合兑现挪到久期拉长情景。四季报电话会的2027年资本开支是检验点。",
+  "updates": [
+    {
+      "ts": "2026-11-30T05:40:00-08:00",
+      "title_zh": "Trainium对外销售业务成形",
+      "text_zh": "亚马逊确认组建对外卖芯片业务，首批Trainium交钥匙机柜2027年底交付客户自有数据中心，瓶颈在台积电产能。仍无客户与收入指引，按可选上行处理，不进基准；re:Invent本周看细节。",
+      "detail_md": "- 彭博：DeSantis 确认，Graviton 可能跟进，Trainium4 数月内推出；Bezos 称芯片或成第四支柱。\n- 判断：从探索升级为有时间表的计划，但仍 aspirational；情景与A/B维持。\n- 检查点：re:Invent 外部客户名单、Q4 的2027资本开支指引。\n- 已写入 analysis/AMZN.md 11/30 盘前检查。",
+      "has_detail": true
+    },
+    {
+      "ts": "2026-11-20T05:45:00-08:00",
+      "title_zh": "Oppenheimer 目标 285→310",
+      "text_zh": "Oppenheimer 按 Anthropic 发行后估值把亚马逊持股约 3390 亿美元计入，给 15% 控股折价后目标升到 310；属持股的按市值重估，不是经营判断变化。",
+      "detail_md": "- Oppenheimer 11/20：约 35 亿股 ANT（全转换）× 97 美元 ≈ 3390 亿，按 15% 折价每股加约 25 美元。\n- 注意 ANT 盘前已回吐约 13%，按 84 美元计持股价值约 2940 亿。",
+      "has_detail": true
+    },
+    {
+      "ts": "2026-11-16T09:55:00-08:00",
+      "title_zh": "50亿美元数据中心回租给黑石；Vulcan 发射失败毁40颗卫星",
+      "text_zh": "黑石旗下基础设施信托以约50亿美元买入AWS两家合资公司75%权益（13座新建数据中心），AWS回租12年、可延至32年，相当于把部分资本开支转为表外租赁融资。ULA Vulcan 火箭发射约10分钟后失败，40颗低轨宽带卫星损毁，部署时间表会推迟。两者都不改FY27盈利主线，回租会抬高未来租赁成本。",
+      "detail_md": "",
+      "has_detail": false
+    },
+    {
+      "ts": "2026-11-09T17:00:23-08:00",
+      "title_zh": "收尾复核：逐项检查估值锚后维持",
+      "text_zh": "FY27 盈利主要来自已投运产能；限建压低资本开支，条件 A 190 不会因此触发。俄勒冈园区扩建许可状态未核实。情景 38/34/16/12→36/36/16/12。",
+      "detail_md": "## AMZN · 2026-11-09 数据中心许可专题复核（17:00 PT 收尾版）\n\n本条替代今天 16:21 和 16:45 的同题条目：16:21 那条含无依据的敏感性数字，并把已触发的条件改得更远（已撤回）；16:45 那条把 0.6 写成了由证据推出的系数，另外 12 家留给周检（均已更正）。\n\n### 本标的\n- A 205 = 19.5 × FY27E EPS 10.5；B 230 = 22 × 10.5\n- 俄勒冈暂停可能卡住扩建（许可状态未核实）；宾州附条件\n- 情景 38/34/16/12 → 36/36/16/12\n\n### 官方原文（本次实际抓取）\n- ERCOT 9/11 董事会材料第 4 页：「ERCOT has paused the energization of new Large Load data centers and crypto mining facilities until the completion of the verification and audit and community impact review.」范围是「not yet connected to the ERCOT system」，阈值 75MW。\n- ERCOT 8/20 致 PUCT 材料第 7 页：非数据中心的大负荷和 25–75MW 的中负荷不受影响；已走完全部 ERCOT 流程、只差通电批准的 17 个大负荷（6,608MW）也被卡住。\n- PUCT 59142 号案卷第 78 项（11/4）第 5 页：「ERCOT has not completed its review」，报告 12/10 提交。没有找到解除通知，由此推断暂停仍在。\n- TCEQ 10/19 回函：「TCEQ has paused the issuance of all permits related to the construction or development of infrastructure directly supporting data centers」，并在暂停免申请授权。州长办公室称停的是批准，不是处理（FracTracker，二手）。\n- 俄勒冈州长 10/9 信：「pause processing and issuance of air or water discharge permit applications until July 1, 2027 that involve new or expanded data center facilities」。\n- Hinojosa 10/22（Texas Tribune 引）：「I will issue a moratorium — a ban — on all data center approvals until laws can be passed by the Legislature」。找不到她说过「已获许可项目可以完成」。\n\n### 规模与方法\n- SemiAnalysis（11/1）：得州约占美国 2028 年净增的 30%（约 18.7GW / 62.2GW）；暂停派全胜则约 30GW 暴露。\n- 初稿里的「全球资本开支 3–6%」和各股精确敏感性数字已撤回。压力测试（不是预测）：价值里如有 x 推迟一年，按 10% 折现损失约 0.091·x；如果是永久丢失，损失就是 x。\n- 旧条件 A 写的是「任一大州正式暂停令」，这个条件在 11/5 设立时已被得州满足。MRVL/TSM/COHR/海力士在旧情景和事先写好的暂停情景之间，用**主观压力权重 λ=0.6** 重导。λ 不是经证据校准的价值损失系数，λ 取 0.4–0.8 的区间见专题 §7；得州约占暂停派暴露容量 0.62（SemiAnalysis）只作量级参照。\n- 另外 12 家逐家检查估值锚：MU A 600→570、LITE B 760→745，其余维持并写明依据（各自「完整分析」文末）。\n- 所有价位都是模型估计，不是精确内在价值，也不是公司指引。\n\n### All-In（11/7）\n\n已核（文字稿里有点名或直呼其名，能确定是谁说的）：\n- **Chamath**（[56:56](https://www.youtube.com/watch?v=2v8b062QzTI&t=3416s)、[59:14](https://www.youtube.com/watch?v=2v8b062QzTI&t=3554s)）：限建利好有现成产能的云厂，利空租算力的新云和模型公司；把 SpaceX 也算进云厂，认为它能借 90 天退出条款把给 Anthropic 的算力按现货重新定价。按 Anthropic S-1/A，这个条款要到 2027 年 1 月/3 月不可取消期结束后才生效。\n- **Sacks**（[1:07:22](https://www.youtube.com/watch?v=2v8b062QzTI&t=4042s)、[1:22:26](https://www.youtube.com/watch?v=2v8b062QzTI&t=4946s)）：民主党「100%」会大力推 AI 立法；1GW 级数据中心每座约 500 亿美元，到 2028 年管线会关闭或大幅缩小。\n- **Jason**（[54:32](https://www.youtube.com/watch?v=2v8b062QzTI&t=3272s)、[1:01:06](https://www.youtube.com/watch?v=2v8b062QzTI&t=3666s)、[1:06:08](https://www.youtube.com/watch?v=2v8b062QzTI&t=3968s)、[1:12:05](https://www.youtube.com/watch?v=2v8b062QzTI&t=4325s)）：以为 Hinojosa 会让项目建到 2028 年（她原话不支持）；数据中心可能搬到加拿大、墨西哥，美国会变成 token 净进口国；离岸数据中心会是未来两年的趋势；Friedberg 担心的极端情形只有约 1% 概率。\n- **Friedberg**（[1:02:37](https://www.youtube.com/watch?v=2v8b062QzTI&t=3757s)）：几乎不谈数据中心，担心的是立法限制 AI 本身的开发和使用，概率「远高于 10%」。\n\n推断（没有点名，只按前后论点一致性归属，不能当作确定）：\n- 最可能是 Sacks（[1:14:08](https://www.youtube.com/watch?v=2v8b062QzTI&t=4448s)–[1:17:37](https://www.youtube.com/watch?v=2v8b062QzTI&t=4657s)）：她没说在建项目受保护，在建项目未必拿齐每一张许可；许可齐全的项目 2027 年能完成。ERCOT 原文支持「在建也会被卡」。\n- 可能是 Jason（[1:17:37](https://www.youtube.com/watch?v=2v8b062QzTI&t=4657s)）：州政府更可能谈条件、榨取价值，而不是一刀切。\n- 可能是 Chamath（[1:10:33](https://www.youtube.com/watch?v=2v8b062QzTI&t=4233s)、[1:19:07](https://www.youtube.com/watch?v=2v8b062QzTI&t=4747s)）：供给会被卡得很紧，云厂受益、「租户」风险大；GPU 小时价格会大涨。\n\n无法确定：[57:40](https://www.youtube.com/watch?v=2v8b062QzTI&t=3460s) 的插话、[1:09:57](https://www.youtube.com/watch?v=2v8b062QzTI&t=4197s)「quid pro quo」、[1:15:34](https://www.youtube.com/watch?v=2v8b062QzTI&t=4534s) 的附和声。\n\n文字稿：https://podcasts.whipscribe.com/all-in-with-chamath-jason-sacks-friedberg/midterm-blood-bath-4t-ai-sell-off-data-center-freeze-whats-next-for-trump （无说话人标签）\n\n完整研究在 invest research/reflections/2026-11-09-dc-permits-midterms-research.md（不发布），本页「完整分析」文末 11/9 小节是同一结论。",
+      "has_detail": true
+    },
+    {
+      "ts": "2026-11-02T09:30:00-08:00",
+      "title_zh": "周检：补录电话会检查点；B 230 独立核验",
+      "text_zh": "积压 $578B（三位数增长）；2027 资本开支「明显更高」无数字；Q4 广告指引高十几（Q3 12% 属 Prime Day 时点）；B 230 ≈ 22× FY27E EPS $10.5，不再只等于街低。",
+      "detail_md": "## 2026-11-02 周检补录\n- 10/29 分析写「电话会 14:00 PT 尚待补检查点」，此后未补，属节点半完成。\n- 电话会：AWS 积压 **$578B**、同比三位数增长；2026 现金资本开支维持约 $220B，2027「meaningfully more」，未给数字 → 有条件 A $190 的 >$300B 触发条件暂无法判定。\n- 广告：Q3 +12% 主因 Prime Day 移到 Q2 等时点；公司指引 Q4 广告同比增「high teens」→ 「第二引擎失速」降级为待 Q4 验证。\n- B $230：独立核验 ≈ 22× FY27E 非 GAAP EPS $10.5 ≈ $231，与街低 Redburn $230 重合属交叉验证，关闭「B=街低」标记。A $205 不变。\n来源：Amazon 新闻稿与电话会（stockanalysis 实录、aboutamazon.com）、CNBC 10/29。",
+      "has_detail": true
+    },
+    {
+      "ts": "2026-10-30T06:50:00-07:00",
+      "title_zh": "开盘收复大半跌幅，回到操作位上方",
+      "text_zh": "盘前一度跌约7%，开盘低点约229后拉回到239附近，回到操作位上方。卖方集体辩护：AWS 2027–28 年增 40% 以上的指引被视为可见需求，大摩降至335、高盛降至370、美银降至317，UBS 升至352、BMO 升至390。情景权重已在 10/29 节点更新，不再变动。",
+      "detail_md": "- 10/30 开盘低约 229.36（触及 B 230），约 06:50 PT 回到约 239\n- 卖方：MS 350→335、DB 325、Bernstein 320、Barclays 365、BofA 320→317、GS 375→370、UBS 348→352、BMO 380→390、Citi 350、JPM 365\n- 买方预期 AWS 42–43% vs 实际 39%；管理层给 2027、2028 年 AWS 增速 40%+\n- 有条件价值位 190 的触发（2027 资本开支 >3000 亿且无现金流修复，或 Q4 广告 <15%）尚未出现",
+      "has_detail": true
+    },
+    {
+      "ts": "2026-10-29T13:20:00-07:00",
+      "title_zh": "Q3 财报节点重估 · 盘后首次进操作区",
+      "text_zh": "经营利润与AWS双超，但单季资本开支773亿、举债481亿、广告失速；情景向CapEx久期倾斜，设有条件A190。",
+      "detail_md": "## Q3 2026 节点重估 · 2026-10-29 PT\n\n### 对比预期\n- 收入 $201.9B vs 共识 $202.3B（LSEG），小幅不及；Prime Day 移至 Q2 拖累约 4 个点\n- GAAP EPS $1.89 vs $1.96：不及主因是本季无 Anthropic 重估收益；经营利润 $28.1B vs 共识约 $26.2B，超预期，利润率 13.9% 创新高\n- AWS $46.0B（+39.3%）vs $45.5B（StreetAccount）；经营利润率 38.7%\n- 广告 $19.64B vs $20.82B（StreetAccount），剔汇 +12%（Q2 +26%）；指引 Q4 回到高十几\n- 北美利润率 7.7%，国际 3.7%\n\n### 现金与融资\n- Q3 购置物业设备 $77.3B（共识约 $58.6B）；单季 FCF 约 −$33.5B（FactSet 预期 −$9.9B）；TTM FCF −$42.4B\n- Q3 新增长期债 $48.1B，长期债 $173.1B（年初 $65.6B）\n- 约 $24B 投资支出（市场指为 OpenAI 投资，未逐项确认）\n- 2026 年资本开支维持约 $220B → 隐含 Q4 约 $48B\n\n### 指引\n- Q4 收入 $240–247B（中值略低于共识约 $244B）；经营利润 $28.5–33.5B（共识口径未核实）\n- Jassy：AWS 2027、2028 年增速预计均 >40%\n\n### 盘后\n- 约 −7%，13:13 PT 约 $226.6；盘后低 $214.0（稀薄成交）；首次 ≤ B $230\n\n### 判断\n- 情景：兑现 40→38%、CapEx 久期 30→34%、循环松绑 18→16%、监管 12%\n- A $205 / B $230 保留：盈利端超预期，恶化的是现金回收久期，已在 A 的 CapEx 高峰折价中；B 是峰值纪律锚，不在财报夜下调\n- 有条件 A $190：2027 资本开支 >$300B 且无 FCF 修复路径，或 Q4 广告 <15%\n- 待补：电话会（14:00 PT）2027 资本开支、积压、Trainium、电力约束\n\n来源：Amazon 新闻稿、CNBC（LSEG/StreetAccount）、Investing.com、Pepperstone、Yahoo 盘后行情",
+      "has_detail": true
+    },
+    {
+      "ts": "2026-10-05T21:20:00-07:00",
+      "title_zh": "初始建档 · 深度分析",
+      "text_zh": "AWS积压真、现金弱；Anthropic循环融资已写进招股书。设A205/B230，现价高于B不提醒。",
+      "detail_md": "## 初始建档 · 2026-10-05 PT\n\n### 锚点\n- 现价 **$251.40**（Yahoo/stockanalysis 收盘 2026-10-05；较前收 $251.52 约 −0.05%）\n- 52周约 **$196–$287**\n- 街目标：低 **$230** / 均 **$330.59** / 高 **$405**（stockanalysis · S&P Global，59 家；2026-10-05）\n- Redburn（Rothschild）9/21 降至 **Hold / $230**（AWS 增速与 AI 竞争谨慎）——对齐街低\n- Q2：收入 **$200.6B**（+20%）；AWS **$42.2B**（+36.7%）、OI **$16.6B**；广告 **$19.8B**（+26%）；AWS RPO/积压约 **$496B**\n- FY26 现金 CapEx 指引约 **$220B**；街 FY26E FCF 共识偏负；TTM EPS ~**$12.4** 含 Anthropic 重估，不可直接用\n- 街 FY26/27E EPS（非GAAP共识）约 **$8.31 / $10.48**；股本约 **10.79B**；市值约 **$2.71T**\n- 下季财报：**2026-10-29**\n\n### A · 价值\n- 保守 SOTP（AWS 7×销售 + 广告 6× + 零售 0.7×）≈ **$185–195/股**，加投资账面折价后落在 **~$200–210**\n- 约 **19.5×** FY27E EPS **$10.48** ≈ **$205**\n- **target_a = $205**\n\n### B · 操作\n- 街低 / Redburn Hold **$230**；亦约相对峰值 **$287** 回撤 **20%**\n- 现价 **$251** ≫ B → 不触发买区（峰值周期纪律）\n- **target_b = $230**（= target_buy）\n\n### 公允带\n**$205–$330**（价值低档 → 街目标中枢）\n\n### 情景概率\nAWS+广告兑现 **40%** / CapEx久期 **30%** / 循环松绑 **18%** / 监管冲击 **12%**\n\n**Verdict:** AWS增速创18季最快、积压约4960亿美元，但2026年资本开支约2200亿美元把自由现金流压成负值；Anthropic招股书坐实投资换云消费的循环融资，近端利润还被股权重估抬高。零售广告仍是高利润第二引擎，Kuiper与反垄断属次级风险。等资本开支见顶、循环风险反映进价格后再加，不追积压叙事。\n\n详见 `analysis/AMZN.md`。",
+      "has_detail": true
+    }
+  ],
+  "notes": "Onboard 2026-10-05; Dual-track A=205 B=230; Q3 2026-10-29 node done (call pending); conditional A=190; next earnings ~2027-02",
+  "street_pt_low": 230.0,
+  "street_pt_high": 405.0,
+  "street_pt_avg": 330.59,
+  "street_pt_source": "stockanalysis (S&P Global) 2026-10-05 低$230/均$330.59/高$405（59家 Strong Buy）；街低对齐 Redburn Hold $230（9/21，AWS增速/AI竞争谨慎）；高点含Benchmark等 aspirational AI溢价；Morgan Stanley Brian Nowak 增持 $335→$350 并列为首选（10/19，AWS 2027 年增速预期 47%、Bedrock 可见度，街带内）；12/7 TD Cowen 340→360 并列 2027 首选（带内，不动带）",
+  "last_change_pct": 0.06,
+  "last_chg_pct": 0.06,
+  "price_as_of": "2026-10-28T10:00:00-07:00",
+  "prev_close": 253.1,
+  "previous_close": 255.26,
+  "last_price_as_of": "2026-10-28T10:00:00-07:00",
+  "last_price_source": "Nasdaq premarket",
+  "last_price_ts": "2026-10-28T10:00:00-07:00",
+  "price_chg_pct": 0.06,
+  "price_source": "Yahoo chart meta AMZN（previousClose 基准）",
+  "last_price_chg_pct": 0.06,
+  "price": 271.29,
+  "as_of": "2026-10-28T10:00:00-07:00",
+  "chg_pct": 0.06,
+  "day_change_pct": 1.63,
+  "quote_as_of": "2026-11-05T05:49:43-08:00",
+  "quote_source": "Nasdaq premarket",
+  "day_low": 251.98,
+  "day_high": 255.36,
+  "day_chg_pct": 0.06,
+  "updated_at": "2026-11-09T17:00:23-08:00",
+  "day_change_basis": "day",
+  "day_change_price": 259.43,
+  "day_change_as_of": "2026-12-08T13:00:01-08:00",
+  "last_alerted_at": "2026-10-29T13:20:00-07:00",
+  "last_alert_price": 226.64,
+  "last_alert_session": "2026-10-29 US",
+  "last_alert_kind": "buy_zone",
+  "last_alert_reason": "Q3 盘后跌约7%，首次跌破操作位 B230（盘后约226.6，低214.0），原因：现金资本开支远超预期、广告不及",
+  "last_checked_at": "2026-11-16T09:55:00-08:00",
+  "last_checked_session": "us_mid"
+}

@@ -1,0 +1,225 @@
+{
+  "ticker": "NBIS",
+  "name": "Nebius Group",
+  "markets": [
+    "US"
+  ],
+  "asset_class": "equity",
+  "currency": "USD",
+  "status": "watch",
+  "target_buy": 110.0,
+  "fair_value_band": {
+    "low": 95,
+    "high": 230
+  },
+  "thesis": "主动出手：只在深度回撤价参与AI算力租赁供需错配，默认会再融资。价值轨按自家情景加权（路径到FCF+完全稀释+净债）约95（11/23 深破价值位重写，因加息定价与生态融资收紧上调融资失灵情景），操作轨110按信用退潮情景导出；不借任何券商目标价，不把当前EBITDA率外推成永续。",
+  "key_risks": [
+    "可转债与再融资稀释",
+    "CapEx 超支/交付延期",
+    "利用率不足",
+    "客户集中",
+    "电力与选址约束"
+  ],
+  "competitors": [
+    "AMZN",
+    "MSFT",
+    "GOOG",
+    "CRWV"
+  ],
+  "last_price": 92.535,
+  "last_price_at": "2026-12-08T13:00:00-08:00",
+  "last_analysis_at": "2026-12-07T09:50:00-08:00",
+  "analysis_summary": "11/23 深破价值位重写：加息定价与生态融资收紧上调融资失灵情景，权重 22/33/33/12，加权约 95.9，A 100→95；B 110 维持；条件 A 85（大额股权融资或预付覆盖回落）/75（微软缩减批次）。",
+  "latest_verdict": "市场在定价的不是需求，而是2027年400到450亿资本开支的融资链：加息预期升到九成以上、英伟达生态融资收紧，预付款加合同抵押的模式一旦失灵就只能低位增发。客户预付和2027年收入指引仍说明需求真实，但上调融资失灵情景后价值位下调到95。若出现50亿以上股权融资或微软缩减批次，价值位再降到85或75。仍属用户排除的新云类别，只做风险评估。",
+  "updates": [
+    {
+      "ts": "2026-11-23T09:50:00-08:00",
+      "title_zh": "复职补记：价值位95维持",
+      "text_zh": "今早下调价值位时列入的英伟达换帅因子部分撤销，融资失灵情景下调一个百分点，重算约96.5、价值位95维持；加息与股权窗口两项未变。",
+      "detail_md": "- 详见 analysis/NBIS.md 2026-11-23 09:50 节",
+      "has_detail": true
+    },
+    {
+      "ts": "2026-11-23T05:55:00-08:00",
+      "title_zh": "深破价值位重写：价值位下调到95",
+      "text_zh": "加息定价和英伟达生态融资收紧让2027年融资失灵情景权重上调，价值位从100下调到95，操作位110维持，并给出85和75两档条件价值位。",
+      "detail_md": "- 触发：11/20 收盘 81.31，较 A100 低约19%；11/12 后无新的公司级披露\n- 市场定价角度：2027 资本开支 400–450 亿的融资链（加息概率约96%、联储纪要点名 AI 债务结构、英伟达生态融资收紧、新云股权融资窗口关闭）\n- 权重 23/34/31/12 → 22/33/33/12，加权 95.85 → A 100→95；B 110 维持（已按信用退潮情景导出）\n- 条件 A：85（预付覆盖回落或≥50亿股权/可转债融资）；75（微软缩减 Vineland 批次或票息跳升）\n- 重写触发：价<76",
+      "has_detail": true
+    },
+    {
+      "ts": "2026-11-20T06:45:00-08:00",
+      "title_zh": "跌破价值位逾一成",
+      "text_zh": "AI 云融资降温和 2027 年 400 到 450 亿资本开支的负债压力继续主导，跌到价值位下方一成以上，按规则须在 1 个交易日内重写估值。属用户排除的新云类别，只做风险评估。",
+      "detail_md": "- 11/20 开盘约88.4（A100、B110），较 A 低约11.6%\n- 同类 IREN 自高点跌约74%；新云整体较高点跌60–70%（行业汇总）\n- 待办：收盘轮或下一交易日重写 analysis/NBIS.md §5（市场在定价的角度：融资成本/交付延期/折旧），条件 A",
+      "has_detail": true
+    },
+    {
+      "ts": "2026-11-19T09:45:00-08:00",
+      "title_zh": "重回操作区，盘中短暂跌破价值位",
+      "text_zh": "开盘随 Anthropic 挂牌反弹后翻落，董事 Boynton 与首席营收官 Boroditsky 减持被市场放大，机房交付推迟和 2027 年资本开支 400 到 450 亿的融资压力仍是主线。属用户排除的新云类别，只做风险评估。",
+      "detail_md": "- 11/19 盘中：开盘 H 115.18 后翻落，L 98.69 短暂跌破 A100，现约 100.6（≤B110）\n- 驱动：Anthropic 首日分流 AI 资金、AMD 被 Hunterbrook 做空拖累 AI 链；内部人减持（董事 Wilson Boynton、CRO Marc Boroditsky，americanbankingnews 汇总表格 4）\n- 社交：X 上有人喊 60–70 美元底部，Northland 维持跑赢 380（非证实）\n- 情景权重不调：减持规模未披露为异常，基本面检验仍是机房交付与 2027 年预付款覆盖率",
+      "has_detail": true
+    },
+    {
+      "ts": "2026-11-13T06:50:00-08:00",
+      "title_zh": "卖方继续下调目标价",
+      "text_zh": "DA Davidson 目标价250砍到125、维持中性，Baird 340降到200、美银310降到265；共同理由是第三方机房交付推迟、ARR 7 亿目标推后到2027年2月。高盛另指英伟达换帅后难再大规模撑生态伙伴，新云的融资背书变弱。",
+      "detail_md": "- DA Davidson（Luria）：PT 250→125，Neutral；ARR 70亿美元目标推迟到2027年2月（原指引年底70–90亿）\n- Baird：PT 340→200，Outperform；机房延期是此前不存在的新风险\n- 美银：PT 310→265，Buy；全年指引隐含四季度环比放缓\n- Rosenblatt 维持 Buy 304\n- 三季度营收中约3.25亿为轻资产模式一次性收入\n- 高盛：英伟达新领导层更难谈成同规模多方生态投资；英伟达3月曾承诺投资Nebius 20亿\n- 开盘约116，高于操作位110；用户排除新云类，不提醒",
+      "has_detail": true
+    },
+    {
+      "ts": "2026-11-12T13:20:00-08:00",
+      "title_zh": "财报后卖方下调",
+      "text_zh": "Piper Sandler 目标价185降到148、维持中性，担心交付执行和融资；与早盘重估一致，市场定价的是资本开支翻倍与交付推迟，不是需求。",
+      "detail_md": "- Piper Sandler：PT 185→148，Neutral，执行与容量交付风险\n- 收盘 128.64，高于操作位 110；用户排除新云类，不提醒",
+      "has_detail": true
+    },
+    {
+      "ts": "2026-11-12T05:55:00-08:00",
+      "title_zh": "三季报节点重估：价值位100、操作位110",
+      "text_zh": "营收9.81亿超预期，但全年收入落指引下沿、2027资本开支400–450亿远超预期；预付款覆盖新签合同资本开支，2027收入指引120–130亿。情景A23/B34/C31/D12，价值位95→100，临时操作位120→110。",
+      "detail_md": "- Q3 营收 $9.81亿（+571%，预期 $9.08亿），调整后 EBITDA $4.66亿\n- 2026 收入落 $30–34亿下沿（第三方容量推迟到2027上半年），资本开支约 $270亿\n- 2027：收入 $120–130亿、资本开支 $400–450亿（预期 $288亿），75–85% 由预付款+合同抵押融资覆盖；2027年底税前打平\n- 情景 21/32/35/12 → 23/34/31/12；B 情景每股 96→85（净债+$35亿）\n- A = 99 → 100；B = 信用退潮情景加权 111 → 110（不再临时）\n- 检查点：Vineland 许可、微软批次未披露（未核实）；融资转向预付与合同抵押\n- 盘前约 129.6",
+      "has_detail": true
+    },
+    {
+      "ts": "2026-11-09T17:00:23-08:00",
+      "title_zh": "复核：价值位100→95（主因是微软收紧与Vineland许可）",
+      "text_zh": "没有得州站点；Bloomberg（经 Reuters）称微软收紧新云监督，Vineland 发电机许可被罚。按 21/32/35/12 加权约 96.2，A 取 95。",
+      "detail_md": "## NBIS · 2026-11-09 数据中心许可专题复核（17:00 PT 收尾版）\n\n本条替代今天 16:21 和 16:45 的同题条目：16:21 那条含无依据的敏感性数字，并把已触发的条件改得更远（已撤回）；16:45 那条把 0.6 写成了由证据推出的系数，另外 12 家留给周检（均已更正）。\n\n### 本标的\n- 0.21×270 + 0.32×96 + 0.35×20 + 0.12×15 = 96.2 → A 95\n- 来源：Reuters/Investing.com（微软收紧）、AIStockWire 引 Business Insider（Vineland 罚款、约 140MW）、TIKR（站点）\n- 条件 A $75\n- 情景权重是主观判断；加权值是模型估计\n\n### 官方原文（本次实际抓取）\n- ERCOT 9/11 董事会材料第 4 页：「ERCOT has paused the energization of new Large Load data centers and crypto mining facilities until the completion of the verification and audit and community impact review.」范围是「not yet connected to the ERCOT system」，阈值 75MW。\n- ERCOT 8/20 致 PUCT 材料第 7 页：非数据中心的大负荷和 25–75MW 的中负荷不受影响；已走完全部 ERCOT 流程、只差通电批准的 17 个大负荷（6,608MW）也被卡住。\n- PUCT 59142 号案卷第 78 项（11/4）第 5 页：「ERCOT has not completed its review」，报告 12/10 提交。没有找到解除通知，由此推断暂停仍在。\n- TCEQ 10/19 回函：「TCEQ has paused the issuance of all permits related to the construction or development of infrastructure directly supporting data centers」，并在暂停免申请授权。州长办公室称停的是批准，不是处理（FracTracker，二手）。\n- 俄勒冈州长 10/9 信：「pause processing and issuance of air or water discharge permit applications until July 1, 2027 that involve new or expanded data center facilities」。\n- Hinojosa 10/22（Texas Tribune 引）：「I will issue a moratorium — a ban — on all data center approvals until laws can be passed by the Legislature」。找不到她说过「已获许可项目可以完成」。\n\n### 规模与方法\n- SemiAnalysis（11/1）：得州约占美国 2028 年净增的 30%（约 18.7GW / 62.2GW）；暂停派全胜则约 30GW 暴露。\n- 初稿里的「全球资本开支 3–6%」和各股精确敏感性数字已撤回。压力测试（不是预测）：价值里如有 x 推迟一年，按 10% 折现损失约 0.091·x；如果是永久丢失，损失就是 x。\n- 旧条件 A 写的是「任一大州正式暂停令」，这个条件在 11/5 设立时已被得州满足。MRVL/TSM/COHR/海力士在旧情景和事先写好的暂停情景之间，用**主观压力权重 λ=0.6** 重导。λ 不是经证据校准的价值损失系数，λ 取 0.4–0.8 的区间见专题 §7；得州约占暂停派暴露容量 0.62（SemiAnalysis）只作量级参照。\n- 另外 12 家逐家检查估值锚：MU A 600→570、LITE B 760→745，其余维持并写明依据（各自「完整分析」文末）。\n- 所有价位都是模型估计，不是精确内在价值，也不是公司指引。\n\n### All-In（11/7）\n\n已核（文字稿里有点名或直呼其名，能确定是谁说的）：\n- **Chamath**（[56:56](https://www.youtube.com/watch?v=2v8b062QzTI&t=3416s)、[59:14](https://www.youtube.com/watch?v=2v8b062QzTI&t=3554s)）：限建利好有现成产能的云厂，利空租算力的新云和模型公司；把 SpaceX 也算进云厂，认为它能借 90 天退出条款把给 Anthropic 的算力按现货重新定价。按 Anthropic S-1/A，这个条款要到 2027 年 1 月/3 月不可取消期结束后才生效。\n- **Sacks**（[1:07:22](https://www.youtube.com/watch?v=2v8b062QzTI&t=4042s)、[1:22:26](https://www.youtube.com/watch?v=2v8b062QzTI&t=4946s)）：民主党「100%」会大力推 AI 立法；1GW 级数据中心每座约 500 亿美元，到 2028 年管线会关闭或大幅缩小。\n- **Jason**（[54:32](https://www.youtube.com/watch?v=2v8b062QzTI&t=3272s)、[1:01:06](https://www.youtube.com/watch?v=2v8b062QzTI&t=3666s)、[1:06:08](https://www.youtube.com/watch?v=2v8b062QzTI&t=3968s)、[1:12:05](https://www.youtube.com/watch?v=2v8b062QzTI&t=4325s)）：以为 Hinojosa 会让项目建到 2028 年（她原话不支持）；数据中心可能搬到加拿大、墨西哥，美国会变成 token 净进口国；离岸数据中心会是未来两年的趋势；Friedberg 担心的极端情形只有约 1% 概率。\n- **Friedberg**（[1:02:37](https://www.youtube.com/watch?v=2v8b062QzTI&t=3757s)）：几乎不谈数据中心，担心的是立法限制 AI 本身的开发和使用，概率「远高于 10%」。\n\n推断（没有点名，只按前后论点一致性归属，不能当作确定）：\n- 最可能是 Sacks（[1:14:08](https://www.youtube.com/watch?v=2v8b062QzTI&t=4448s)–[1:17:37](https://www.youtube.com/watch?v=2v8b062QzTI&t=4657s)）：她没说在建项目受保护，在建项目未必拿齐每一张许可；许可齐全的项目 2027 年能完成。ERCOT 原文支持「在建也会被卡」。\n- 可能是 Jason（[1:17:37](https://www.youtube.com/watch?v=2v8b062QzTI&t=4657s)）：州政府更可能谈条件、榨取价值，而不是一刀切。\n- 可能是 Chamath（[1:10:33](https://www.youtube.com/watch?v=2v8b062QzTI&t=4233s)、[1:19:07](https://www.youtube.com/watch?v=2v8b062QzTI&t=4747s)）：供给会被卡得很紧，云厂受益、「租户」风险大；GPU 小时价格会大涨。\n\n无法确定：[57:40](https://www.youtube.com/watch?v=2v8b062QzTI&t=3460s) 的插话、[1:09:57](https://www.youtube.com/watch?v=2v8b062QzTI&t=4197s)「quid pro quo」、[1:15:34](https://www.youtube.com/watch?v=2v8b062QzTI&t=4534s) 的附和声。\n\n文字稿：https://podcasts.whipscribe.com/all-in-with-chamath-jason-sacks-friedberg/midterm-blood-bath-4t-ai-sell-off-data-center-freeze-whats-next-for-trump （无说话人标签）\n\n完整研究在 invest research/reflections/2026-11-09-dc-permits-midterms-research.md（不发布），本页「完整分析」文末 11/9 小节是同一结论。",
+      "has_detail": true
+    },
+    {
+      "ts": "2026-10-19T09:45:00-07:00",
+      "title_zh": "还清方法债：价值轨144→100，操作轨187→120（临时）",
+      "text_zh": "周检按自家框架重导：四种情景年末2027估值约270/96/20/15，按22/33/35/10加权约100美元，A由借用的大摩持有价144改为100；B下调到120并标临时，现价约172已高于买点，本周操作区提醒作废。Q3（11月）年末ARR与融资条款是复核点。",
+      "detail_md": "## NBIS 价值轨重导 · 2026-10-19 周检\n\n### 已核输入\n- 6/30 现金 US$80.4 亿；H1 经营现金流 US$45.0 亿（主要是客户预付，递延收入 +US$44.0 亿）；H1 资本开支现金 US$81.3 亿（6-K）\n- 6/30 已发行股本 2.719 亿（不含库存股 5,019 万）；H1 预融资认股权证 US$20 亿、库存股出售 US$28.5 亿\n- 可转债：2025-06 US$10 亿、2025-09 一笔（金额未核）、2026-03 US$43.4 亿、2026-08 US$57.5 亿\n- 2026 指引：ARR 70–90 亿、收入 30–34 亿、集团调整后 EBITDA 率约 40%、资本开支 200–250 亿；年末签约电力 5GW\n- ClickHouse 2026-01 估值约 150 亿（Nebius 持股比例未核）\n\n### 情景（2027 年末估值，按 12% 折现一年；以下为本方假设）\n| 情景 | 权重 | 假设 | 每股 |\n|---|---:|---|---:|\n| 高利用率兑现 | 22% | 年末 ARR 200 亿、EBITDA 率 50%、12 倍、净债 150 亿（可转债已转股）、股权投资 40 亿、完全稀释 3.6 亿股 | 约 270 |\n| 扩张成功但稀释沉重 | 33% | ARR 140 亿、45%、9 倍、净债含可转债 250 亿、投资 40 亿、3.3 亿股 | 约 96 |\n| 资本开支泡沫/利用率不足 | 35% | ARR 90 亿、35%、6 倍、净债 200 亿、投资 30 亿、3.0 亿股 | 股权近零，取期权地板约 20 |\n| 大客户冲击 | 10% | — | 约 15 |\n\n加权约 **100** → **A=100**。\n\n### B（临时）\n若信用冲击退潮（情景 C 回到 30%、稀释情景倍数 10 倍），加权约 115–120 → **B=120（临时）**，Q3 后复核。\n\n### 敏感性\n稀释情景倍数每 ±1 倍约 ±US$18/股（占加权约 ±6）；高利用率情景权重每 ±5pp 约 ±US$12。\n\n### 处理\n现价约 172 高于 B，本周 10/14–10/16 的操作区提醒基于借来的 A 与临时 B，应视为作废；不再借任何券商目标价。",
+      "has_detail": true
+    },
+    {
+      "ts": "2026-10-16T12:05:00-07:00",
+      "title_zh": "Anthropic IPO 估值下修叠加 CoreWeave 再跌，Nebius 到约164",
+      "text_zh": "10/16 12:05 PT 约 164.33（−12.8%，日低 163.8），较 10:03 提醒价 168.18 再低约 2.3%。CoreWeave −13.5%；路透称部分投资者把 Anthropic 11 月 IPO 估值从约 2 万亿美元下调讨论到约 1.5 万亿，AI 融资叙事再降温；24/7 Wall St 称 Nebius 与 CoreWeave 一周均跌逾 22%，Nebius 上半年靠 43.4 亿可转债和 28.5 亿库存股融资。量能时间加权约 1.7 倍。A/B 不改（A 方法债待重导）。",
+      "detail_md": "",
+      "has_detail": false
+    },
+    {
+      "ts": "2026-10-16T10:03:00-07:00",
+      "title_zh": "CoreWeave 续跌约11%，Nebius 再下一层到约168",
+      "text_zh": "10/16 10:03 PT 约 168.18（−10.7%，日低 168.05），较 08:15 提醒价 171.88 再低约 2.2%。CoreWeave −11.3%；高盛称 AI 相关 HY 利差 360bp 新高、非 AI 仅 +2bp；晨星维持 NBIS 150 美元估值、下调 CRWV/IREN 目标，称 Nebius 净负债极低。量能时间加权约 1.8 倍。A/B 不改（A 方法债待重导）。",
+      "detail_md": "",
+      "has_detail": false
+    },
+    {
+      "ts": "2026-10-16T08:15:00-07:00",
+      "title_zh": "操作区加深约2.7% · 重提醒",
+      "text_zh": "现价约171.88（-8.8%）仍≤B187，较07:13提醒价176.68再弱约2.7%。CoreWeave 融资恐慌连坐续压，Nebius 净负债低但重资本负自由现金流仍在；B187临时、A144方法债未清，分批而非重仓。A144/B187不改。",
+      "detail_md": "",
+      "has_detail": false
+    },
+    {
+      "ts": "2026-10-15T07:08:00-07:00",
+      "title_zh": "Gartner neocloud 报告再压一层：稀释与被并购概率上调",
+      "text_zh": "10/15 07:08 PT 约 166.7（−10.4%，日内低 163.4），较 10/14 提醒价 185.9 再低约 10%。Gartner 10/14：AI 基建逾 3.5 万亿美元或在 2030 年前减值，逾 80% neocloud 将失去独立经营；CoreWeave −7.8%；COO 10 月初售 50 万股、Burry 改持看跌期权（社交/非证实）。原始 RVOL 开盘 36 分钟已 0.74。A 须按自身工作重导（负 FCF 不得借 Hold PT）。",
+      "detail_md": "",
+      "has_detail": false
+    },
+    {
+      "ts": "2026-10-14T10:10:00-07:00",
+      "title_zh": "信用传导检查点触发：CoreWeave 债进入困境区",
+      "text_zh": "CoreWeave 2032 债低于 80 美分、收益率约 15%，CDS 创纪录；Nebius 约 186.8（−11%）放量。情景 C 30%→35%、A 25%→22%、B 35%→33%；A/B 暂不改（8 月已完成 57.5 亿美元可转债、杠杆低于 CoreWeave、无公司公告），B 标临时待本周复核。",
+      "detail_md": "见 analysis/NBIS.md「2026-10-14 10:10 PT · 信用传导检查点触发」。CRWV −17.6%，甲骨文 −7%（CDS 创纪录），戴尔被巴克莱降级 −10%；马斯克对 CRWV 收益率回「yikes」放大情绪（社交）。Nebius 未达再提醒条件（现价 186.8 高于 07:08 提醒价 185.94）。",
+      "has_detail": true
+    },
+    {
+      "ts": "2026-10-14T07:08:00-07:00",
+      "title_zh": "跌入操作区：neocloud 融资恐慌，公司无新公告",
+      "text_zh": "10/14 盘中约186（−10%）跌破操作买点187：CoreWeave 寻保险资金融资、Burry 改持看跌期权、IREN 拿下 Anthropic 合同叠加 CPI 偏热；本方主风险（融资链/稀释）在被定价，经营面未证伪。价值轨144仍属借用街侧 Hold 的方法债，须本周重导。",
+      "detail_md": "## 10/14 07:08 PT 美股盯盘\n\n- 价格：约 **185.9**（前收 206.86，**−10.1%**，盘中低 185.6），首次跌破 B **187**。\n- 归因（无公司公告）：\n  - TipRanks 10/14：neocloud 同步下跌，CoreWeave CRO 售股、FT 称 CoreWeave 向保险公司寻资、债务+租赁约 520 亿美元；Nebius COO 按 10b5-1 售 50 万股（月初）。\n  - IREN 多年期 Anthropic 云合同（10/12–13 报道）引发竞争担忧。\n  - StocksToTrade：Burry 将 NBIS 空头换成 6 月看跌期权（社交/非证实）。\n  - 9 月 CPI 偏热（3.7%/核心 2.6%），10Y 约 5.30%，10 月加息概率升至约 45%（forex.com）。\n- 核实：TipRanks 自动稿所称「新 45 亿美元可转债」实为 **8/19** 公告、8/24 以 57.5 亿美元完成的旧发行（SEC 6-K），非今日新事件。\n- 判断：情景 B「扩张成功但稀释沉重」与情景 C 信用传导权重在被市场上调；签约/利用率无证伪。\n- 纪律：A $144 仍为借用 MS Hold 的方法债（10/5、10/12 周检两次点名），须本周内按跑道+完全稀释重导；重导前本提醒仅属动量操作轨。",
+      "has_detail": true
+    },
+    {
+      "ts": "2026-10-12T09:30:00-07:00",
+      "title_zh": "周检续：A 仍借街侧 Hold，方法债未还",
+      "text_zh": "Redburn Sell 84 与融资链空头轴已在卡；价值轨 A144 仍借用原 MS Hold，未改成跑道加完全稀释推导。本周再标 narrow，下次深挖优先还债，不改现 A/B。",
+      "detail_md": "## 2026-10-12 周度自检\n\n- Thesis 仍成立（高增 + CapEx/稀释/信用链）。\n- 方法债：A 不得借用他人 PT——上周已点名，本周未重导。\n- 行动：维持 A144/B187 与街低 84；排队深挖重写 A。",
+      "has_detail": true
+    },
+    {
+      "ts": "2026-10-05T09:40:00-07:00",
+      "title_zh": "周检补录：Redburn 首评 Sell / 目标 84 美元",
+      "text_zh": "9/21 首评 Sell，论点为信用市场先于股市为表外承诺定价；街低由 144 改为 84。空头轴扩到融资链，不改 A/B，盯 HY OAS 与 neocloud 债利差。",
+      "detail_md": "## 周度自检补录 · 2026-10-05\n\n- **事实：** Rothschild & Co Redburn 约 **2026-09-21** 首评 NBIS **Sell / $84**（TipRanks 记录 9/25）；论点：超大规模与 neocloud 的表外承诺推高真实杠杆，信用市场已在示警而股市未计入，NBIS 下行风险最大。\n- **漏报：** 9/21 已立「Sell 离群 PT 当日进 street_pt_low」规则，但 NBIS 非买区、无盘中异动，轮询与 9/28 周检都没扫到；街低停在 MS Hold $144 两周。\n- **Bayes：** 情景 C（CapEx 泡沫/利用率不足）权重暂不改，但新增信用传导观察；不改 A144/B187。\n- **方法：** A 锚定他人 PT 是弱点，下次深挖改为跑道 + 完全稀释股本推导。",
+      "has_detail": true
+    },
+    {
+      "ts": "2026-09-24T07:35:00-07:00",
+      "title_zh": "BNP升Outperform+$399 · 开盘约+8%",
+      "text_zh": "分析师上调+GPU提价/指数纳入情绪；定价权叙事强化，不改A144/B187；属情绪/分析师非已证实货币化跳升。",
+      "detail_md": "## 判断迁移（2026-09-24 美股开盘）\n- **事实：** MarketBeat：BNP Paribas Exane 升至 **Outperform**、目标 **$399**；Token Factory/GPU 约 **10/1** 提价约 **16–21%** 已知；Simply Wall St：FTSE All-World 纳入旁证。\n- **价格：** 开盘约 **$244.95（约 +8.09%）**，达叙事级 ≥5–8%。\n- **Bayes：** 上修近端「定价权/需求紧」权重；**不**据此上修 A=$144 / B=$187（稀释与 capex 墙仍在）。\n- **标签：** 情绪/分析师叙事，非已证实货币化跳升。",
+      "has_detail": true
+    },
+    {
+      "ts": "2026-09-15T18:30:00-07:00",
+      "title_zh": "深分析：路径到FCF·稀释·客户集中",
+      "text_zh": "重写分析。负FCF阶段禁止伪DCF；主风险=稀释与利用率。维持双轨。",
+      "detail_md": "## NBIS 深分析更新 · 2026-09-15 PT\n\n补齐 neocloud 护城河边界、街论、形态概率、可转债/CapEx 日历。\n\n**判断**：基本面爆发与股权友好不必同步；稀释情景权重高于叙事。\n\n**双轨**：维持 A$144 / B$187。",
+      "has_detail": true
+    },
+    {
+      "ts": "2026-09-15T14:15:00-07:00",
+      "title_zh": "双轨目标 A/B",
+      "text_zh": "设双轨：A$144（价值=街低）/ B$187（操作=target_buy）；原$187保留为B。",
+      "detail_md": "## 双轨目标 A/B · 2026-09-15\n\n### 锚点\n- 现价约 **$207**；峰值约 **$299.86**（2026-06-22，StockScan）\n- 街均目标约 **$287**；低 **$144**（Morgan Stanley Hold）、高 **$415**（Arete 等）\n- Q2：集团收入 **$582M**（+454%），AI Cloud Adj. EBITDA 利润率约 **50%**；全年指引收入 **$3.0–3.4B**、CapEx **$20–25B**（公司股东信/电话会）\n\n### A · 价值\n- 负 FCF / 重资本阶段，DCF 不可靠 → 锚定街低 Hold\n- **target_a = $144**\n\n### B · 操作\n- 峰值回撤约 **38%**：贴近原 **$187**\n- **target_b = $187**（= target_buy）\n\n### 公允带\n**$144–$290**（上沿贴近街均，非炒作高）",
+      "has_detail": true
+    },
+    {
+      "ts": "2026-09-10T17:55:00-07:00",
+      "title_zh": "初始建档；目标买入 $187。",
+      "text_zh": "初始建档；目标买入 $187。",
+      "detail_md": "",
+      "has_detail": false
+    }
+  ],
+  "notes": "Research batch D 2026-09-10; Dual-track 2026-09-15: A=144 B=187; deep-analysis 2026-09-15 PT; 2026-10-19 weekly audit: method debt closed — A re-derived 144→100 (own scenario-weighted, fully diluted, net debt), B 187→120 PROVISIONAL until Q3 (Nov)",
+  "target_a": 95.0,
+  "target_b": 110.0,
+  "street_pt_low": 84.0,
+  "street_pt_high": 380.0,
+  "street_pt_avg": 231.6,
+  "street_pt_source": "stockanalysis (S&P Global) sweep 2026-11-20",
+  "last_change_pct": 0.93,
+  "last_chg_pct": 0.93,
+  "price_as_of": "2026-10-28T10:00:00-07:00",
+  "prev_close": 170.47,
+  "last_price_as_of": "2026-10-28T10:00:00-07:00",
+  "last_price_source": "Nasdaq premarket",
+  "last_price_ts": "2026-10-28T10:00:00-07:00",
+  "price_chg_pct": 0.93,
+  "price_source": "Yahoo chart meta NBIS（previousClose 基准）",
+  "last_price_chg_pct": 0.93,
+  "price": 135.85,
+  "as_of": "2026-10-28T10:00:00-07:00",
+  "chg_pct": 0.93,
+  "day_change_pct": -1.25,
+  "previous_close": 93.71,
+  "quote_as_of": "2026-11-05T05:49:43-08:00",
+  "quote_source": "Nasdaq premarket",
+  "day_low": 168.92,
+  "day_high": 175.555,
+  "day_chg_pct": 0.93,
+  "last_alerted_at": "2026-11-20T09:55:00-08:00",
+  "last_alert_price": 84.82,
+  "last_alert_session": "us-2026-11-20",
+  "last_alert_reason": "较开盘提醒再低4.1%（用户排除新云，只评估）",
+  "last_alert_kind": "deepen",
+  "updated_at": "2026-11-12T13:20:00-08:00",
+  "day_change_basis": "day",
+  "day_change_price": 92.535,
+  "day_change_as_of": "2026-12-08T13:00:00-08:00",
+  "zone": "操作区",
+  "zone_reason": "开盘约105.6≤B110，高于A95",
+  "zone_as_of": "2026-11-23T06:45:00-08:00",
+  "last_checked_at": "2026-11-19T09:45:00-08:00",
+  "last_checked_session": "us_mid",
+  "prev_alert_price": 88.41
+}

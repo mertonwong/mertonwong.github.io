@@ -1,0 +1,205 @@
+{
+  "as_of": "2026-12-08T13:08:11+00:00",
+  "source_as_of": "2026-12-06",
+  "source_generated_at": "2026-11-22T23:01:05Z",
+  "issue_number": 36,
+  "prior_issue": 33,
+  "source_url": "https://crystal-xiaoxiao.github.io/ai-bubble-monitor/",
+  "severity": "warn",
+  "title_zh": "AI 泡沫监测",
+  "phase_zh": "亢奋 Euphoria / 零星火花",
+  "verdict_label": "中度警戒",
+  "verdict_label_en": "High Risk Alert",
+  "verdict": "维持高风险预警：红灯 10→10（40%），风险温度 52→54，阶段分 60→65，引线分 46.7 不变；宽度转黄、HY OAS 越 350bp 转黄、债务/Capex 比转红（对方口径）。",
+  "summary_zh": "对方第 36 期（12/6）判读由高风险预警降为中度警戒，红灯仍 9 个（36%），风险温度 48 不变。改善两项：标普前五权重 25.53%→24.44% 红转黄，HY OAS 377→348bp 黄转绿；恶化两项：英伟达 12b-25 确认内控重大缺陷，会计事件黄转红，OpenRouter token 增速 37.0%→35.9% 绿转黄。英伟达内控缺陷我方 12/7 已写入卡片并下调价值位；HY OAS 与我方 FRED 12/3 348bp 一致。整体未升档。",
+  "display_metrics": [
+    {
+      "label_zh": "判读",
+      "value": "中度警戒",
+      "hint_zh": "Issue 36 · 2026-12-06（上期 高风险预警）"
+    },
+    {
+      "label_zh": "红灯占比",
+      "value": "36.0%",
+      "hint_zh": "9 红 / 6 黄 / 10 绿（上期 9/6/10）"
+    },
+    {
+      "label_zh": "STAGE",
+      "value": "60.0",
+      "hint_zh": "亢奋 Euphoria（上期 65）"
+    },
+    {
+      "label_zh": "TRIGGER",
+      "value": "40.0",
+      "hint_zh": "零星火花（上期 36.7）"
+    }
+  ],
+  "bullets": [
+    "一致（英伟达会计）：对方会计事件黄转红，依据是英伟达 12/4 提交 12b-25，确认财务报告内控重大缺陷并延迟 Q3 10-Q，公司称历史报表无错报。我方 12/7 已把治理与信披折价写入 NVDA thesis，价值位 150→115、操作位 190→170；12/9 10-Q 宽限期是下一检验。",
+    "一致（Fed）：对方 12/4 期货显示 12/9 加息概率 100%（25bp 99%），与我方今日总结「周三美联储加息 25bp 几乎确定」同向。",
+    "一致（公开 HY）：对方 HY OAS 377→348bp 黄转绿（FRED 12/3），与我方私募信贷记录的 FRED 12/3 348bp 一致；我方另记 12/4 为 355bp，小幅回升、未急扩。",
+    "部分一致（AI 项目融资）：对方数据中心 ABS/项目融资仍红，新增 Edged 被 S&P 降到 BB、项目债三个月中位利差走阔 118bp；与我方记录的软银 5 年期 CDS 约 585bp、新云债市基本关闭同向，Edged 细节是对方数据。",
+    "仅对方数据：全口径债务/Capex 73.5%→75.4%（本周新增 Amazon 130 亿美元可转债、CoreWeave 43 亿美元 GPU 贷款等）；token 环比增速 35.9% 绿转黄；CAPE 37.77 仍红。",
+    "反向证据：50 日宽度 64.07%、内部人卖买比 2.7x 均为绿，英伟达远期 PE 9.59x；与 2000-02 的历史相似度由 76% 降到 68%。",
+    "红灯 · CAPE 周期调整 PE；Mag4 自由现金流同比；AI 占创投融资比重；英伟达客户投资占收入比；数据中心 ABS/项目融资信用状态；全口径债务/Capex 流量比；AI ARR 二阶导；会计事件（英伟达内控重大缺陷）；Fed 政策方向"
+  ],
+  "red_highlights": [
+    {
+      "id": "cape",
+      "name_zh": "CAPE 周期调整 PE",
+      "value": "36.44x",
+      "note_zh": "11/20收盘CAPE为36.44，较上期39.95回落8.8%，但仍高于35红线。",
+      "category_zh": "估值",
+      "stale": false
+    },
+    {
+      "id": "top5_weight",
+      "name_zh": "标普前 5 大权重占比",
+      "value": "25.32%",
+      "note_zh": "11/22预取的单类前五权重合计25.32%（AAPL 7.90/MSFT 5.71/NVDA 4.81/AMZN 4.24/GOOGL 2.66），仍高于25红线；含Alphabet双类为27.83%。",
+      "category_zh": "估值",
+      "stale": false
+    },
+    {
+      "id": "mag4_fcf_yoy",
+      "name_zh": "Mag4 自由现金流同比",
+      "value": "−142.81% YoY",
+      "note_zh": "同一Q3口径经营现金流减现金PP&E同比−142.81%，红；本期核实仍为最新披露，保留10/29真实日期。",
+      "category_zh": "资金面",
+      "stale": false
+    },
+    {
+      "id": "vc_ai_share",
+      "name_zh": "AI 占创投融资比重",
+      "value": "64.2%",
+      "note_zh": "本轮重新打开Crunchbase Q3全球报告：AI $102B / 全部VC $159B=64.15%，显示64.2%，高于50红线；仍为10/5最新披露，标current。",
+      "category_zh": "资金面",
+      "stale": false
+    },
+    {
+      "id": "nvda_invest_revenue",
+      "name_zh": "英伟达客户投资占收入比",
+      "value": "48.11%（已签下限）",
+      "note_zh": "NVIDIA Q3财报后完成承诺核对：新增披露$9.5B电力与系统融资担保，与既有$3.5B neocloud及$105B SB Energy担保分列；已签承诺下限升至$174.0524B。Q3实际收入$115.844B滚入LTM后，分母升至$361.807B，比率降至48.11%，仍为红。覆盖不完整，仍是下限；未把$20B未来股权承诺或$32B条件性neocloud协议重复计入。",
+      "category_zh": "资金面",
+      "stale": false
+    },
+    {
+      "id": "insider_sell_buy",
+      "name_zh": "AI 内部人卖买比",
+      "value": "118.3x",
+      "note_zh": "12家30日公开市场卖出$152.701M、买入$1.291M，比值118.3x，判红；绝对卖出额较上期$120.0M增加27.3%。",
+      "category_zh": "市场结构",
+      "stale": false
+    },
+    {
+      "id": "dc_abs_spread",
+      "name_zh": "数据中心 ABS/项目融资信用状态",
+      "value": "近90天：不可抗力；被迫重定价75–100bp；同basis利差+62bp",
+      "note_zh": "近90天仍含Project Jupiter确认不可抗力；CREFC还确认EdgeCore A-档较初始价格指引被迫走阔约75–100bp，以及五年期single-A数据中心ABS近3个月均值T+257、Q1 T+195，同basis走阔62bp，均满足红灯。EdgeCore $521m最终完成发行是反向证据；连续三周无新定价仅作压力背景，不额外冒充已确认延期。",
+      "category_zh": "信用",
+      "stale": false
+    },
+    {
+      "id": "debt_capex_ratio",
+      "name_zh": "全口径债务/Capex 流量比",
+      "value": "≥73.5%（≥$735B / $1.0T）",
+      "note_zh": "全口径债务锚改为保守的当前下限：美联储11月报告显示截至10月先进计算相关发债已超过$680B；只加10月后不重叠的已定价/签约/交割融资$54.983B，得到>$734.983B，按$735B下限入账。与Goldman全球2026 AI投资约$1.0T的同口径分母相除为73.5%，转红；$735–782B分子交叉区间对应约66.8–78.2%的宽口径敏感区间。本周新入ChronoScale外部贷款$0.075B，并把同一SpaceX GPU融资从约$40B修正为约$44B；另回补5笔历史漏项，台账下限由$286.560B升至$353.491B。Corvex仅有附条件term sheet、Anthropic $63B尚未发行，未计入。",
+      "category_zh": "信用",
+      "stale": false
+    },
+    {
+      "id": "arr_2nd_deriv",
+      "name_zh": "AI ARR 二阶导",
+      "value": "披露序列减速 −92.05pp",
+      "note_zh": "Anthropic 11/19最终招股书与fact sheet重复10/31约$81B披露点，没有新增同basis实际点；已披露序列增长代理仍为最近3个月+24.62%、此前3个月+116.67%，二阶变化−92.05pp，红。OpenAI仍因同一已确认gross/net basis不足三个实际锚而排除。",
+      "category_zh": "基本面",
+      "stale": false
+    },
+    {
+      "id": "fed_policy",
+      "name_zh": "Fed 政策方向",
+      "value": "12月加息已完全定价；50bp概率10%",
+      "note_zh": "CME 11/20页面称12/9加息25bp已完全定价，且加息50bp概率10%；Investing 11/21备源仍给25bp加息86.4%，方向一致，按隐含加息判红。",
+      "category_zh": "宏观与情绪",
+      "stale": false
+    }
+  ],
+  "cross_check": "Fed、HY OAS 方向与我方一致；NVDA 会计调查我方已记录；其余为对方数据，未作为我方实测。",
+  "category_scores": {
+    "valuation": 50.0,
+    "capital": 87.5,
+    "market_structure": 66.7,
+    "credit": 62.5,
+    "fundamentals": 16.7,
+    "macro": 62.5
+  },
+  "similarity_top": [
+    {
+      "period": "2000-02",
+      "label_zh": "互联网泡沫顶前 1 个月",
+      "label_en": "1 month before dot-com top",
+      "match_pct": 82.0
+    },
+    {
+      "period": "1999-06",
+      "label_zh": "互联网泡沫顶前 9 个月",
+      "label_en": "9 months before dot-com top",
+      "match_pct": 72.0
+    },
+    {
+      "period": "2021-11",
+      "label_zh": "成长股/SPAC 顶",
+      "label_en": "Growth/SPAC top",
+      "match_pct": 66.0
+    }
+  ],
+  "wow_changes": [
+    {
+      "indicator_id": "breadth_50d",
+      "type": "status_upgrade",
+      "from": "green",
+      "to": "yellow",
+      "note": "S&P 500成分股站上50日线比例由71.37%降至42.74%，市场宽度由绿转黄。",
+      "note_en": "The share of S&P 500 constituents above their 50-day averages fell from 71.37% to 42.74%, moving breadth from green to yellow."
+    },
+    {
+      "indicator_id": "hy_oas",
+      "type": "status_upgrade",
+      "from": "green",
+      "to": "yellow",
+      "note": "HY OAS由320bp扩大至352bp，越过350bp黄线。",
+      "note_en": "High-yield OAS widened from 320bp to 352bp, crossing the 350bp yellow threshold."
+    },
+    {
+      "indicator_id": "token_volume_mom",
+      "type": "status_downgrade",
+      "from": "yellow",
+      "to": "green",
+      "note": "OpenRouter 30日tokens增速由23.0%回升至34.9%，由黄转绿。",
+      "note_en": "OpenRouter's 30-day token growth reaccelerated from 23.0% to 34.9%, moving from yellow to green."
+    },
+    {
+      "indicator_id": "debt_capex_ratio",
+      "type": "status_upgrade",
+      "from": "yellow",
+      "to": "red",
+      "note": "28天完整对账用Fed截至10月>$680B加不重叠后续融资，将年度债务下限定为$735B；比率由57.0%升至73.5%并转红，历史回补含Alphabet、Microsoft各$25B及Oracle $10B。",
+      "note_en": "The 28-day reconciliation combines the Fed's through-October floor above $680bn with non-overlapping later financing, setting a $735bn annual debt floor. The ratio rises from 57.0% to 73.5% and red; catch-ups include Alphabet and Microsoft at $25bn each and Oracle at $10bn."
+    },
+    {
+      "indicator_id": "accounting_events",
+      "type": "status_upgrade",
+      "from": "green",
+      "to": "yellow",
+      "note": "Reuters报道SEC正审查NVIDIA潜在会计问题，会计事件信号由无事件绿转为调查中黄。",
+      "note_en": "Reuters reported an SEC examination of potential NVIDIA accounting issues, moving the accounting signal from no-event green to investigation/yellow."
+    }
+  ],
+  "source_note": "第三方周更看板；数字以对方 latest.json 为准，我方交叉验证后只摘值得关注项",
+  "notify": false,
+  "notify_reason": "第 34 期红灯数不变、severity 未升档；信用走阔与我方一致。",
+  "last_checked": "2026-11-24T05:10:00-08:00",
+  "source_stale_weeks": 0,
+  "source_check_note_zh": "第 34 期已更新"
+}

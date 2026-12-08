@@ -1,0 +1,238 @@
+{
+  "ticker": "SNPS",
+  "name": "Synopsys",
+  "markets": [
+    "US"
+  ],
+  "asset_class": "equity",
+  "currency": "USD",
+  "status": "watch",
+  "target_buy": 450.0,
+  "fair_value_band": {
+    "low": 400,
+    "high": 585
+  },
+  "thesis": "先进制程/3DIC把设计复杂度变成EDA过路费；SNPS+Ansys是签核与多物理场收费站。Investor Day（9/30）给出 FY27 营收约+15%、NG EPS约19.1美元的可建模指引，Amazon 多年逾10亿美元 IP 合同走向许可+版税——base case 已上修为中双位数复利收费站；FY30 利润率50%与agentic用量收费仍属愿景，只作上行期权。",
+  "key_risks": [
+    "Ansys整合与摊销失真",
+    "有机增长不及双位数",
+    "agent层分流前端ARPU",
+    "出口管制",
+    "杠杆与利息覆盖"
+  ],
+  "competitors": [
+    "CDNS",
+    "Siemens EDA"
+  ],
+  "last_price": 419.81,
+  "last_price_at": "2026-12-08T13:00:00-08:00",
+  "last_analysis_at": "2026-12-08T13:25:52-08:00",
+  "analysis_summary": "2026-12-08 FY Q4 节点：超预期、积压增至约140亿、FY27指引与投资者日一致 → A400/B450 维持；IP 修复升级进 base。",
+  "latest_verdict": "四季度营收和利润都超预期，积压订单一个季度增加30多亿美元到约140亿，IP业务利润率明显修复，说明AI芯片设计需求在落地。2027财年指引与投资者日完全一致、没有上调，价值位按19美元左右的每股收益成立。下一步看一季度能否兑现约18%的增长，agentic用量收费仍只当上行期权。",
+  "updates": [
+    {
+      "ts": "2026-12-08T13:25:52-08:00",
+      "title_zh": "四季度超预期，积压增至约140亿",
+      "text_zh": "FY Q4营收26.1亿、调整后每股4.42均超预期，积压订单环比增30多亿美元；FY27指引111–112亿、每股19.04–19.12与投资者日一致，价值位成立。",
+      "detail_md": "- FY Q4（12/8 16:05 ET）：营收 26.12 亿（指引 25.3–25.8，共识约 25.6）；NG EPS 4.42（共识 4.12）；GAAP EPS 0.84\n- 全年营收 97.74 亿（+39%，Ansys 贡献 30.3 亿）；NG EPS 15.43\n- 积压约 140 亿，环比增 30 多亿\n- 分部：设计自动化 20.89 亿、调整后营业利润率约 46%；IP 5.23 亿（同比 +29%），利润率约 33%（去年同期约 14%）\n- FY27 指引：营收 111–112 亿、NG EPS 19.04–19.12、FCF 约 31 亿（与投资者日一致，未上调）；Q1 营收 28.25–28.75 亿、NG EPS 5.24–5.30\n- 盘后约 446.6（+6.4%），仍低于 B450\n- 节点复核：A400（19.08×21）与 B450 维持，原因见 analysis 12/8 节",
+      "has_detail": true
+    },
+    {
+      "ts": "2026-12-07T06:55:00-08:00",
+      "title_zh": "开盘重回价值位下方",
+      "text_zh": "英伟达治理风波与新云资本开支下调拖累芯片链，开盘跌回价值位400下方，无公司消息；明天盘后FY Q4财报是检验点。",
+      "detail_md": "- 开盘约397.6（A400、B450），上次回到 A 下方为 11/20（396）；其后反弹至约 430，再随 AI 硬件链回落\n- 驱动：NVDA 内控重大缺陷与目标价下调、彭博行业研究新云资本开支预测砍约4成、SMH 跌逾4%；无 Synopsys 公司层面消息\n- 财报预期（12/8 盘后）：指引营收 25.3–25.8 亿、NG EPS 4.10–4.16，共识约 25.6 亿 / 4.12；FY27 指引 111–112 亿 / 19.04–19.12 高于街\n- A 复核写入 analysis：A400 维持（FY27 EPS 中值 19.08 × 21 倍），财报下调 FY27 指引即当天重写",
+      "has_detail": true
+    },
+    {
+      "ts": "2026-11-20T13:25:00-08:00",
+      "title_zh": "收盘跌破价值位",
+      "text_zh": "半导体全面抛售拖累跌破价值位400，无公司消息；Investor Day 的FY27约15%增长与亚马逊IP合同仍是base，12月FY Q4财报是检验点。",
+      "detail_md": "- 收盘约396（A400、B450），较午盘提醒409再低约3%\n- 驱动：SOX 单日跌逾一成，谷歌TPU削单传闻、英伟达SEC会计调查报道；EDA 被当作芯片设计链一并去风险\n- 无公司层面消息；与英伟达董事长 Harvey Jones（前 Synopsys CEO）无业务关联影响\n- 检验：12月 FY Q4 财报的 FY27 指引是否维持约15%",
+      "has_detail": true
+    },
+    {
+      "ts": "2026-11-20T05:45:00-08:00",
+      "title_zh": "盘前区内再加深",
+      "text_zh": "操作区内再加深：芯片链因子，无公司利空。",
+      "detail_md": "- 盘前 05:40 PT 约 420.77（上次提醒 430.91，-2.4%）。\n- AI 因子：Anthropic 上市次日回吐、英伟达加州传票、AMD 做空报告与 12 月加息定价叠加，周五盘前芯片和 AI 链继续去风险。\n- 原因：芯片链因子，无公司利空。",
+      "has_detail": true
+    },
+    {
+      "ts": "2026-11-19T05:45:00-08:00",
+      "title_zh": "巴克莱首次覆盖超配，目标 640",
+      "text_zh": "巴克莱把新思定为复利型标的：EDA 受益于半导体研发开支加速、定制 IP 的特许权模式抬升利润率、EDA 智能体是上行期权；目标在街带内。",
+      "detail_md": "Barclays 11/19 initiate Overweight PT $640：①EDA 市场随半导体研发开支加速；②定制 IP 高毛利特许权模式支撑收入与 EBIT 利润率扩张；③EDA agents/AI 需求。目标落在街带 475–700 内，不移动街带；agentic 仍按上行期权处理。",
+      "has_detail": true
+    },
+    {
+      "ts": "2026-11-17T05:45:00-08:00",
+      "title_zh": "英伟达 13F 减持约 10%",
+      "text_zh": "英伟达三季度把新思持股减约 10% 至约 435 万股，属组合调整，不涉及 EDA 合作，估值框架不受影响。",
+      "detail_md": "- 英伟达 Q3 13F（11/16）：新思持股减约 10% 至约 435 万股\n- 属英伟达整体组合调整（同时减英特尔、诺基亚，增 SpaceX），无合作变更信息\n- 不改情景权重；12 月财报仍是检查点",
+      "has_detail": true
+    },
+    {
+      "ts": "2026-11-16T06:50:00-08:00",
+      "title_zh": "回落进操作区：出口新规与英伟达风波拖累半导体",
+      "text_zh": "开盘随半导体链被抛跌回操作区（≤B450），公司层面无新利空；驱动是美商务部限制AI芯片经东南亚和巴西转口及远程访问的新规，以及英伟达财报前的AI硬件去风险。EDA 收入以订阅为主，与芯片出货量的直接关联弱于硬件链，下一验证点是12月 FY Q4 财报。",
+      "detail_md": "- 触发：开盘约 440，跌破 B450（A400）\n- 驱动：美商务部 11/16 发布临时最终规则，向印尼、马来西亚、新加坡、泰国、巴西再出口先进 AI 芯片须许可，并堵远程访问漏洞；英伟达管理层真空与 11/17 财报前去风险\n- 公司：无新公告（11 月仅产品发布）\n- 判断：因子冲击，非公司基本面；EDA 订阅制对单季芯片出货敏感度低，但中国收入占比与出口管制叙事相关，FY Q4 指引是检查点",
+      "has_detail": true
+    },
+    {
+      "ts": "2026-10-26T13:25:00-07:00",
+      "title_zh": "同行 Cadence 超预期并上调全年",
+      "text_zh": "Cadence 盘后公布 Q3 营收约16.3亿、同比增22%，全年增速指引上调到21%，积压订单创纪录82亿，另加25亿回购。说明 EDA 与 IP 需求在 AI 设计驱动下仍强，对新思科技是正面同行验证；但 Cadence 经营利润率同比下滑，利润率是共同要看的点，A/B 不改。",
+      "detail_md": "- Cadence Q3：营收 16.33 亿（+22%），非 GAAP EPS 2.11（指引 2.01–2.07），非 GAAP 经营利润率 44.1%（去年 47.6%）\n- FY26 营收指引 63.87–64.17 亿（增 21%），非 GAAP EPS 8.37–8.43（前 8.05–8.15）\n- 积压订单 82 亿、未来 12 个月确认 42 亿；新增 25 亿回购\n- 新思科技收盘约 454（+5.6%），在操作位 450 上方；12 月 FY Q4 仍是自身检验点",
+      "has_detail": true
+    },
+    {
+      "ts": "2026-10-22T11:11:00-07:00",
+      "title_zh": "操作区内再跌约3%：半导体普跌",
+      "text_zh": "10/22 11:11 PT 约429（−5.0%），较07:04提醒价440再低2.6%，本会话第1次加深提醒；无公司新闻，属费城半导体指数跌到7月29日以来最低的板块拖累。离价值位400约7%，12月 FY Q4 是下一检验，A400/B450 不改。",
+      "detail_md": "",
+      "has_detail": false
+    },
+    {
+      "ts": "2026-10-22T07:04:00-07:00",
+      "title_zh": "回落进操作区：半导体普跌",
+      "text_zh": "10/22 开盘约440（−2.5%）、日低436，前一日刚涨回450上方后再跌回；泛林供应链受限与 AI 财报分化拖累半导体，无公司新闻。",
+      "detail_md": "",
+      "has_detail": false
+    },
+    {
+      "ts": "2026-10-20T08:12:00-07:00",
+      "title_zh": "摩根士丹利目标价 500→574，维持超配",
+      "text_zh": "摩根士丹利把新思科技目标价从500上调到574、维持超配，理由是 AI 驱动的芯片设计需求；在街带 475–700 之内，不动街带。股价约450贴着操作位，属板块倍数压力，A/B 不改。",
+      "detail_md": "## 分析师 · 2026-10-20\n\n- **Morgan Stanley**：维持 Overweight，PT **$500→$574**（MT Newswires 13:41 UTC；Seeking Alpha 称理由为 AI 芯片设计需求）。\n- 位于 S&P 共识带 $475–$700（均 $583.99）之内，`street_pt_*` 不动。\n- 股价盘中低 $441.09、08:12 PT 约 $449.9，与 10/16 提醒价 $448.565 持平、未再跌 ≥2%，不重推。\n- A400 / B450 不改：FY27 指引 $11.15B 已进 base，agentic 用量收费仍 aspirational。",
+      "has_detail": true
+    },
+    {
+      "ts": "2026-10-16T08:15:00-07:00",
+      "title_zh": "跌入操作买区 · 首次提醒",
+      "text_zh": "现价约448.56（-4.2%）跌破操作位 B450（早盘曾约454以上）。无公司层面新利空，属 AI/软件倍数压缩；Investor Day 指引与 Amazon IP 合同未改，分批耐心。A400/B450不改。",
+      "detail_md": "",
+      "has_detail": false
+    },
+    {
+      "ts": "2026-10-15T08:06:30-07:00",
+      "title_zh": "街低下沿随共识上移至 475",
+      "text_zh": "S&P 共识低 448→475、均约 584；街高仍 HSBC 700 aspirational。非具名 Sell，不作证伪。A/B 不改。",
+      "detail_md": "",
+      "has_detail": false
+    },
+    {
+      "ts": "2026-10-14T08:10:00-07:00",
+      "title_zh": "街低随共识上移至447.76",
+      "text_zh": "开盘前扫描：S&P 共识低上移至447.76（原414.77为旧共识低非具名 Sell），街高仍 HSBC 700 aspirational。价值轨与操作轨未改。",
+      "detail_md": "",
+      "has_detail": false
+    },
+    {
+      "ts": "2026-10-05T09:40:00-07:00",
+      "title_zh": "周检重估：Investor Day 后按 FY27 指引上调双轨",
+      "text_zh": "指引与 Amazon 合同属已证实，原 FY26 底数低估 base；A 360→400（约21× FY27 NG EPS）、B 415→450（缺口回补区）；FY30 目标与 agentic 仍为期权。现价约494 远高于新 B，不提醒。",
+      "detail_md": "## 周度自检重估 · 2026-10-05\n\n- **触发：** 9/30 Investor Day 是分析中明确写下的贝叶斯节点，但事后卡片只写「A/B 不改」，analysis 情景与估值未重算——框架只会把未证实叙事降级，却没把已证实部分升级。\n- **已证实：** FY27 营收 $111–112 亿（~+15%）、NG EPS $19.04–19.12、NG OM ~44%；Amazon 多年逾 $10 亿 AOIP（许可+版税）；拟回购 ~$10 亿。\n- **仍属愿景：** FY26–30 EPS 中 20%s CAGR、FY30 OM ~50%、agentic 用量收费、GPT-Synopsys 分成规模。\n- **街：** DB $640、Rosenblatt $620、KeyBanc $605、BofA $600、Wells $540；MarketBeat 均价 ~$584（22 家）；街高 HSBC $700。\n- **改轨：** A $360→**$400**（约 21× FY27 NG EPS，≈25× FCF）；B $415→**$450**（约 23.6×，事件前收盘 $434.94 与跳空开盘 ~$468 之间）。\n- **情景：** 协同兑现 40→50%、倍数常态化 35→30%、编排层抽 ARPU 15→10%、出口管制 10%。\n- **姿态：** 现价 ~$494 远高于新 B，不提醒、不追；等缺口回补。",
+      "has_detail": true
+    },
+    {
+      "ts": "2026-10-01T07:14:00-07:00",
+      "title_zh": "Investor Day：FY27~$111.5亿/+15% · OpenAI GPT-Synopsys · 拟回购~$10亿",
+      "text_zh": "PR/webcast：FY27 营收 $111–112亿（中值~$111.5亿，约+15%）、n-GAAP EPS $19.04–19.12、n-GAAP OM~44%；FY26–30 长线营收~15%、EPS 中20%、FY30 OM~50%；拟近月回购~$10亿；OpenAI 优先伙伴开发 GPT-Synopsys。Amazon AOIP 已入卡。现价~$492(+13%)≫B415 不追；不改 A360/B415；街高仍 HSBC $700。",
+      "detail_md": "## SNPS Investor Day 落地 · 2026-10-01 ~07:14 PT\n\n- **FY27：** 营收 **$11.10–11.20B**（中值约 **$11.15B**，约 **+15%** YoY）；GAAP EPS **$8.16–8.61**；non-GAAP EPS **$19.04–19.12**；non-GAAP OM 中值约 **44%**；FCF 约 **~$3.1B**。\n- **长线 FY26E–FY30E：** 营收 mid-teens ~**15%**；non-GAAP EPS 增 mid-**20%s**；FY30E OM ~**50%**；资本回报最高约 **50%** FCF 经回购。\n- **资本：** 拟近月回购约 **$10亿**（视市况）。\n- **AI：** 与 **OpenAI** 优先伙伴开发/交付 **GPT-Synopsys**（芯片设计专用模型，含收入分成/GTM）；Amazon 多年逾 **$10亿** AOIP（许可+版税）9/30 已入卡。\n- **股价：** CNBC REG_MKT ~**$492（+13.1%）** ≫ B**415**。\n- **街侧：** 德银抬至 **$640**、Rosenblatt **$620**、KeyBanc **$605** 等 — 仍 ≤ 既有街高 HSBC **$700**（aspirational 离群维持）。\n- **Bayes：** 长线指引+大客户合同抬升证据权重；不把 royalty/OpenAI 斜率一次性写入 base。**不改** A**360**/B**415**。",
+      "has_detail": true
+    },
+    {
+      "ts": "2026-09-30T09:11:00-07:00",
+      "title_zh": "Amazon 多年逾$10亿硅IP协议（许可+版税）· Investor Day 当日",
+      "text_zh": "PR：与 Amazon 战略多年协议，应用优化硅 IP 首发客户，合同规模逾$10亿并走向许可+版税；扩 EDA/仿真/agentic 与 AWS  reciprocal。不改 A360/B415；长线指引待 webcast。",
+      "detail_md": "## SNPS × Amazon 硅 IP · 2026-09-30 ~09:11 PT\n\n- **事实（PR Newswire 09:00 ET）：** Synopsys 宣布与 Amazon **多年、逾 $10 亿** 战略协议，扩大 **应用优化硅 IP**（Amazon 为首发客户），商业模式强调 **许可+版税（license-plus-royalty）**；同时扩大 Amazon 对 SNPS EDA、仿真分析（S&A）与 agentic AI 的使用，并在 Trainium/Graviton 上优化多物理场；SNPS 自研侧采用 Amazon EC2/存储与 Bedrock。\n- **股价：** CNBC/Yahoo 常规盘约 **$420.41（+1.28%）**，仍 **>B415**（出操作轨）。\n- **日历：** Investor Day webcast 约 **10:00 PT / 13:00 ET** — 长线财务目标/Ansys 整合数字本轮尚未打印。\n- **Bayes：** IP royalty 叙事从「街侧 aspirational（HSBC $700）」升为 **已签约大客户半证实**；仍不把版税斜率一次性写入 base 估值。**不改** A**360**/B**415**；街高维持 HSBC **$700** 离群。\n- **标签：** 已公告合同/IR；用量与指引数字待 webcast。",
+      "has_detail": true
+    },
+    {
+      "ts": "2026-09-28T09:15:00-07:00",
+      "title_zh": "周检：HSBC 升 Buy / 目标 $700 · 街高同步；agentic 仍期权",
+      "text_zh": "HSBC（Lee）Hold→Buy、PT $490→$700，主叙事为 IP royalty/agentic 商业模式重估；BNP 自 Underperform→Neutral/$420。Investor Day 9/30 前 agentic/用量收费仍标 aspirational，不进 base、不改 A360/B415。街高写入 $700 离群多头（对称于 NFLX 空头街低纪律）。",
+      "detail_md": "## 街带维护 · 2026-09-28 周检\n\n- **HSBC** Frank Lee：Hold→**Buy**，目标 **$490→$700**（称设计 IP royalty / agentic 或把增速从~7%抬向~28%至2028）— **aspirational 重估**，待 9/30 Investor Day 可建模单位再议。\n- **BNP Paribas**：Underperform→**Neutral**，目标 **$420**；称 Investor Day 可为正向催化。\n- 共识（stockanalysis）仍 Strong Buy，街低–均约 **$414.77–$545**；本轮仅把 **街高同步至 HSBC $700**。\n- **纪律**：agentic 订阅+用量在指引/合同前不作 base；A**360**/B**415** 不动。",
+      "has_detail": true
+    },
+    {
+      "ts": "2026-09-15T18:30:00-07:00",
+      "title_zh": "深度重写",
+      "text_zh": "有机EDA加速与IP拐点可验证，但收入跳升含Ansys并表与会计口径，不能当成纯有机；agent按次收费仍停留在客户定义与Investor Day验证前，base只买收费站复杂度，不买用量叙事。",
+      "detail_md": "## 深度重写 · 2026-09-15 PT\n\n深度重写：情景有机+协同40%/整合常态化35%/Agent抽ARPU15%/出口管制10%。双轨维持A360/B415。拆Ansys会计vs有机；agentic未进指引。\n\n**Verdict:** 有机EDA加速与IP拐点可验证，但收入跳升含Ansys并表与会计口径，不能当成纯有机；agent按次收费仍停留在客户定义与Investor Day验证前，base只买收费站复杂度，不买用量叙事。\n\n详见 `analysis/SNPS.md`（情景概率、事件日历、证伪条件）。A/B **未修订**。",
+      "has_detail": true
+    },
+    {
+      "ts": "2026-09-15T17:29:31-07:00",
+      "title_zh": "Thesis改为主动出手口径 + agentic用量核对",
+      "text_zh": "Base=复杂度收费站略折价；agent「订阅+用量」=管理层探索/未进指引，非mega-upside base。",
+      "detail_md": "## Thesis 重写 · 2026-09-15\n\n用户指出原表述偏「已关注后的合理化」。改为主动出手：\n- **买什么**：先进制程/AI硅复杂度 → 非可选 EDA 过路费；SNPS+Ansys 双寡头责任链。\n- **为何现在**：有机 EDA 指引加速；现价 ~24× NG EPS、≤街低，略折价入场。\n- **不买什么当 base**：agentic 按次/用量收费尚未落地；Q2 early exploration → Q3 defining with customers；>30 engagements；细节押 9/30 Investor Day。\n- **客户付钱意愿**：无直接抵制证据；旁证是客户限制 LLM token 预算（SemiEngineering），用量故事有摩擦风险。\n详见 `_scratch_snps_agentic_eda.md`。",
+      "has_detail": true
+    },
+    {
+      "ts": "2026-09-15T13:45:00-07:00",
+      "title_zh": "双轨目标A/B落地",
+      "text_zh": "设双轨：A$360（NG PE~24×价值下沿）/B$415（街低）；alert=B。",
+      "detail_md": "## 双轨目标 A/B · 2026-09-15\n\n### 输入\n- 现价 / 1Y 高：约 **$368** / **$539**；离峰约 **32%**\n- 街目标（StockAnalysis）：低 **$414.77** / 均 **$545** / 高 **$633**\n- 深挖（`SNPS_deep_dive_2026-09-10.md`）：FY26 NG EPS≈**$15.07**；价值带 24–28× → **$360–420**；FCF+28×退出≈**$405**；街低原作单轨锚\n\n### A → **$360**\n≈ 24× × $15.07（价值带下沿；独立 PE 交叉，非纯 Gordon）。\n\n### B → **$415**\n= 街低取整（原 target_buy）。约 25% 离峰 ≈$405，与街低几乎重合。\n\n**target_buy = $415**。现价已低于 A 与 B → 提醒逻辑去重，盯 9/30 Investor Day。\n公允带改记 **$360–545**（价值下沿～街均口径）。",
+      "has_detail": true
+    },
+    {
+      "ts": "2026-09-10T19:14:00-07:00",
+      "title_zh": "专项估值与壁垒结论入库",
+      "text_zh": "专项估值与壁垒结论入库：街低锚 $415、FCF/PE 交叉带、AI-EDA 近中期偏 add-on。",
+      "detail_md": "## 专项结论（估值 + 壁垒）· 2026-09-10\n\n### 估值\n- 表内目标 `$415` = StockAnalysis/S&P 街共识低档（约 `$414.77`）取整；公开渠道通常只有评级+目标价，完整券商算式不外露。独立作者偶有披露（例：31.41× × 2028E NG EPS ≈ `$657`）。\n- 现价 `$397.17`：FY26 远期 NG PE ≈ **26.4×**（EPS 中枢约 `$15.07`）；P/FCF ≈ **29.5×**（FCF 指引约 `$2.6B`，~193M 股）；FCF yield ≈ **3.4%**。\n- 独立 FCF（Ke≈10.35%）：Bear/Base/Bull Gordon ≈ `$181` / `$224` / `$283`；Base×28 退出 ≈ `$405`；Bull×30 退出 ≈ `$521`。反推撑现价约需 ~23% 五年 FCF CAGR。\n- 交叉：价值带 PE 24–28× → `$360`–`$420`（现价落带内）；成长带 32–36× → `$480`–`$545`。勿仅因低于街均 `$545` 视为深度价值。\n- GAAP PE 受 Ansys 并表失真，决策优先远期 NG PE / FCF。\n\n### 壁垒 / AI-EDA\n- 近中期：AI-native 更像 Cursor 式前端加速与工具编排（add-on / agent 层），非先进节点替换 SNPS/CDNS 物理引擎。\n- TSMC 等先进 PDK + signoff 认证 + 责任链仍厚（或 5–10 年+）；松动需盯 foundry 开源/第二供应商、大客户内建 flow、制裁区替代链、双寡头自研 agent 是否落后。\n- Design IP：commodity 变弱；硅验证接口/硬 IP + 支持仍强。看收入结构而非 headline。\n- Kimi K3：开源编排 + 学术库仿真 PoC，非 N3 级可流片替代（市场曾一日大跌，属叙事冲击）。\n- Thesis 表述：先进制程责任链与席位嵌入仍厚；用 AI 观察前端渗透是增量还是替代 ARPU。\n\n### 术语\n- **Ke** = rf + β×ERP（当时约 4.85% + 1.10×5% = 10.35%）。\n- **Gordon**：显式期后永续终值 `FCF₅(1+g)/(Ke−g)`；与退出倍数终值不同。",
+      "has_detail": true
+    },
+    {
+      "ts": "2026-09-10T17:55:00-07:00",
+      "title_zh": "初始建档",
+      "text_zh": "初始建档；目标买入 $415（街共识低档）。",
+      "detail_md": "建档来源：研究批次 B/C。目标买入取华尔街 12 个月共识目标价下限（约 $414.77）取整为 $415；fair_value_band 记街 Low–High $415–$633。当时现价约 $397。",
+      "has_detail": true
+    }
+  ],
+  "notes": "Deep-dive notes live in analysis/SNPS.md + updates[].detail_md; AB dual-track 2026-09-15: A=360 B=415",
+  "last_alerted_at": "2026-12-07T06:55:00-08:00",
+  "last_alert_price": 397.56,
+  "target_a": 400.0,
+  "target_b": 450.0,
+  "street_pt_low": 475.0,
+  "street_pt_high": 700.0,
+  "street_pt_avg": 583.99,
+  "street_pt_source": "stockanalysis S&P 10/15 低 $475 / 均 $583.99 / 高 $700；街高 HSBC $700（9/25 aspirational）保留；街低共识上移 447.76→475（非具名 Sell，LOW_STALE apply）；11/19 Barclays 首次覆盖超配 PT$640（带内）",
+  "last_change_pct": 0.97,
+  "last_chg_pct": 0.97,
+  "price_as_of": "2026-10-28T10:00:00-07:00",
+  "prev_close": 474.42,
+  "last_price_as_of": "2026-10-28T10:00:00-07:00",
+  "last_price_source": "Nasdaq premarket",
+  "last_price_ts": "2026-10-28T10:00:00-07:00",
+  "last_alert_session": "us_open_20261207",
+  "last_alert_reason": "开盘新跌回 A400 下方（芯片链去风险；FY Q4 12/8 盘后为节点）",
+  "price_chg_pct": 0.97,
+  "price_source": "Yahoo chart meta SNPS（previousClose 基准）",
+  "last_price_chg_pct": 0.97,
+  "street_pt_as_of": "2026-09-28",
+  "price": 456.11,
+  "as_of": "2026-10-28T10:00:00-07:00",
+  "chg_pct": 0.97,
+  "day_change_pct": 4.98,
+  "previous_close": 399.9,
+  "quote_as_of": "2026-11-05T05:49:43-08:00",
+  "quote_source": "Nasdaq premarket",
+  "day_low": 467.24,
+  "day_high": 487.36,
+  "day_chg_pct": 0.97,
+  "updated_at": "2026-10-28T06:50:00-07:00",
+  "last_alert_kind": "value_zone",
+  "day_change_basis": "day",
+  "day_change_price": 419.81,
+  "day_change_as_of": "2026-12-08T13:00:00-08:00",
+  "zone": "操作区",
+  "zone_reason": "开盘约430≤B450，回到A400上方",
+  "last_checked_at": "2026-11-06T07:45:00-08:00",
+  "last_checked_session": "us_open",
+  "zone_as_of": "2026-11-23T06:45:00-08:00",
+  "prev_alert_price": 396.17
+}

@@ -1,0 +1,86 @@
+{
+  "ticker": "APH",
+  "name": "Amphenol",
+  "markets": [
+    "US"
+  ],
+  "asset_class": "equity",
+  "currency": "USD",
+  "status": "watch",
+  "target_buy": 68,
+  "fair_value_band": {
+    "low": 55,
+    "high": 85
+  },
+  "thesis": "主动出手：分散终端的互联现金流复合体，IT/数通景气是近端加分而非唯一故事。价值中枢与约20%离峰重合→单轨耐心买，不设虚高操作轨。",
+  "key_risks": [
+    "AI订单波动",
+    "CommScope并表整合",
+    "高杠杆净债",
+    "估值对增速回落敏感"
+  ],
+  "competitors": [
+    "TE Connectivity",
+    "Molex",
+    "其他互联厂商"
+  ],
+  "last_price": 78.21,
+  "last_price_at": "2026-10-27T13:30:00-07:00",
+  "last_analysis_at": "2026-09-15T18:17:51-07:00",
+  "analysis_summary": "深写：并表/杠杆日历+情景；维持单轨68。",
+  "latest_verdict": "数通景气仍在但互联需求已部分计价；分散终端是质量来源，并表整合与杠杆是近端观察点，只在合理折价加仓。",
+  "updates": [
+    {
+      "ts": "2026-09-15T18:17:51-07:00",
+      "title_zh": "深分析重写：复合体情景",
+      "text_zh": "补形态概率与并表日历；单轨维持。",
+      "detail_md": "## 深分析 · 2026-09-15\n独立中枢~$72；单轨$68。街低高于现价故不设B。\n"
+    },
+    {
+      "ts": "2026-09-15T13:45:00-07:00",
+      "title_zh": "单轨目标确认（A≈B）",
+      "text_zh": "质量复合体：价值线$68与约20%离峰$71几乎重合→仅保留target_buy$68。",
+      "detail_md": "## 单轨目标 · 2026-09-15\n\n### 为何单轨\n- 独立价值耐心线 **$68**（`APH_valuation_2026-09-14.md`；中枢约 $72）\n- 1Y 高约 **$89.3** → 20% 离峰 ≈ **$71**\n- 街低约 **$85**（高于现价，不作买入锚）\n\nA≈$68 与 20% 离峰≈$71 **缺口 <5%** → 质量互联复合体 **仅 `target_buy=$68`**，不设 target_a/b。\n\n公允带维持 **$55–85**。\n"
+    },
+    {
+      "ts": "2026-09-14T11:25:00-07:00",
+      "title_zh": "独立估值深挖",
+      "text_zh": "独立估值：目标$80→$68；公允约$55–85；现价公允偏贵。",
+      "detail_md": "## 独立估值与业务结论 · 2026-09-14\n\n### 业务\n互联复合体。Q2 IT 数通 **43% / +63% 有机**（AI 主驱动）；工业 20%；汽车 10%；军工 8%。订单强、B/B **1.23**。CommScope 并表提速。\n\n### 财务要点（拆后）\n稀释股数 ≈ **25.78亿**；H1 FCF $20.4亿；净债 ~**$134亿**（杠杆约 1.3×）。Ke=**11.15%**（rf≈4.9%，β=1.25）。FY26E 调整 EPS 桥 ~**$2.62**；Y1 FCF 基数假设 ~**$52亿**。\n\n### 估值\n| 方法 | Base 附近 |\n|------|----------:|\n| FCF DCF+退出 | ~$53–60 |\n| 历史 PE × $2.62 | ~$80（10Y 均） |\n| 历史 P/FCF | ~$67 |\n| **综合价值公允** | **~$55–85（中枢 ~$72）** |\n\n现价 fwd PE ~30×（近历史均），P/FCF 仍偏高。原 band 低档 `$90` 偏质量溢价而非 FCF 内在值。\n\n**target_buy：`$68`**（原 `$80` 战术线下调）。\n\n详见 `analysis/APH_valuation_2026-09-14.md`。\n"
+    },
+    {
+      "ts": "2026-09-10T17:55:00-07:00",
+      "title_zh": "初始建档；目标买入 $80。",
+      "text_zh": "初始建档；目标买入 $80。",
+      "detail_md": "初始建档；目标买入 $80。"
+    }
+  ],
+  "notes": "Independent VALUE re-rating 2026-09-14: target 80→68; AB dual-track 2026-09-15: single=68",
+  "last_alerted_at": "2026-09-14T08:31:00-07:00",
+  "last_alert_price": 79.66,
+  "street_pt_low": 85,
+  "street_pt_high": 116.0,
+  "street_pt_avg": 102.97,
+  "street_pt_source": "stockanalysis (S&P Global) sweep 2026-10-13（均 99.26→102.97、高 115→116，漂移同步）；此前 2026-09-15；10/26 sweep：Erste 首评买入（10/21），带内",
+  "last_change_pct": 3.91,
+  "last_chg_pct": 3.91,
+  "price_as_of": "2026-10-27T13:30:00-07:00",
+  "prev_close": 75.27,
+  "last_price_as_of": "2026-10-27T13:30:00-07:00",
+  "last_price_source": "Yahoo chart meta 2026-10-27 美股收盘 16:00 ET（盘后另注）",
+  "last_price_ts": "2026-10-27T13:30:00-07:00",
+  "price_chg_pct": 3.91,
+  "price_source": "Yahoo chart meta 2026-10-27 美股收盘 16:00 ET（盘后另注）",
+  "last_price_chg_pct": 3.91,
+  "price": 78.21,
+  "as_of": "2026-10-27T13:30:00-07:00",
+  "chg_pct": 3.91,
+  "day_change_pct": 3.91,
+  "previous_close": 75.27,
+  "quote_as_of": "2026-10-27T13:30:00-07:00",
+  "quote_source": "Yahoo chart meta 2026-10-27 美股收盘 16:00 ET（盘后另注）",
+  "day_low": 76.1,
+  "day_high": 78.68,
+  "day_chg_pct": 3.91,
+  "updated_at": "2026-10-27T13:30:00-07:00"
+}

@@ -1,0 +1,173 @@
+{
+  "ticker": "SPCX",
+  "name": "SpaceX",
+  "markets": [
+    "US"
+  ],
+  "asset_class": "equity",
+  "currency": "USD",
+  "status": "watch",
+  "target_buy": 110.0,
+  "fair_value_band": {
+    "low": 70,
+    "high": 800
+  },
+  "thesis": "Starlink+航天是地板（约每股$35），其余约$1.4万亿市值押注SI算力。情景：双引擎兑现25%/$200、Starlink稳算力部分兑现40%/$100、算力价格塌陷25%/$52、治理稀释10%/$80，加权约$111。资本开支远超经营现金流，强依赖外部融资；客户B占34.5%且90天可退。",
+  "key_risks": [
+    "SI现货算力价格下行",
+    "单一客户占34.5%（媒体称Anthropic），90天可退",
+    "资本开支依赖IPO/发债融资",
+    "12/8与2027-06-12大额解禁",
+    "双层股权与关联方交易（Valor售后回租$129亿）",
+    "特斯拉合并换股比例"
+  ],
+  "competitors": [
+    "AMZN",
+    "ASTS",
+    "RKLB",
+    "CRWV",
+    "NBIS"
+  ],
+  "last_price": 135.125,
+  "last_price_at": "2026-12-08T13:00:00-08:00",
+  "last_analysis_at": "2026-12-07T05:50:00-08:00",
+  "analysis_summary": "2026-12-07 合并终止：治理/稀释 20→10%，情景 25/40/25/10，加权约 111；B 105→110，A85 维持。",
+  "latest_verdict": "与特斯拉的合并谈判因估值分歧终止，此前「高溢价全股票并入特斯拉、股本接近翻倍」的稀释情景基本消失，操作位随加权价值回调到 110。主要风险回到地面算力租价下行和表外芯片融资；12/8 约 8 亿股锁定期到期是近端的供给压力。",
+  "updates": [
+    {
+      "ts": "2026-12-07T05:50:00-08:00",
+      "title_zh": "与特斯拉合并谈判终止，操作位恢复",
+      "text_zh": "特斯拉 8-K 称合并讨论终止；高溢价全股票并入的稀释情景移除，稀释权重 20→10%，加权价值约 111，B 105→110。",
+      "detail_md": "- 8-K 12/7：未能就估值等条款达成一致，终止讨论\n- 情景：治理/稀释 20→10，双引擎与 Starlink 稳各 +5 → 25/40/25/10\n- 加权价值约 111，B 105→110，A 85 维持\n- 近端：12/8 锁定期到期约 7.98 亿股",
+      "has_detail": true
+    },
+    {
+      "ts": "2026-12-04T05:45:00-08:00",
+      "title_zh": "特斯拉年会未公布换股比例",
+      "text_zh": "合并没在特斯拉年会上落地，两家委员会目标圣诞前宣布；稀释情景 11/30 已上调，本次无新条款，判断不变。",
+      "detail_md": "- 事实：特斯拉董事长称尚无协议；CNBC 称目标圣诞前宣布全股票合并\n- 条款：特斯拉股东要约 20% 溢价，按现价约 3.66 股 SPCX 换 1 股\n- 判断：治理/稀释情景维持 20%，签约后按合并后每股内在价值约 88 美元重算\n- 检查点：圣诞前签约与换股比例",
+      "has_detail": true
+    },
+    {
+      "ts": "2026-11-30T05:40:00-08:00",
+      "title_zh": "合并条款区间见报，操作位下调到105",
+      "text_zh": "WSJ：与特斯拉接近全股票合并，需约20%溢价、约3.6股换1股，可能赶在12/3特斯拉年会前谈定。按内在价值合并测算每股约88美元，治理稀释情景10%升到20%，加权价值111降到106，B由110降到105，A维持85。",
+      "detail_md": "- 事实：WSJ 11/29，两家特别委员会接近达成全股票合并，最早年底或2027年初签约；未决的是换股比例，投资者与顾问认为需约20%以上溢价（按周五收盘约3.6股SPCX换1股TSLA）；需特斯拉全部股份过半赞成，欧盟、中国、德州候任AG审查。\n- 稀释算术（本人推算）：新发约115亿股，股本近翻倍；按两边内在价值合并约每股88美元。\n- 情景：治理/稀释 10%→20%，双引擎 25%→20%，Starlink稳+算力部分兑现 40%→35%；加权 111→106。\n- 估值轨：B 110→105（锚为条款区间与稀释算术，非盘前价格），A 85维持；签约当天按并购配对规则再导。\n- 已写入 analysis/SPCX.md 11/30 节点记录。",
+      "has_detail": true
+    },
+    {
+      "ts": "2026-11-27T05:47:00-08:00",
+      "title_zh": "FCC 批准百万颗轨道算力卫星",
+      "text_zh": "FCC 授权 Starmind 星座最多 100 万颗轨道数据中心卫星，首颗期限 2033 年。属长期可选权而非合同收入，不进基准情景；近端仍看地面算力租价、表外融资和合并稀释。",
+      "detail_md": "- FCC 11/25 报告与命令：2033 年 11 月前运行首颗、2035 年 10 万颗、2038 年 50 万颗、2040 年完成。\n- 判断：监管不确定性下降，但对 2–5 年现金流贡献接近零；情景权重不改。\n- 已写入 analysis/SPCX.md 11/27 节点记录。",
+      "has_detail": true
+    },
+    {
+      "ts": "2026-11-26T05:50:00-08:00",
+      "title_zh": "GPU现货降价，Anthropic或不续约",
+      "text_zh": "SemiAnalysis转述：SpaceX把Blackwell小集群现货租价降到每卡时10到12美元，Anthropic可能不续约约5万张H200，SpaceX拟以约5美元转租。方向指向算力价格塌陷情景，但未获公司确认，暂不改权重。",
+      "detail_md": "- 来源：媒体转述 SemiAnalysis 客户报告（未证实）。\n- 已写入 analysis/SPCX.md 11/26 节点记录；若确认不续约则上调算力价格塌陷情景约 5 个百分点并重算 A。",
+      "has_detail": true
+    },
+    {
+      "ts": "2026-11-25T06:50:00-08:00",
+      "title_zh": "合并稀释担忧与CDS创纪录",
+      "text_zh": "基金经理Gary Black称全股票收购特斯拉会让SPCX股东摊薄约52%，交割期套利做空或压到100以下；SpaceX五年CDS创纪录，债市按单B对待。均落在既有全股票收购与表外融资风险内，仍无条款。",
+      "detail_md": "- 开盘约 $114.3，B $110 未触及。\n- Gary Black（社交/基金经理观点）：25% 溢价、约 $481/股，摊薄约 52%，12–18 个月交割。\n- 摩根大通：合并或加快纳入标普 500；Jefferies 11/23 称上行逾 60%。\n- 路透/S&P：SpaceX 5 年 CDS 创纪录；L&G 称 BBB 债按单 B 交易。\n- A $85 / B $110 维持。",
+      "has_detail": true
+    },
+    {
+      "ts": "2026-11-24T06:45:00-08:00",
+      "title_zh": "合并谈判正式化，Mizuho 首评跑赢",
+      "text_zh": "FT：两家特别委员会已聘顾问评估换股比例，仍无条款；Mizuho 首次覆盖给跑赢并列为头号推荐。小股东风险仍在换股比例。",
+      "detail_md": "- SpaceX 委员会：Botha、Glein（摩根士丹利、高盛）；特斯拉方 Evercore\n- Mizuho：Outperform、Best Ideas，理由是发射龙头的垂直整合支撑星链扩张\n- 详见 analysis/SPCX.md 2026-11-24 节",
+      "has_detail": true
+    },
+    {
+      "ts": "2026-11-20T05:45:00-08:00",
+      "title_zh": "摩根士丹利重申超配",
+      "text_zh": "摩根士丹利重申超配，认为市场低估星链为带推理算力的机器人提供连接的价值；属看多叙事，不构成新证据。",
+      "detail_md": "- CNBC 11/20 分析师要点：MS 重申 Overweight。\n- 汇丰同日称特斯拉—SpaceX 合并「战略逻辑不清、融资可能更难」。",
+      "has_detail": true
+    },
+    {
+      "ts": "2026-11-19T09:45:00-08:00",
+      "title_zh": "拟发行至少320亿美元表外债买AI芯片",
+      "text_zh": "彭博称 SpaceX 周四通过 Apollo 支持的特殊目的载体发行至少 320 亿美元债务、总计约 400 亿融资用于购买 AI 芯片，高盛和 Apollo 承销，芯片按租赁结构由贷方持有所有权，不进 SpaceX 资产负债表。这为 Q4 资本开支补上资金、避免股权摊薄，但正是联储纪要点名的表外融资结构，融资依赖情景维持 25%。",
+      "detail_md": "- 彭博/MarketScreener 11/19：至少 320 亿美元债，属约 400 亿融资的一部分，Apollo 支持的 SPV，高盛与 Apollo 管理发行，用途为 AI 芯片采购（报道称约 470 亿美元英伟达芯片类似车贷租赁、贷方持有产权）\n- 对照 analysis §4 融资依赖与 §5 证伪条件（大规模关联方/售后回租类结构 → 融资依赖情景上调）：本次是非关联方、资产担保的 SPV，覆盖已公布的 Q4 capex 指引 350–400 亿，不是新增支出，也没有评级下调，故情景权重不调；若发行利率显著高于同评级或出现评级下调，再上调融资收紧情景\n- 股价当日约 −5%，同时受 Anthropic 挂牌分流资金影响",
+      "has_detail": true
+    },
+    {
+      "ts": "2026-11-17T05:45:00-08:00",
+      "title_zh": "英伟达增持，成其最大披露持仓",
+      "text_zh": "英伟达三季度增持 SpaceX 约 6% 至约 1.31 亿股，市值约 197 亿美元，超过英特尔成为其最大披露持仓。",
+      "detail_md": "- 英伟达 Q3 13F：SpaceX 持股 +6.3% 至约 1.305 亿股，约 196.8 亿美元，超过英特尔（约 193.7 亿）\n- 对 SpaceX 是战略伙伴加码的信号，资金面意义有限；特斯拉合并谈判（彭博 11/12 称最早 12 月宣布）仍是主节点，本轮无新进展",
+      "has_detail": true
+    },
+    {
+      "ts": "2026-11-16T09:55:00-08:00",
+      "title_zh": "星舰首次塔架回收上面级，助推器坠毁",
+      "text_zh": "第15飞首次回收轨道级上面级，是可复用降本的关键一步；但超重型助推器坠毁，两级同时快速复用仍未验证。卖方目标多在225–300，属已证实的技术里程碑、尚未转化为发射成本数据，可选上行权重暂不动。",
+      "detail_md": "",
+      "has_detail": false
+    },
+    {
+      "ts": "2026-11-12T17:55:00-08:00",
+      "title_zh": "合并谈判推进，最早12月宣布",
+      "text_zh": "彭博称SpaceX与特斯拉合并谈判推进，最早12月宣布，也可能推到2027年初；董事会与顾问在谈换股数量和治理结构，难点是把特斯拉中国业务与SpaceX国防合同隔开，民主党控制国会后政治审查加重。仍无条款，治理稀释情景权重暂不动，等换股比例。",
+      "detail_md": "- 来源：Bloomberg 11/12 美东傍晚（经 Investing.com、The Verge、Yahoo/Stocktwits 转载）\n- 进展：董事会与顾问敲定条款与治理结构；时间表最早 12 月，备选 2027 年初；未达成最终协议\n- 障碍：特斯拉中国制造与 SpaceX 美国政府/国防合同的隔离（摩根大通 Gupta 10 月报告）；民主党国会调查马斯克\n- 判断：并购节点由「讨论」升到「推进中」，但无换股比例，双方情景权重暂不调整；签约当天按并购配对规则重导（目标/收购方合并为一个提醒单位）",
+      "has_detail": true
+    },
+    {
+      "ts": "2026-11-12T10:05:00-08:00",
+      "title_zh": "500亿美元亚利桑那超算园区，算力业务落到具体项目",
+      "text_zh": "SpaceX 宣布在亚利桑那建500亿美元超算园区、星舰基地另投240亿以上，里昂证券目标价上调到300。马斯克说的AI算力业务开始有具体项目，选址在得州限建范围外；但资金来源、客户合同和回报都还没披露，仍按可选上行处理。",
+      "detail_md": "- 来源：CNBC 11/12 盘中异动\n- 亚利桑那 Cochise 县 500 亿美元超算园区；Starbase 超算基础设施投资 240 亿美元以上\n- 里昂证券 PT 300（街头带 70–800 内，不动带）\n- 判断：算力扩张从口头规划变成项目，但资本开支加重、未见对应客户预付款；不升 base",
+      "has_detail": true
+    },
+    {
+      "ts": "2026-11-09T17:00:23-08:00",
+      "title_zh": "复核：不可取消期核实，情景微调、加权约112",
+      "text_zh": "Anthropic S-1/A 写明不可取消期到 2027 年 1 月/3 月，之后双方 90 天可退；加权约 112，A/B 不改。",
+      "detail_md": "## SPCX · 2026-11-09 数据中心许可专题复核（17:00 PT 收尾版）\n\n本条替代今天 16:21 和 16:45 的同题条目：16:21 那条含无依据的敏感性数字，并把已触发的条件改得更远（已撤回）；16:45 那条把 0.6 写成了由证据推出的系数，另外 12 家留给周检（均已更正）。\n\n### 本标的\n- 0.25×200 + 0.41×100 + 0.22×52 + 0.12×80 = 112.0\n- Anthropic S-1/A：「Following initial non-cancelable periods ending in January 2027 and March 2027 … either party upon 90 days' advance written notice.」\n- 情景权重是主观判断；加权值是模型估计\n\n### 官方原文（本次实际抓取）\n- ERCOT 9/11 董事会材料第 4 页：「ERCOT has paused the energization of new Large Load data centers and crypto mining facilities until the completion of the verification and audit and community impact review.」范围是「not yet connected to the ERCOT system」，阈值 75MW。\n- ERCOT 8/20 致 PUCT 材料第 7 页：非数据中心的大负荷和 25–75MW 的中负荷不受影响；已走完全部 ERCOT 流程、只差通电批准的 17 个大负荷（6,608MW）也被卡住。\n- PUCT 59142 号案卷第 78 项（11/4）第 5 页：「ERCOT has not completed its review」，报告 12/10 提交。没有找到解除通知，由此推断暂停仍在。\n- TCEQ 10/19 回函：「TCEQ has paused the issuance of all permits related to the construction or development of infrastructure directly supporting data centers」，并在暂停免申请授权。州长办公室称停的是批准，不是处理（FracTracker，二手）。\n- 俄勒冈州长 10/9 信：「pause processing and issuance of air or water discharge permit applications until July 1, 2027 that involve new or expanded data center facilities」。\n- Hinojosa 10/22（Texas Tribune 引）：「I will issue a moratorium — a ban — on all data center approvals until laws can be passed by the Legislature」。找不到她说过「已获许可项目可以完成」。\n\n### 规模与方法\n- SemiAnalysis（11/1）：得州约占美国 2028 年净增的 30%（约 18.7GW / 62.2GW）；暂停派全胜则约 30GW 暴露。\n- 初稿里的「全球资本开支 3–6%」和各股精确敏感性数字已撤回。压力测试（不是预测）：价值里如有 x 推迟一年，按 10% 折现损失约 0.091·x；如果是永久丢失，损失就是 x。\n- 旧条件 A 写的是「任一大州正式暂停令」，这个条件在 11/5 设立时已被得州满足。MRVL/TSM/COHR/海力士在旧情景和事先写好的暂停情景之间，用**主观压力权重 λ=0.6** 重导。λ 不是经证据校准的价值损失系数，λ 取 0.4–0.8 的区间见专题 §7；得州约占暂停派暴露容量 0.62（SemiAnalysis）只作量级参照。\n- 另外 12 家逐家检查估值锚：MU A 600→570、LITE B 760→745，其余维持并写明依据（各自「完整分析」文末）。\n- 所有价位都是模型估计，不是精确内在价值，也不是公司指引。\n\n### All-In（11/7）\n\n已核（文字稿里有点名或直呼其名，能确定是谁说的）：\n- **Chamath**（[56:56](https://www.youtube.com/watch?v=2v8b062QzTI&t=3416s)、[59:14](https://www.youtube.com/watch?v=2v8b062QzTI&t=3554s)）：限建利好有现成产能的云厂，利空租算力的新云和模型公司；把 SpaceX 也算进云厂，认为它能借 90 天退出条款把给 Anthropic 的算力按现货重新定价。按 Anthropic S-1/A，这个条款要到 2027 年 1 月/3 月不可取消期结束后才生效。\n- **Sacks**（[1:07:22](https://www.youtube.com/watch?v=2v8b062QzTI&t=4042s)、[1:22:26](https://www.youtube.com/watch?v=2v8b062QzTI&t=4946s)）：民主党「100%」会大力推 AI 立法；1GW 级数据中心每座约 500 亿美元，到 2028 年管线会关闭或大幅缩小。\n- **Jason**（[54:32](https://www.youtube.com/watch?v=2v8b062QzTI&t=3272s)、[1:01:06](https://www.youtube.com/watch?v=2v8b062QzTI&t=3666s)、[1:06:08](https://www.youtube.com/watch?v=2v8b062QzTI&t=3968s)、[1:12:05](https://www.youtube.com/watch?v=2v8b062QzTI&t=4325s)）：以为 Hinojosa 会让项目建到 2028 年（她原话不支持）；数据中心可能搬到加拿大、墨西哥，美国会变成 token 净进口国；离岸数据中心会是未来两年的趋势；Friedberg 担心的极端情形只有约 1% 概率。\n- **Friedberg**（[1:02:37](https://www.youtube.com/watch?v=2v8b062QzTI&t=3757s)）：几乎不谈数据中心，担心的是立法限制 AI 本身的开发和使用，概率「远高于 10%」。\n\n推断（没有点名，只按前后论点一致性归属，不能当作确定）：\n- 最可能是 Sacks（[1:14:08](https://www.youtube.com/watch?v=2v8b062QzTI&t=4448s)–[1:17:37](https://www.youtube.com/watch?v=2v8b062QzTI&t=4657s)）：她没说在建项目受保护，在建项目未必拿齐每一张许可；许可齐全的项目 2027 年能完成。ERCOT 原文支持「在建也会被卡」。\n- 可能是 Jason（[1:17:37](https://www.youtube.com/watch?v=2v8b062QzTI&t=4657s)）：州政府更可能谈条件、榨取价值，而不是一刀切。\n- 可能是 Chamath（[1:10:33](https://www.youtube.com/watch?v=2v8b062QzTI&t=4233s)、[1:19:07](https://www.youtube.com/watch?v=2v8b062QzTI&t=4747s)）：供给会被卡得很紧，云厂受益、「租户」风险大；GPU 小时价格会大涨。\n\n无法确定：[57:40](https://www.youtube.com/watch?v=2v8b062QzTI&t=3460s) 的插话、[1:09:57](https://www.youtube.com/watch?v=2v8b062QzTI&t=4197s)「quid pro quo」、[1:15:34](https://www.youtube.com/watch?v=2v8b062QzTI&t=4534s) 的附和声。\n\n文字稿：https://podcasts.whipscribe.com/all-in-with-chamath-jason-sacks-friedberg/midterm-blood-bath-4t-ai-sell-off-data-center-freeze-whats-next-for-trump （无说话人标签）\n\n完整研究在 invest research/reflections/2026-11-09-dc-permits-midterms-research.md（不发布），本页「完整分析」文末 11/9 小节是同一结论。",
+      "has_detail": true
+    },
+    {
+      "ts": "2026-11-02T05:55:00-08:00",
+      "title_zh": "传与 EchoStar 谈收购 Boost Mobile",
+      "text_zh": "华盛顿邮报称 SpaceX 在谈收购 Boost Mobile 或使用其网络，以推出自有手机服务，马斯克上月亲见 Ergen；未宣布、需 AT&T 和 T-Mobile 同意。属地面网络期权，未证实，不进基础情景；盘前涨约 3%。",
+      "detail_md": "",
+      "has_detail": false
+    },
+    {
+      "ts": "2026-10-30T10:40:00-07:00",
+      "title_zh": "新加入观察：SpaceX首次深度分析",
+      "text_zh": "按Q3财报与10-Q拆分航天/Starlink/超级智能三分部，设A$85/B$110。现价约$136高于B，未触发买入。最大风险是算力收入集中在90天可退的单一客户、资本开支依赖外部融资，以及12/8解禁。",
+      "detail_md": "详见 analysis/SPCX.md：Q3收入$145.75亿（+161%），SI $75.6亿，Starlink $52.48亿；9个月FCF约−$350亿；Q4 capex指引$350–400亿；客户B 34.5%；解禁12/8最多7.976亿股、Musk 2027-06-12。",
+      "has_detail": true
+    }
+  ],
+  "notes": "Added 2026-10-30 (replaces VICR slot); AB: A=85 B=110; Q4 earnings date unconfirmed (3rd-party est 2027-02-09)",
+  "target_a": 85.0,
+  "target_b": 110.0,
+  "street_pt_low": 70.0,
+  "street_pt_high": 800.0,
+  "street_pt_avg": 257.11,
+  "street_pt_source": "stockanalysis/S&P 2026-10-27（39家，均$257.11、中位$247.5、$70–800）；MarketWatch均$226.63（46家）；JPM $500、MS $300、HSBC $150 持有、CFRA $115 卖出",
+  "lockup_next": "2026-12-08",
+  "lockup_next_shares": 797600000,
+  "next_earnings_est": "2027-02-09（未确认）",
+  "price_source": "Yahoo chart meta SPCX（previousClose 基准）",
+  "day_change_pct": 5.4,
+  "day_change_basis": "day",
+  "day_change_price": 135.125,
+  "previous_close": 128.2,
+  "day_change_as_of": "2026-12-08T13:00:00-08:00",
+  "last_price_source": "Nasdaq premarket",
+  "quote_as_of": "2026-11-05T05:49:43-08:00",
+  "quote_source": "Nasdaq premarket",
+  "price": 132.1,
+  "updated_at": "2026-11-12T10:05:00-08:00",
+  "last_checked_at": "2026-11-16T09:55:00-08:00",
+  "last_checked_session": "us_mid"
+}
