@@ -348,6 +348,111 @@
     return '<section class="panel fundamentals-panel crypto-metrics-panel"><h2>做空监控</h2>' + grid + foot + "</section>";
   }
 
+  function renderValuationRead(v) {
+    if (!v || !Array.isArray(v.anchors)) return "";
+    const cls = (l) => (l && l.indexOf("便宜") >= 0 ? "ok" : l && l.indexOf("贵") >= 0 ? "warn" : "mid");
+    let html = '<section class="panel valuation-read-panel"><h2>估值判断（无价值线）</h2>';
+    html += '<div class="verdict-box"><div class="verdict-label">当前读数</div><p><b>' + escapeText(v.label || "-") + "</b>　" + escapeText(v.summary || "") + "</p></div>";
+    if (v.why_no_value_line) html += '<p class="fund-sub">' + escapeText(v.why_no_value_line) + "</p>";
+    html += '<div class="fundamentals-grid">';
+    for (const a of v.anchors) {
+      html += '<div class="fund-cell"><div class="fund-label">' + escapeText(a.name) + "</div>" +
+        '<div class="fund-value">' + escapeText(a.value || "") + ' <span class="chip chip-' + cls(a.label) + '">' + escapeText(a.label || "") + "</span>" +
+        '<div class="fund-sub">' + escapeText(a.note || "") + "</div></div></div>";
+    }
+    html += "</div>";
+    if (Array.isArray(v.zone_map)) {
+      html += '<table class="val-rails-table"><thead><tr><th>价格区</th><th>读数</th><th>依据</th></tr></thead><tbody>';
+      for (const z of v.zone_map) {
+        html += "<tr><td>" + escapeText(z.range) + "</td><td>" + escapeText(z.label) + "</td><td>" + escapeText(z.note || "") + "</td></tr>";
+      }
+      html += "</tbody></table>";
+    }
+    if (v.b_rationale) html += '<div class="val-rails-src">操作位 B：' + escapeText(v.b_rationale) + "</div>";
+    if (v.as_of) html += '<div class="fundamentals-foot">读数截至 ' + escapeText(fmtTime(v.as_of)) + "（价格分位按 2000-09 以来月度数据自算）</div>";
+    return html + "</section>";
+  }
+
+  function renderPbocPanel(m) {
+    const ps = m && m.pboc_series;
+    if (!ps || !ps.stats) return "";
+    const st = ps.stats;
+    const f1 = (v, d) => (v == null ? "-" : Number(v).toFixed(d == null ? 1 : d));
+    const months = (ps.monthly || []).slice(-24);
+    const maxv = Math.max.apply(null, months.map((r) => r.tonnes_added).concat([1]));
+    let bars = '<div class="pboc-bars">';
+    for (const r of months) {
+      const h = Math.max(2, Math.round((r.tonnes_added / maxv) * 60));
+      bars += '<div class="pboc-bar" title="' + escapeText(r.month + "：+" + f1(r.tonnes_added) + " 吨") + '" style="display:inline-block;width:3.6%;margin-right:0.4%;vertical-align:bottom;text-align:center;font-size:9px">' +
+        '<div style="height:' + h + 'px;background:#c9971c;border-radius:2px 2px 0 0"></div>' + escapeText(r.month.slice(2).replace("-", "/")) + "<br>" + f1(r.tonnes_added) + "</div>";
+    }
+    bars += "</div>";
+    const pr = ps.peers_reported || {};
+    const y = pr.ytd_reported_t || {};
+    const r1 = st.run_2022_11_to_2024_04 || {};
+    const cur = st.current_run_since_2024_11 || {};
+    const cells = [
+      ["最新月（" + st.latest_month + "）", f1(st.latest_added_t) + " 吨", "上月 " + f1(st.prior_month_added_t) + " 吨"],
+      ["连续增持", st.streak_months + " 个月", "2024-11 起，此前 2024-05 至 10 暂停 6 个月"],
+      ["官方持仓", f1(st.holdings_t, 0) + " 吨", "今年累计 +" + f1(st.ytd_2026_t, 0) + " 吨"],
+      ["近 6 个月月均", f1(st.avg_last6_t) + " 吨", "2025 年月均 " + f1(st.avg_2025_t) + " 吨"],
+      ["2022-11 至 2024-04", f1(r1.avg_t) + " 吨/月", r1.months + " 个月共 " + f1(r1.total_t, 0) + " 吨；单月最高 32.0（2022-11）"],
+      ["本轮自 2024-11", f1(cur.avg_t) + " 吨/月", cur.months + " 个月共 " + f1(cur.total_t, 0) + " 吨"],
+      ["WGC 已披露口径（截至 10 月）", "波兰 " + (y.Poland || "-") + "t / 中国 " + (y.China || "-") + "t", "11 月中国 +" + f1(st.latest_added_t) + " → 累计 " + f1(st.ytd_2026_t, 0) + "t；波兰 11 月未出"],
+    ];
+    let grid = '<div class="fundamentals-grid">';
+    for (const [l, v, n] of cells) {
+      grid += '<div class="fund-cell"><div class="fund-label">' + escapeText(l) + '</div><div class="fund-value">' + escapeText(v) + '<div class="fund-sub">' + escapeText(n) + "</div></div></div>";
+    }
+    grid += "</div>";
+    const ur = ps.unreported_estimates || {};
+    let un = "";
+    if (Array.isArray(ur.items)) {
+      un = '<div class="fund-sub"><b>未披露买盘（' + escapeText(ur.label || "估计值") + "）：</b>";
+      un += ur.items.slice(0, 4).map((i) => escapeText(i.who + "：" + i.what)).join("；") + "。" + escapeText(ur.caveat || "") + "</div>";
+    }
+    return '<section class="panel fundamentals-panel crypto-metrics-panel"><h2>中国央行购金（PBoC/SAFE 月度）</h2>' + grid +
+      '<div style="margin:8px 0;white-space:nowrap;overflow-x:auto">' + bars + "</div>" + un +
+      '<div class="fundamentals-foot">数据 ' + escapeText(ps.source || "") + " · 每月 7 日前后发布上月末 · 美股/开盘前轮自动刷新（每月一次）· 吨数＝持仓盎司变化换算</div></section>";
+  }
+
+  function renderGoldMetrics(m) {
+    if (!m || !m.spot) return "";
+    const f1 = (v, d) => (v == null || Number.isNaN(Number(v)) ? "-" : Number(v).toFixed(d == null ? 2 : d));
+    const sub = (main, note) => escapeText(main) + (note ? '<div class="fund-sub">' + escapeText(note) + "</div>" : "");
+    const mm = m.manual || {};
+    const cb = mm.central_bank || {};
+    const pb = mm.pboc || {};
+    const et = mm.etf || {};
+    const ai = mm.aisc || {};
+    const dv = m.derived || {};
+    const ref = dv.gold_to_m2_ref || {};
+    const gld = m.gld || {};
+    const cells = [
+      ["10年期实际利率", sub(f1(m.real_10y && m.real_10y.pct) + "%", "TIPS · " + ((m.real_10y && m.real_10y.as_of) || ""))],
+      ["10年期名义/盈亏平衡", sub(f1(m.nominal_10y && m.nominal_10y.pct) + "%", "盈亏平衡通胀 " + f1(m.breakeven_10y_pct) + "%")],
+      ["美元指数 DXY", f1(m.dxy && m.dxy.price)],
+      ["布伦特原油", "$" + f1(m.brent && m.brent.price)],
+      ["GLD 等价", sub("$" + f1(gld.price), gld.per_oz != null ? "每股≈" + f1(gld.per_oz, 4) + " 盎司" : "")],
+      ["央行购金", sub(f1(cb.q3_2026_t, 0) + " 吨（Q3）", "今年累计 " + f1(cb.ytd_2026_t, 0) + " 吨 · 五年季均 " + f1(cb.five_yr_q_avg_t, 0))],
+      ["中国央行", sub(f1(pb.holdings_t, 0) + " 吨", "连续 " + (pb.streak_months || "-") + " 个月增持 · " + (pb.latest_month || "") + " +" + f1(pb.latest_added_t, 1) + " 吨")],
+      ["全球黄金 ETF", sub(f1(et.global_holdings_t, 0) + " 吨", "11月流出 $" + f1(Math.abs(et.nov_2026_flow_busd || 0), 1) + "B · 年内 +" + f1(et.ytd_change_t, 0) + " 吨")],
+      ["COMEX 净多", sub(f1(mm.comex_net_long_t && mm.comex_net_long_t.value, 0) + " 吨", (mm.comex_net_long_t && mm.comex_net_long_t.as_of) || "")],
+      ["矿企成本 AISC", sub("$" + f1(ai.median_q3_2026, 0) + "（Q3 中位数）", "行业均值 Q2 $" + f1(ai.industry_avg_q2_2026, 0) + " 为纪录")],
+      ["金价/M2", sub(f1(dv.gold_to_m2, 3), "2000年来中位 " + f1(ref.median_2000_2026, 3) + " · 2011顶 " + f1(ref.peak_2011_09, 3))],
+      ["地上黄金市值", sub("$" + f1(dv.gold_stock_mcap_usd_tn, 1) + "万亿", "占全球债务 " + f1(dv.share_of_global_debt_pct, 1) + "%")],
+    ];
+    let grid = '<div class="fundamentals-grid">';
+    for (const [label, valueHtml] of cells) {
+      grid += '<div class="fund-cell"><div class="fund-label">' + escapeText(label) + '</div><div class="fund-value">' + valueHtml + "</div></div>";
+    }
+    grid += "</div>";
+    const foot =
+      '<div class="fundamentals-foot">刷新 ' + escapeText(fmtTime(m.generated_at)) +
+      " · 利率/美元/GLD 随美股盯盘顺带更新；央行、ETF、成本为月/季度人工更新（" + escapeText(String(mm.as_of || "")) + "）· 来源 FRED、Yahoo、WGC、PBoC</div>";
+    return '<section class="panel fundamentals-panel crypto-metrics-panel"><h2>黄金驱动指标</h2>' + grid + foot + "</section>";
+  }
+
   function fmtTargetDisplay(t) {
     const ticker = t.ticker;
     if (t.watch_mode === "short_monitor") {
@@ -361,6 +466,15 @@
         "借券 " + dash(ss.borrow_fee_pct, (x) => Number(x).toFixed(2) + "%"),
       ];
       return '<div class="target-ab">' + lines.map((x) => '<div class="target-line">' + escapeText(x) + "</div>").join("") + "</div>";
+    }
+    if (t.no_value_line) {
+      return (
+        '<div class="target-ab">' +
+        '<div class="target-line"><span class="ab-tag">A</span> -</div>' +
+        '<div class="target-line"><span class="ab-tag">B</span> ' + fmtMoney(t.target_b, ticker) + "</div>" +
+        (t.valuation_label ? '<div class="target-line">估值：' + escapeText(t.valuation_label) + "</div>" : "") +
+        "</div>"
+      );
     }
     if (t.dual_target && t.target_a != null && t.target_b != null) {
       // two lines so homepage cards stay narrow
@@ -904,6 +1018,23 @@
       );
     }
     if (a == null && b == null && !hasStreet) return "";
+    if (data.no_value_line) {
+      const vr = data.valuation_read || {};
+      const sc = lo != null && hi != null
+        ? fmtMoney(lo, ticker) + " – " + fmtMoney(hi, ticker) + (avg != null ? "（均 " + fmtMoney(avg, ticker) + "）" : "")
+        : "—";
+      return (
+        '<div class="val-rails" aria-label="估值对照">' +
+        '<div class="val-rails-title">估值对照（无价值线：黄金不产生现金流，不设 A）</div>' +
+        '<table class="val-rails-table"><thead><tr><th>估值判断</th><th>价值线 A</th><th>操作位 B（回撤线）</th><th>华尔街目标（街低–街高）</th></tr></thead><tbody><tr>' +
+        '<td class="rail-a">' + escapeText(vr.label || "—") + "</td>" +
+        '<td class="rail-a">-</td>' +
+        '<td class="rail-b">' + (b != null ? fmtMoney(b, ticker) : "-") + "</td>" +
+        '<td class="rail-street">' + sc + "</td></tr></tbody></table>" +
+        (src ? '<div class="val-rails-src">街目标来源：' + escapeText(src) + "</div>" : "") +
+        "</div>"
+      );
+    }
 
     let streetCell = "—";
     if (lo != null && hi != null) {
@@ -945,6 +1076,8 @@
       target_b: data.target_b,
       target_buy: data.target_buy,
       dual_target: data.dual_target,
+      no_value_line: data.no_value_line,
+      valuation_label: (data.valuation_read || {}).label,
       below_a: data.below_a,
       below_b: data.below_b,
       below_target: data.below_target,
@@ -995,6 +1128,9 @@
     html += renderFundamentals(data.fundamentals);
     html += renderCryptoMetrics(data.crypto_metrics, data.ticker);
     html += renderShortMetrics(data.short_metrics);
+    html += renderValuationRead(data.valuation_read);
+    html += renderGoldMetrics(data.gold_metrics);
+    html += renderPbocPanel(data.gold_metrics);
 
     html +=
       '<section class="panel"><h2>完整分析</h2>' +
