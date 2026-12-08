@@ -348,19 +348,116 @@
     return '<section class="panel fundamentals-panel crypto-metrics-panel"><h2>做空监控</h2>' + grid + foot + "</section>";
   }
 
-  function renderValuationRead(v) {
+  // ---- gold valuation panel: 7 horizontal row cards (text left, SVG history chart right) ----
+  function ahTime(d) {
+    let m = /^(\d{4})Q(\d)$/.exec(d);
+    if (m) return +m[1] + (+m[2] - 0.5) / 4;
+    m = /^(\d{4})-(\d{2})(?:-(\d{2}))?/.exec(d);
+    if (m) return +m[1] + (+m[2] - 1) / 12 + (m[3] ? (+m[3] - 1) / 372 : 0);
+    return NaN;
+  }
+  function ahFmt(id, x) {
+    if (x == null || isNaN(x)) return "-";
+    if (id === "gold_m2" || id === "gold_spx") return x.toFixed(3);
+    if (id === "gold_oil" || id === "gold_silver") return x.toFixed(1);
+    if (id === "price_aisc") return x.toFixed(2) + "倍";
+    if (id === "official_gold_debt") return x.toFixed(1) + "%";
+    if (id === "positioning") return Math.round(x) + "吨";
+    return String(x);
+  }
+  function ahYear(d) { return String(d).slice(0, 4); }
+  function renderAnchorChart(h) {
+    const W = 380, H = 200, L = 8, R = 10, T = 16, B = 26;
+    const pts = h.series.map((p) => [ahTime(p[0]), p[1]]).filter((p) => !isNaN(p[0]));
+    const cur = h.current || {};
+    const ct = ahTime(cur.date), cv = cur.value;
+    if (!isNaN(ct) && cv != null && ct > pts[pts.length - 1][0]) pts.push([ct, cv]);
+    const st = h.stats || {};
+    const post = ahTime((window.__ahPostStart || "2022-01") + "");
+    const t0 = pts[0][0], t1 = pts[pts.length - 1][0];
+    let lo = Infinity, hi = -Infinity;
+    for (const p of pts) { if (p[1] < lo) lo = p[1]; if (p[1] > hi) hi = p[1]; }
+    if (st.full_median != null) { lo = Math.min(lo, st.full_median); hi = Math.max(hi, st.full_median); }
+    const pad = (hi - lo) * 0.08 || 1; lo -= pad; hi += pad;
+    const X = (t) => L + ((t - t0) / (t1 - t0)) * (W - L - R);
+    const Y = (v) => T + (1 - (v - lo) / (hi - lo)) * (H - T - B);
+    const f = (n) => n.toFixed(1);
+    let svg = '<svg class="ah-svg" viewBox="0 0 ' + W + " " + H + '" role="img" aria-label="' + escapeText(h.name + " 历史走势") + '">';
+    // post-2022 shading
+    const px = X(Math.max(post, t0));
+    svg += '<rect class="ah-post" x="' + f(px) + '" y="' + T + '" width="' + f(W - R - px) + '" height="' + (H - T - B) + '"/>';
+    // AISC p25-p75 band
+    if (h.id === "price_aisc" && h.cycles) {
+      svg += '<rect class="ah-band" x="' + L + '" y="' + f(Y(h.cycles.p75)) + '" width="' + (W - L - R) + '" height="' + f(Y(h.cycles.p25) - Y(h.cycles.p75)) + '"/>';
+    }
+    svg += '<line class="ah-axis" x1="' + L + '" y1="' + (H - B) + '" x2="' + (W - R) + '" y2="' + (H - B) + '"/>';
+    // medians
+    const ym = Y(st.full_median);
+    svg += '<line class="ah-med" x1="' + L + '" y1="' + f(ym) + '" x2="' + (W - R) + '" y2="' + f(ym) + '"/>';
+    const yp = Y(st.post2022_median);
+    svg += '<line class="ah-med2" x1="' + f(px) + '" y1="' + f(yp) + '" x2="' + (W - R) + '" y2="' + f(yp) + '"/>';
+    // line
+    svg += '<polyline class="ah-line" points="' + pts.map((p) => f(X(p[0])) + "," + f(Y(p[1]))).join(" ") + '"/>';
+    // labels for medians (left side, over the line with halo)
+    // median labels sit at the left edge: the upper line's label above it, the lower line's label below it
+    const upperIsFull = ym <= yp;
+    svg += '<text class="ah-lbl ah-lbl-med" x="' + (L + 2) + '" y="' + f(upperIsFull ? ym - 4 : ym + 12) + '">全史中位 ' + escapeText(ahFmt(h.id, st.full_median)) + "</text>";
+    svg += '<text class="ah-lbl ah-lbl-med2" x="' + (L + 2) + '" y="' + f(upperIsFull ? yp + 12 : yp - 4) + '">22年来中位 ' + escapeText(ahFmt(h.id, st.post2022_median)) + "</text>";
+    // peaks / troughs (full history)
+    const mark = (d, v, up) => {
+      const t = ahTime(d); if (isNaN(t)) return "";
+      const x = X(t), y = Y(v); const anchor = x > W - 70 ? "end" : x < 70 ? "start" : "middle";
+      return '<circle class="ah-pk" cx="' + f(x) + '" cy="' + f(y) + '" r="2.6"/><text class="ah-lbl" text-anchor="' + anchor + '" x="' + f(x) + '" y="' + f(y + (up ? -6 : 12)) + '">' + ahYear(d) + " " + escapeText(ahFmt(h.id, v)) + "</text>";
+    };
+    if (st.full_max) svg += mark(st.full_max[0], st.full_max[1], true);
+    if (st.full_min) svg += mark(st.full_min[0], st.full_min[1], false);
+    // current dot
+    if (!isNaN(ct) && cv != null) {
+      const x = X(ct), y = Y(cv);
+      svg += '<circle class="ah-cur-ring" cx="' + f(x) + '" cy="' + f(y) + '" r="6.5"/><circle class="ah-cur" cx="' + f(x) + '" cy="' + f(y) + '" r="3.8"/>';
+      svg += '<text class="ah-lbl ah-lbl-cur" text-anchor="end" x="' + f(x - 9) + '" y="' + f(y + (cv > (lo + hi) / 2 ? 14 : -8)) + '">现值 ' + escapeText(ahFmt(h.id, cv)) + "</text>";
+    }
+    // start / end year labels
+    svg += '<text class="ah-year" x="' + L + '" y="' + (H - 8) + '">' + ahYear(h.series[0][0]) + "</text>";
+    svg += '<text class="ah-year" text-anchor="end" x="' + (W - R) + '" y="' + (H - 8) + '">' + ahYear(cur.date || h.series[h.series.length - 1][0]) + "</text>";
+    return svg + "</svg>";
+  }
+
+  function renderValuationRead(v, hist) {
     if (!v || !Array.isArray(v.anchors)) return "";
-    const cls = (l) => (l && l.indexOf("便宜") >= 0 ? "ok" : l && l.indexOf("贵") >= 0 ? "warn" : "mid");
+    const cls = (l) => (l && l.indexOf("便宜") >= 0 ? "ok" : l && l.indexOf("贵") >= 0 ? (l === "偏贵" ? "warn" : "mid") : "ok2");
+    const H = {};
+    if (hist && Array.isArray(hist.anchors)) {
+      for (const a of hist.anchors) H[a.id] = a;
+      window.__ahPostStart = hist.post_start || "2022-01";
+    }
     let html = '<section class="panel valuation-read-panel"><h2>估值判断（无价值线）</h2>';
     html += '<div class="verdict-box"><div class="verdict-label">当前读数</div><p><b>' + escapeText(v.label || "-") + "</b>　" + escapeText(v.summary || "") + "</p></div>";
     if (v.why_no_value_line) html += '<p class="fund-sub">' + escapeText(v.why_no_value_line) + "</p>";
-    html += '<div class="fundamentals-grid">';
+    html += '<div class="ah-legend"><span><i class="ah-k ah-k-line"></i>历史走势</span><span><i class="ah-k ah-k-med"></i>全史中位</span><span><i class="ah-k ah-k-med2"></i>2022年以来中位</span><span><i class="ah-k ah-k-cur"></i>现值</span><span><i class="ah-k ah-k-post"></i>2022年以来区间</span></div>';
+    html += '<div class="ah-rows">';
     for (const a of v.anchors) {
-      html += '<div class="fund-cell"><div class="fund-label">' + escapeText(a.name) + "</div>" +
-        '<div class="fund-value">' + escapeText(a.value || "") + ' <span class="chip chip-' + cls(a.label) + '">' + escapeText(a.label || "") + "</span>" +
-        '<div class="fund-sub">' + escapeText(a.note || "") + "</div></div></div>";
+      const h = H[a.id];
+      const label = a.label || "";
+      html += '<div class="ah-row"><div class="ah-text">';
+      html += '<div class="ah-head"><span class="ah-name">' + escapeText(a.name) + '</span><span class="chip chip-' + cls(label) + ' ah-tag">' + escapeText(label) + "</span></div>";
+      if (h && h.stats) {
+        const s = h.stats;
+        html += '<div class="ah-now"><span class="ah-val">' + escapeText(ahFmt(a.id, h.current.value)) + '</span><span class="ah-unit">' + escapeText(h.unit || "") + "</span></div>";
+        html += '<div class="ah-pct">全史 <b>' + s.pct_full + '</b> 分位 · 2022年以来 <b>' + s.pct_post2022 + "</b> 分位 · 全史中位 " + escapeText(ahFmt(a.id, s.full_median)) + " · 2022年以来中位 " + escapeText(ahFmt(a.id, s.post2022_median)) + "</div>";
+      } else {
+        html += '<div class="ah-now"><span class="ah-val">' + escapeText(a.value || "") + "</span></div>";
+      }
+      html += '<p class="ah-explain">' + escapeText(a.explain || a.note || "") + "</p>";
+      html += "</div>";
+      if (h && h.series && h.series.length > 2) {
+        h.cycles = a.id === "price_aisc" ? hist.aisc_cycles : null;
+        html += '<div class="ah-chart">' + renderAnchorChart(h) + '<div class="ah-src">' + escapeText(h.source || "") + (a.id === "price_aisc" && h.cycles ? "；蓝色横带 = 全史 P25–P75（" + h.cycles.p25.toFixed(2) + "–" + h.cycles.p75.toFixed(2) + " 倍）" : "") + "（" + escapeText(h.series[0][0]) + " 至 " + escapeText(h.stats.end) + "）</div></div>";
+      }
+      html += "</div>";
     }
     html += "</div>";
+    if (v.reading_rule) html += '<div class="val-rails-src">读数规则：' + escapeText(v.reading_rule) + "</div>";
     if (Array.isArray(v.zone_map)) {
       html += '<table class="val-rails-table"><thead><tr><th>价格区</th><th>读数</th><th>依据</th></tr></thead><tbody>';
       for (const z of v.zone_map) {
@@ -369,7 +466,7 @@
       html += "</tbody></table>";
     }
     if (v.b_rationale) html += '<div class="val-rails-src">操作位 B：' + escapeText(v.b_rationale) + "</div>";
-    if (v.as_of) html += '<div class="fundamentals-foot">读数截至 ' + escapeText(fmtTime(v.as_of)) + "（价格分位按 2000-09 以来月度数据自算）</div>";
+    if (v.as_of) html += '<div class="fundamentals-foot">读数截至 ' + escapeText(fmtTime(v.as_of)) + "（月度/季度历史自算，口径见各图下方来源；现值为最新现货）</div>";
     return html + "</section>";
   }
 
@@ -1129,7 +1226,7 @@
     html += renderFundamentals(data.fundamentals);
     html += renderCryptoMetrics(data.crypto_metrics, data.ticker);
     html += renderShortMetrics(data.short_metrics);
-    html += renderValuationRead(data.valuation_read);
+    html += renderValuationRead(data.valuation_read, data.anchor_history);
     html += renderGoldMetrics(data.gold_metrics);
     html += renderPbocPanel(data.gold_metrics);
 

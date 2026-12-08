@@ -1124,3 +1124,46 @@ details.pc-collapsible { margin-bottom: 12px; }
 .chip-warn { background: #fde7e1; color: #a1311a; }
 .chip-mid { background: #fff4d6; color: #8a6200; }
 .chip-ok { background: #def3e3; color: #1d6a35; }
+
+/* XAU valuation panel: 7 horizontal row cards */
+.chip-ok2 { background: #e3eef9; color: #1f4f7f; }
+.ah-rows { display: flex; flex-direction: column; gap: 12px; margin: 12px 0; }
+.ah-legend { display: flex; flex-wrap: wrap; gap: 6px 16px; font-size: 12px; color: var(--text-dim); margin: 10px 0 4px; }
+.ah-legend span { display: inline-flex; align-items: center; gap: 6px; }
+.ah-k { display: inline-block; width: 18px; height: 0; border-top: 2px solid var(--accent); }
+.ah-k-med { border-top: 2px dashed #b9c4d3; }
+.ah-k-med2 { border-top: 2px dashed var(--amber); }
+.ah-k-cur { width: 9px; height: 9px; border: 0; border-radius: 50%; background: #ff6b6b; }
+.ah-k-post { width: 14px; height: 9px; border: 0; background: rgba(230, 180, 80, 0.16); }
+.ah-row { display: grid; grid-template-columns: minmax(0, 1fr) minmax(300px, 44%); gap: 18px; align-items: center;
+  background: var(--bg-elev); border: 1px solid var(--border); border-radius: 12px; padding: 16px 18px; }
+.ah-head { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+.ah-name { font-size: 16px; font-weight: 700; color: var(--text); }
+.ah-tag { font-size: 13.5px; padding: 2px 11px; }
+.ah-now { display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap; margin: 8px 0 2px; }
+.ah-val { font-family: var(--mono); font-size: 26px; font-weight: 700; color: var(--text); line-height: 1.15; }
+.ah-unit { font-size: 12px; color: var(--text-mute); }
+.ah-pct { font-size: 12.5px; color: var(--text-dim); margin-bottom: 8px; line-height: 1.6; }
+.ah-pct b { color: var(--amber); font-family: var(--mono); }
+.ah-explain { margin: 0; font-size: 14.5px; line-height: 1.75; color: #d5deea; }
+.ah-chart { min-width: 0; }
+.ah-svg { width: 100%; height: auto; display: block; background: #0f151d; border: 1px solid var(--border-soft); border-radius: 8px; }
+.ah-src { font-size: 11px; color: var(--text-mute); margin-top: 5px; line-height: 1.45; }
+.ah-post { fill: rgba(230, 180, 80, 0.09); }
+.ah-band { fill: rgba(91, 159, 212, 0.13); }
+.ah-axis { stroke: #2b3a4f; stroke-width: 1; }
+.ah-line { fill: none; stroke: var(--accent); stroke-width: 1.7; stroke-linejoin: round; stroke-linecap: round; }
+.ah-med { stroke: #b9c4d3; stroke-width: 1.1; stroke-dasharray: 5 4; }
+.ah-med2 { stroke: var(--amber); stroke-width: 1.1; stroke-dasharray: 5 4; }
+.ah-pk { fill: #8b9bb0; }
+.ah-cur { fill: #ff6b6b; }
+.ah-cur-ring { fill: rgba(255, 107, 107, 0.22); }
+.ah-lbl { font-size: 12px; fill: #c8d3e0; paint-order: stroke; stroke: #0f151d; stroke-width: 3px; stroke-linejoin: round; font-family: var(--font); }
+.ah-lbl-med { fill: #b9c4d3; }
+.ah-lbl-med2 { fill: var(--amber); }
+.ah-lbl-cur { fill: #ffb0b0; font-weight: 700; font-size: 13px; }
+.ah-year { font-size: 12px; fill: var(--text-dim); font-family: var(--mono); }
+@media (max-width: 700px) {
+  .ah-row { grid-template-columns: 1fr; gap: 12px; padding: 14px 14px; }
+  .ah-val { font-size: 24px; }
+}

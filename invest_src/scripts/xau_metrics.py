@@ -85,6 +85,10 @@ def main():
                   "previous_close": gc.get("prev_close"), "day_change_as_of": st["spot"]["as_of"]})
         with open(WL + ".tmp", "w", encoding="utf-8") as f: json.dump(w, f, ensure_ascii=False, indent=2); f.write("\n")
         os.replace(WL + ".tmp", WL)
+    try:  # 7-anchor history file (static history, refreshed weekly; current point every run)
+        import subprocess
+        subprocess.run([sys.executable, f"{ROOT}/scripts/xau_anchor_history.py"], timeout=120, check=False, capture_output=True)
+    except Exception as e: errors.append(f"anchor_history: {type(e).__name__}")
     print(f"XAU_METRICS spot={S} gc24h={(st.get('gc_futures') or {}).get('chg_pct')}% gold/M2={der.get('gold_to_m2')} AISCx={der.get('aisc_multiple_median_q3')} "
           f"anchors={der.get('anchor_values')}" + (f" errors={errors}" if errors else ""))
     return 0

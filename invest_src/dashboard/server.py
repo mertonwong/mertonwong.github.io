@@ -33,6 +33,7 @@ PC_STATUS = MARKET / "private_credit_status.json"
 BUBBLE_STATUS = MARKET / "ai_bubble_status.json"
 KIM_STATUS = MARKET / "kimpremium_status.json"
 MSTR_SHORT_METRICS = MARKET / "mstr_short_metrics.json"   # scripts/mstr_short_metrics.py (display-only)
+XAU_HISTORY = MARKET / "xau_anchor_history.json"               # scripts/xau_anchor_history.py
 XAU_METRICS = MARKET / "xau_metrics.json"                 # scripts/xau_metrics.py
 PBOC_GOLD = MARKET / "pboc_gold.json"                     # scripts/pboc_gold.py --if-due
 LOGO_DIR = STATIC / "logos"
@@ -232,6 +233,14 @@ def load_gold_metrics(sym: str) -> dict | None:
     if isinstance(ps, dict):
         g["pboc_series"] = ps
     return g
+
+
+def load_anchor_history(sym: str) -> dict | None:
+    """XAU valuation panel: history series of the 7 anchors (market/xau_anchor_history.json)."""
+    if sym.upper() != "XAU":
+        return None
+    h = _read_json(XAU_HISTORY)
+    return h if isinstance(h, dict) else None
 
 
 def load_watchlist() -> list[dict]:
@@ -873,6 +882,7 @@ def get_ticker(sym: str) -> dict | None:
         "fundamentals": attach_fundamentals(sym, data, price),
         "crypto_metrics": attach_crypto_metrics(sym),
         "gold_metrics": load_gold_metrics(sym),
+        "anchor_history": load_anchor_history(sym),
     }
 
 
