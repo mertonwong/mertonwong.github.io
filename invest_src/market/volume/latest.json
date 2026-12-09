@@ -1,10 +1,8 @@
 {
- "as_of": "2026-11-30T00:25:38",
+ "as_of": "2026-12-08T17:40:47",
  "session": "asia",
- "us_elapsed_frac": 0.0,
- "flags": [
-  "000660.KS"
- ],
+ "us_elapsed_frac": 1.0,
+ "flags": [],
  "data": {
   "APP": {
    "date": "2026-11-27",
@@ -79,11 +77,11 @@
    "flag": false
   },
   "600519.SS": {
-   "date": "2026-11-30",
-   "vol": 4775406,
-   "avg20": 4536441,
-   "rvol": 1.05,
-   "pace_rvol": 1.05,
+   "date": "2026-12-08",
+   "vol": 4033479,
+   "avg20": 4137018,
+   "rvol": 0.97,
+   "pace_rvol": 0.97,
    "label": null,
    "flag": false
   },
@@ -124,11 +122,11 @@
    "flag": false
   },
   "0700.HK": {
-   "date": "2026-11-30",
-   "vol": 37166739,
-   "avg20": 29694320,
-   "rvol": 1.25,
-   "pace_rvol": 1.25,
+   "date": "2026-12-08",
+   "vol": 22466892,
+   "avg20": 28580304,
+   "rvol": 0.79,
+   "pace_rvol": 0.79,
    "label": null,
    "flag": false
   },
@@ -142,11 +140,11 @@
    "flag": false
   },
   "0883.HK": {
-   "date": "2026-11-30",
-   "vol": 67138077,
-   "avg20": 84208770,
-   "rvol": 0.8,
-   "pace_rvol": 0.8,
+   "date": "2026-12-08",
+   "vol": 30304478,
+   "avg20": 67212472,
+   "rvol": 0.45,
+   "pace_rvol": 0.45,
    "label": null,
    "flag": false
   },
@@ -169,11 +167,11 @@
    "flag": false
   },
   "9992.HK": {
-   "date": "2026-11-30",
-   "vol": 6579884,
-   "avg20": 5974995,
-   "rvol": 1.1,
-   "pace_rvol": 1.1,
+   "date": "2026-12-08",
+   "vol": 3958061,
+   "avg20": 5053496,
+   "rvol": 0.78,
+   "pace_rvol": 0.78,
    "label": null,
    "flag": false
   },
@@ -277,13 +275,13 @@
    "flag": false
   },
   "000660.KS": {
-   "date": "2026-11-30",
-   "vol": 8467079,
-   "avg20": 3793976,
-   "rvol": 2.23,
-   "pace_rvol": 2.23,
+   "date": "2026-12-09",
+   "vol": 579304,
+   "avg20": 3900689,
+   "rvol": 0.15,
+   "pace_rvol": 0.15,
    "label": null,
-   "flag": true
+   "flag": false
   },
   "ASML": {
    "date": "2026-11-27",
@@ -385,20 +383,20 @@
    "flag": false
   },
   "^KS11": {
-   "date": "2026-11-30",
-   "vol": 232091,
-   "avg20": 226290,
-   "rvol": 1.03,
-   "pace_rvol": 1.03,
+   "date": "2026-12-09",
+   "vol": 59459,
+   "avg20": 224425,
+   "rvol": 0.26,
+   "pace_rvol": 0.26,
    "label": "KOSPI",
    "flag": false
   },
   "^HSI": {
-   "date": "2026-11-30",
-   "vol": 0,
-   "avg20": 3274590000,
-   "rvol": 0.0,
-   "pace_rvol": 0.0,
+   "date": "2026-12-08",
+   "vol": 2577000000,
+   "avg20": 3228775000,
+   "rvol": 0.8,
+   "pace_rvol": 0.8,
    "label": "恒指",
    "flag": false
   },
@@ -412,11 +410,11 @@
    "flag": false
   },
   "300750.SZ": {
-   "date": "2026-11-30",
-   "vol": 75076501,
-   "avg20": 47988915,
-   "rvol": 1.56,
-   "pace_rvol": 1.56,
+   "date": "2026-12-08",
+   "vol": 43113540,
+   "avg20": 47460997,
+   "rvol": 0.91,
+   "pace_rvol": 0.91,
    "label": null,
    "flag": false
   }
