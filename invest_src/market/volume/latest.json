@@ -1,7 +1,7 @@
 {
- "as_of": "2026-12-08T17:40:47",
+ "as_of": "2026-12-09T00:29:05",
  "session": "asia",
- "us_elapsed_frac": 1.0,
+ "us_elapsed_frac": 0.0,
  "flags": [],
  "data": {
   "APP": {
@@ -77,11 +77,11 @@
    "flag": false
   },
   "600519.SS": {
-   "date": "2026-12-08",
-   "vol": 4033479,
-   "avg20": 4137018,
-   "rvol": 0.97,
-   "pace_rvol": 0.97,
+   "date": "2026-12-09",
+   "vol": 3139444,
+   "avg20": 4223503,
+   "rvol": 0.74,
+   "pace_rvol": 0.74,
    "label": null,
    "flag": false
   },
@@ -122,11 +122,11 @@
    "flag": false
   },
   "0700.HK": {
-   "date": "2026-12-08",
-   "vol": 22466892,
-   "avg20": 28580304,
-   "rvol": 0.79,
-   "pace_rvol": 0.79,
+   "date": "2026-12-09",
+   "vol": 18320243,
+   "avg20": 28948161,
+   "rvol": 0.63,
+   "pace_rvol": 0.63,
    "label": null,
    "flag": false
   },
@@ -140,11 +140,11 @@
    "flag": false
   },
   "0883.HK": {
-   "date": "2026-12-08",
-   "vol": 30304478,
-   "avg20": 67212472,
-   "rvol": 0.45,
-   "pace_rvol": 0.45,
+   "date": "2026-12-09",
+   "vol": 35776265,
+   "avg20": 63111406,
+   "rvol": 0.57,
+   "pace_rvol": 0.57,
    "label": null,
    "flag": false
   },
@@ -167,11 +167,11 @@
    "flag": false
   },
   "9992.HK": {
-   "date": "2026-12-08",
-   "vol": 3958061,
-   "avg20": 5053496,
-   "rvol": 0.78,
-   "pace_rvol": 0.78,
+   "date": "2026-12-09",
+   "vol": 5110650,
+   "avg20": 4942882,
+   "rvol": 1.03,
+   "pace_rvol": 1.03,
    "label": null,
    "flag": false
   },
@@ -276,10 +276,10 @@
   },
   "000660.KS": {
    "date": "2026-12-09",
-   "vol": 579304,
+   "vol": 2264978,
    "avg20": 3900689,
-   "rvol": 0.15,
-   "pace_rvol": 0.15,
+   "rvol": 0.58,
+   "pace_rvol": 0.58,
    "label": null,
    "flag": false
   },
@@ -384,19 +384,19 @@
   },
   "^KS11": {
    "date": "2026-12-09",
-   "vol": 59459,
+   "vol": 192509,
    "avg20": 224425,
-   "rvol": 0.26,
-   "pace_rvol": 0.26,
+   "rvol": 0.86,
+   "pace_rvol": 0.86,
    "label": "KOSPI",
    "flag": false
   },
   "^HSI": {
-   "date": "2026-12-08",
-   "vol": 2577000000,
-   "avg20": 3228775000,
-   "rvol": 0.8,
-   "pace_rvol": 0.8,
+   "date": "2026-12-09",
+   "vol": 0,
+   "avg20": 3228290000,
+   "rvol": 0.0,
+   "pace_rvol": 0.0,
    "label": "恒指",
    "flag": false
   },
@@ -410,11 +410,11 @@
    "flag": false
   },
   "300750.SZ": {
-   "date": "2026-12-08",
-   "vol": 43113540,
-   "avg20": 47460997,
-   "rvol": 0.91,
-   "pace_rvol": 0.91,
+   "date": "2026-12-09",
+   "vol": 39531103,
+   "avg20": 48008204,
+   "rvol": 0.82,
+   "pace_rvol": 0.82,
    "label": null,
    "flag": false
   }

@@ -30,8 +30,8 @@
     "3931.HK",
     "300014.SZ"
   ],
-  "last_price": 198.73,
-  "last_price_at": "2026-12-08T17:40:39-08:00",
+  "last_price": 199.58,
+  "last_price_at": "2026-12-09T00:14:18-08:00",
   "last_analysis_at": "2026-12-08T17:55:00-08:00",
   "analysis_summary": "建档深写：Q3增收不增利基线、4形态情景（稳态40/再分配35/地缘15/技术重估10，加权约265）；A200≈再分配情景合理值，B230≈12×26E。",
   "latest_verdict": "市场已按约10.6倍市盈率、近三年最低分位给宁德定价「单位盈利见顶」；美银、大摩相继下修，与已作为基准的利润再分配情景同向，属卖方追认而非新变量。印尼卡拉旺电芯厂揭幕、贵州二期30GWh签约，海外与储能扩张未停，回购在200元附近加速。若2027年一致预期每股收益跌破约18元，价值位下调；退税取消后一季度毛利是关键检验。",
@@ -146,11 +146,11 @@
   "last_checked_at": "2026-11-25T00:55:00-08:00",
   "last_checked_session": "asia_close",
   "price_source": "gtimg sz300750（昨收基准）",
-  "day_change_pct": -1.25,
+  "day_change_pct": -0.83,
   "day_change_basis": "day",
-  "day_change_price": 198.73,
+  "day_change_price": 199.58,
   "previous_close": 201.25,
-  "day_change_as_of": "2026-12-08T17:40:39-08:00",
+  "day_change_as_of": "2026-12-09T00:14:18-08:00",
   "last_alerted_at": "2026-12-08T17:55:00-08:00",
   "last_alert_price": 198.73
 }
