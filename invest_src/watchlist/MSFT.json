@@ -25,8 +25,8 @@
     "GOOG",
     "ORCL"
   ],
-  "last_price": 465.195,
-  "last_price_at": "2026-12-09T06:42:00-08:00",
+  "last_price": 458.08,
+  "last_price_at": "2026-12-09T09:50:32-08:00",
   "last_analysis_at": "2026-12-04T05:45:00-08:00",
   "analysis_summary": "11/9 收尾：A 420（21 × FY27E 19.75）/ B 465 维持；FY27 盈利来自现有/在建产能；情景 50/27/13/10→48/29/13/10。",
   "latest_verdict": "OpenAI 收入比内部目标低近 20% 的报道，直接打在微软最大的增长引擎上：微软持有约 27% 股权，Azure 未履约订单里 OpenAI 占比高。2027 财年盈利主要来自已建成产能，价值锚没被打掉，但引擎兑现情景下调、回报拖延与伙伴稀释上调。1 月底财报的 Azure 增速和 OpenAI 订单占比是下一检验。",
@@ -114,6 +114,12 @@
       "text_zh": "初始建档；目标买入 $465。",
       "detail_md": "",
       "has_detail": false
+    },
+    {
+      "ts": "2026-12-09T09:58:00-08:00",
+      "title_zh": "第三方渠道调研转弱（未证实）",
+      "text_zh": "Cleveland Research 称 Copilot/E7 推广偏弱、云与 AI 中标率下滑、部分 2027 年数据中心或延期；属第三方调研，与公司已承认的第三方产能延误同向，情景权重暂不调，1 月底财报核 Copilot 席位与 2027 资本开支。",
+      "detail_md": "- 来源：Seeking Alpha / TipRanks(The Fly) 12/9 转述 Cleveland Research 季中渠道检查「incrementally worse」，Q2 FY27 大致符合预期\n- 性质：第三方渠道调研，未经公司证实；方向与 10/28 CFO 承认第三方 GPU 产能延到 FY27 下半年一致\n- 判断：不改情景权重与价值锚；检查点并入 1 月底财报（Copilot 席位、2027 资本开支、新云合同）"
     }
   ],
   "notes": "Research batch B/C 2026-09-10; Dual-track 2026-09-15: A=420 B=465",
@@ -136,7 +142,7 @@
   "price": 557.95,
   "as_of": "2026-10-28T10:00:00-07:00",
   "chg_pct": -0.72,
-  "day_change_pct": -2.45,
+  "day_change_pct": -3.94,
   "previous_close": 476.88,
   "quote_as_of": "2026-11-05T05:49:43-08:00",
   "quote_source": "Nasdaq premarket",
@@ -145,8 +151,8 @@
   "day_chg_pct": -0.72,
   "updated_at": "2026-11-09T17:00:23-08:00",
   "day_change_basis": "day",
-  "day_change_price": 465.195,
-  "day_change_as_of": "2026-12-09T06:42:00-08:00",
+  "day_change_price": 458.08,
+  "day_change_as_of": "2026-12-09T09:50:32-08:00",
   "ah_price": 554.08,
   "ah_price_at": "2026-10-28T13:15:00-07:00",
   "last_alert_price": 455.3,
