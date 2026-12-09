@@ -7,12 +7,12 @@
   "asset_class": "equity",
   "currency": "USD",
   "status": "watch",
-  "target_buy": 450.0,
+  "target_buy": 400.0,
   "fair_value_band": {
-    "low": 400,
-    "high": 585
+    "low": 345,
+    "high": 515
   },
-  "thesis": "先进制程/3DIC把设计复杂度变成EDA过路费；SNPS+Ansys是签核与多物理场收费站。Investor Day（9/30）给出 FY27 营收约+15%、NG EPS约19.1美元的可建模指引，Amazon 多年逾10亿美元 IP 合同走向许可+版税——base case 已上修为中双位数复利收费站；FY30 利润率50%与agentic用量收费仍属愿景，只作上行期权。",
+  "thesis": "先进制程/3DIC把设计复杂度变成EDA过路费；SNPS+Ansys是签核与多物理场收费站。Investor Day（9/30）给出 FY27 营收约+15%、NG EPS约19.1美元的可建模指引，Amazon 多年逾10亿美元 IP 合同走向许可+版税——base case 已上修为中双位数复利收费站；FY30 利润率50%与agentic用量收费仍属愿景，只作上行期权。估值以扣股权激励的owner FCF两阶段DCF校准：概率加权约344–378美元，当前股价隐含未来10年营收年均增长约11%，高于base的8.6%。",
   "key_risks": [
     "Ansys整合与摊销失真",
     "有机增长不及双位数",
@@ -26,10 +26,17 @@
   ],
   "last_price": 448.24,
   "last_price_at": "2026-12-09T09:50:25-08:00",
-  "last_analysis_at": "2026-12-09T05:42:00-08:00",
-  "analysis_summary": "2026-12-08 FY Q4 节点：超预期、积压增至约140亿、FY27指引与投资者日一致 → A400/B450 维持；IP 修复升级进 base。",
-  "latest_verdict": "四季度超预期，积压订单单季多出约31亿美元到约140亿，来自亚马逊等两笔定制IP大单和一家头部手机厂的全流程EDA扩单，有机EDA增速回到14%。一季度指引远高于预期，但上半年只占全年约49%，更多是收入确认节奏，全年指引仍与投资者日一致。Ansys的4亿美元成本协同提前一年兑现，agent用量收费仍只当上行期权。",
+  "last_analysis_at": "2026-12-09T12:51:03-08:00",
+  "analysis_summary": "2026-12-09 FY Q4 复核+owner-FCF DCF：概率加权约344–378美元（Bear207/Base359/Bull514）；A400→360、B450→400（方法重估：SBC当成本，非基本面下调）；base权重55%保持。",
+  "latest_verdict": "四季度超预期、积压升到约140亿，Ansys 4亿美元协同提前一年兑现，IP利润率回到33%，业务质量确实在变好。但把每年约10亿美元的股权激励当作真实成本后，自由现金流折现的概率加权价值约345至380美元，市场已经定价未来10年营收年均增长约11%，比我们的base情景（约8.6%）更乐观。所以价值位从400下调到360、操作位从450降到400，这是估值方法重估，不是基本面变差；agent收费和IP版税仍只当上行期权。",
   "updates": [
+    {
+      "ts": "2026-12-09T12:51:03-08:00",
+      "title_zh": "财报复核+DCF：价值位400→360，操作位450→400",
+      "text_zh": "四季度超预期、协同提前，但扣掉约10亿美元股权激励后，自由现金流折现的概率加权价值约345至380美元，当前股价隐含未来10年营收年均增长约11%，高于base的8.6%。价值位下调到360、操作位下调到400，属估值方法重估而非基本面变差。",
+      "detail_md": "- 口径更正：本次为 FY26 Q4（财年至 10/31，12/8 盘后发布）；FY27 Q1 只有指引\n- 财报：营收 26.12 亿（+15.9%）、全年 97.74 亿（+38.6%）；非 GAAP EPS 4.42、全年 15.43；GAAP EPS 0.84、全年 4.11；非 GAAP 营业利润率 43.6%（全年 41.8%），GAAP 仅 13.3%（全年 10.5%）\n- 分部：设计自动化 20.89 亿（+13%，利润率 46.2%）；IP 5.23 亿（+29%，利润率 33.4%）；有机 EDA +14%、Ansys 约 +17%\n- 现金流：全年 FCF 30.36 亿（含约 4 亿提前收款）；SBC 9.45 亿 = 营收 9.7%；净债务约 64.3 亿；FY27 指引 FCF 约 31 亿（+2%，资本开支近翻倍到约 5 亿）\n- 指引：FY27 营收 111–112 亿、NG EPS 19.04–19.12、NG OM 约 44%、4 亿协同提前兑现；积压约 140 亿\n- 中国/出口：未披露占比与集中度，留待 10-K（12/30 前）；管理层称未观察到客户行为变化，指引假设管制不再变化\n- DCF（owner FCF = FCF + 税后利息 − SBC，WACC 9.5%）：Bear 207 / Base 359 / Bull 514（30/50/20%），概率加权 344；9.0% 时 378、8.5% 时 417\n- 反向 DCF：股价约 448 要求 10 年营收 CAGR 约 11.2%（稳态 owner FCF 利润率 30%），Base 为 8.6%；概率加权预期年化回报约 8.2%\n- 决策：A 400→360（DCF 9.0–9.5% 中点）、B 450→400；旧 A 用未扣 SBC 的 EPS×21，是方法问题；街均 $590 不进 A\n- 街：Rosenblatt 640、Baird 650、Needham 620、KeyBanc 605、Mizuho 550，无下调；12/9 股价涨约 6–8%",
+      "has_detail": true
+    },
     {
       "ts": "2026-12-08T13:25:52-08:00",
       "title_zh": "四季度超预期，积压增至约140亿",
@@ -201,12 +208,12 @@
   "notes": "Deep-dive notes live in analysis/SNPS.md + updates[].detail_md; AB dual-track 2026-09-15: A=360 B=415",
   "last_alerted_at": "2026-12-07T06:55:00-08:00",
   "last_alert_price": 397.56,
-  "target_a": 400.0,
-  "target_b": 450.0,
+  "target_a": 360.0,
+  "target_b": 400.0,
   "street_pt_low": 475.0,
   "street_pt_high": 700.0,
-  "street_pt_avg": 583.99,
-  "street_pt_source": "stockanalysis S&P 10/15 低 $475 / 均 $583.99 / 高 $700；街高 HSBC $700（9/25 aspirational）保留；街低共识上移 447.76→475（非具名 Sell，LOW_STALE apply）；11/19 Barclays 首次覆盖超配 PT$640（带内）；12/9 Rosenblatt 620→640、Mizuho 550 重申（均在带内）",
+  "street_pt_avg": 589.95,
+  "street_pt_source": "stockanalysis S&P 10/15 低 $475 / 均 $583.99 / 高 $700；街高 HSBC $700（9/25 aspirational）保留；街低共识上移 447.76→475（非具名 Sell，LOW_STALE apply）；11/19 Barclays 首次覆盖超配 PT$640（带内）；12/9 Rosenblatt 620→640、Mizuho 550 重申（均在带内）；12/9 Benzinga 20家 均$589.95、区间$420–700（卡片低端保持475）",
   "last_change_pct": 0.97,
   "last_chg_pct": 0.97,
   "price_as_of": "2026-10-28T10:00:00-07:00",
@@ -235,10 +242,10 @@
   "day_change_basis": "day",
   "day_change_price": 448.24,
   "day_change_as_of": "2026-12-09T09:50:25-08:00",
-  "zone": "操作区",
-  "zone_reason": "开盘约430≤B450，回到A400上方",
+  "zone": "上方",
+  "zone_reason": "12/9 按DCF重导后A360/B400，现价约448在B上方",
   "last_checked_at": "2026-11-06T07:45:00-08:00",
   "last_checked_session": "us_open",
-  "zone_as_of": "2026-11-23T06:45:00-08:00",
+  "zone_as_of": "2026-12-09T12:51:03-08:00",
   "prev_alert_price": 396.17
 }
