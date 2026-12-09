@@ -1,17 +1,18 @@
 {
- "as_of": "2026-11-30T05:37",
+ "as_of": "2026-12-09T05:41",
  "upcoming": [
-  {
-   "ticker": "SNPS",
-   "date": "2026-12-08",
-   "time": "time-after-hours"
-  },
   {
    "ticker": "AVGO",
    "date": "2026-12-09",
    "time": "time-after-hours"
   }
  ],
- "recent": [],
+ "recent": [
+  {
+   "ticker": "SNPS",
+   "date": "2026-12-08",
+   "time": "time-not-supplied"
+  }
+ ],
  "failed_days": []
 }

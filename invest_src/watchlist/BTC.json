@@ -19,9 +19,9 @@
     "经典周期底仍在更晚"
   ],
   "competitors": [],
-  "last_price": 48011.0,
-  "last_price_at": "2026-12-09T00:29:04-08:00",
-  "last_analysis_at": "2026-12-07T08:55:00-08:00",
+  "last_price": 49708.0,
+  "last_price_at": "2026-12-09T05:39:11-08:00",
+  "last_analysis_at": "2026-12-09T05:55:00-08:00",
   "analysis_summary": "12/6 基本面重估（用户判断：量子使BTC不再是安心价值储存）：主导变量从周期换成协议安全与治理；情景 有序迁移35%/拖而不决30%/冻结之争或链分裂20%/提前攻破15%；A 60,000→40,000（已实现价×0.78、长期持有者成本×0.85、情景值3年折现），B 76,000→46,000（已实现价×0.88）；总敞口上限5%；再重写线36,000。",
   "latest_verdict": "比特币从可以安心持有的价值储存，改为带结构性量子折价的资产：破解虽远，但大额持有从此必须盯技术进度，这层折价在抗量子签名激活前不会消失。真正的悬念在治理，约170万枚暴露公钥的老币冻不冻，社区明显分裂，最坏走向链分裂；核心开发者1月底前才拿出签名方案，离激活还隔数年。MSTR 2028年可转债集中回售，储备用完后约需卖9到10万枚，最大买家变卖家的信号比流量更伤。仓位按小比例上限管理，A/B 已下调。",
   "updates": [
@@ -388,6 +388,12 @@
       "text_zh": "Coinbase ~$84.4k 远高于 B。ETF 最新全日定稿仍是 9/28，净流入但单日续大幅放缓；加密情绪偏贪婪（FG73）、ahr999 仍在定投区。不提醒。",
       "detail_md": "## 加密例行 · 2026-09-29T06:21:00-07:00\n\n- **现货**：Coinbase BTC **$84,401.905** / ETH **$2,733.915**（≫ B $76k / A $71k）\n- **Farside 最新全日仍 9/28**：BTC **+$31.0M**（IBIT **+54.8** / FBTC **−10.9** / GBTC **−23.2** / BTC **+10.3**；其余 0）/ ETH **+$17.1M**（ETHA **+15.4** / TETH **+1.7**；其余 0）\n- **9/26–9/27 行**：**无**（周末）；**9/29 行**：发行人全「-」· Total **0.0** → **OMIT 卡片**（美股常规盘未开 / 未定稿；页脚「Today's date is 29 September 2026」）\n- **对照近五日+周一（9/21–25·28）**：BTC 约 +$999.0 / +$714.7 / +$346.9 / +$190.7 / +$134.5 / **+$31.0** → 周内合计约 **+$2.39B**，周一边际再放缓；七日/连入旁证续但很弱\n- **ahr999**：UTC **2026-09-28** 收盘 **0.5529**（定投区；连续 **40** 日 DCA；MA200 ~$71,173.97；close ~$83,500.01）——本轮复核 datasets/ahr999.json **尚无** UTC 9/29 新打印\n- **加密 Fear&Greed**：**73 Greed**（alternative.me；持平；前值 74）\n- **油价**：Yahoo Brent/WTI ~**$96.29/$90.51**（本轮 curl；连续合约）\n- **新闻**：Phemex/Bloomingbit/CoinGabbar 复述 Farside 9/28 BTC +$31M（八连入但单日续大幅放缓）/ ETH +$17.1M；CoinDesk/Moneycontrol/CNBC-TV18 侧写 10Y 高位+油溢价/PCE（周三）前风险偏好受压、BTC 守约 ~$83–84k；Strategy 加仓 1,665 BTC 为社交/公司披露旁证；Coincentral 另称 9/29 大流入与 Farside **9/29 全- / Total 0.0** 矛盾→**以 Farside 定稿为准**；「$90K 突破」属分析师/社交非证实；无本轮新 thesis 催化剂\n- 来源：https://farside.co.uk/btc/ · https://farside.co.uk/eth/ · https://ahr999.aix4u.com/ · alternative.me · phemex.com · bloomingbit.io · coindesk.com · coingabbar.com\n- 纪律：现价 > B → 本轮不提醒；A71k/B76k 不改；material_updates=否（同 ETF 日、同 ahr999、FG 持平 73）；今日总结不重写（无定稿 ETF/ahr999 变动、未触轨）",
       "has_detail": true
+    },
+    {
+      "ts": "2026-12-09T05:55:00-08:00",
+      "title_zh": "Google 并行量子攻击预印本：命题重测",
+      "text_zh": "Google 估算13台联网量子机约21秒可破一把私钥，但硬件不存在、单机门槛未变；强化「须在实用量子机出现前激活抗量子签名」的判断，情景与价位不调。",
+      "detail_md": "见 analysis/BTC.md「2026-12-09 05:55 PT · 命题重测」。对照 §16.5 恶化条件①②均未命中。"
     }
   ],
   "notes": "Monitor: ETF flows, Sep 11 CPI / Sep 15-16 FOMC, $77.1k/$81.3k range, oil/geopolitics, on-chain SOPR/MVRV/supply-in-profit.; Dual-track 2026-09-15: A=71000 B=76000",
@@ -438,7 +444,7 @@
   "chg_pct": -0.47,
   "as_of": "2026-10-28T06:50:00-07:00",
   "quote_as_of": "2026-10-28T06:50:00-07:00",
-  "day_change_pct": 1.18,
+  "day_change_pct": 4.72,
   "previous_close": null,
   "quote_source": "Yahoo BTC-USD 2026-10-28 06:50 PT",
   "last_checked_price": 80438.0,
@@ -453,8 +459,8 @@
   "session_label_zh": "亚盘收盘顺带 · 10/28",
   "last_price_session": "亚盘收盘顺带 · 10/28",
   "day_change_basis": "24h",
-  "day_change_price": 48011.0,
-  "day_change_as_of": "2026-12-09T00:29:04-08:00",
+  "day_change_price": 49708.0,
+  "day_change_as_of": "2026-12-09T05:39:11-08:00",
   "etf_flows": {
     "as_of": "2026-11-04",
     "total_m": 74.6,

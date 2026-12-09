@@ -26,9 +26,9 @@
   ],
   "last_price": 419.81,
   "last_price_at": "2026-12-08T13:00:00-08:00",
-  "last_analysis_at": "2026-12-08T13:25:52-08:00",
+  "last_analysis_at": "2026-12-09T05:55:00-08:00",
   "analysis_summary": "2026-12-08 FY Q4 节点：超预期、积压增至约140亿、FY27指引与投资者日一致 → A400/B450 维持；IP 修复升级进 base。",
-  "latest_verdict": "四季度营收和利润都超预期，积压订单一个季度增加30多亿美元到约140亿，IP业务利润率明显修复，说明AI芯片设计需求在落地。2027财年指引与投资者日完全一致、没有上调，价值位按19美元左右的每股收益成立。下一步看一季度能否兑现约18%的增长，agentic用量收费仍只当上行期权。",
+  "latest_verdict": "四季度超预期，积压订单单季多出约31亿美元到约140亿，来自亚马逊等两笔定制IP大单和一家头部手机厂的全流程EDA扩单，有机EDA增速回到14%。一季度指引远高于预期，但上半年只占全年约49%，更多是收入确认节奏，全年指引仍与投资者日一致。Ansys的4亿美元成本协同提前一年兑现，agent用量收费仍只当上行期权。",
   "updates": [
     {
       "ts": "2026-12-08T13:25:52-08:00",
@@ -190,6 +190,12 @@
       "text_zh": "初始建档；目标买入 $415（街共识低档）。",
       "detail_md": "建档来源：研究批次 B/C。目标买入取华尔街 12 个月共识目标价下限（约 $414.77）取整为 $415；fair_value_band 记街 Low–High $415–$633。当时现价约 $397。",
       "has_detail": true
+    },
+    {
+      "ts": "2026-12-09T05:55:00-08:00",
+      "title_zh": "FY Q4 电话会检查点补完",
+      "text_zh": "积压约140亿主要是AOIP与大额EDA合同，多数不落在FY27；一季度大超预期是确认节奏，全年未上调；协同提前一年。情景 base 升到55%，价值位推导不变。",
+      "detail_md": "见 analysis/SNPS.md「2026-12-09 05:55 PT · FY Q4 电话会检查点补记」：当期 RPO 约占积压 40% 出头；AOIP 版税 FY27 不含；H1/H2 营收 49/51 → Q2 约 26 亿；FY26 FCF 多出 4 亿是付款提前；Ansys 4 亿协同 2027 年全部实现；agent 项目超 100 个。情景权重 55/28/9/8。"
     }
   ],
   "notes": "Deep-dive notes live in analysis/SNPS.md + updates[].detail_md; AB dual-track 2026-09-15: A=360 B=415",
@@ -200,7 +206,7 @@
   "street_pt_low": 475.0,
   "street_pt_high": 700.0,
   "street_pt_avg": 583.99,
-  "street_pt_source": "stockanalysis S&P 10/15 低 $475 / 均 $583.99 / 高 $700；街高 HSBC $700（9/25 aspirational）保留；街低共识上移 447.76→475（非具名 Sell，LOW_STALE apply）；11/19 Barclays 首次覆盖超配 PT$640（带内）",
+  "street_pt_source": "stockanalysis S&P 10/15 低 $475 / 均 $583.99 / 高 $700；街高 HSBC $700（9/25 aspirational）保留；街低共识上移 447.76→475（非具名 Sell，LOW_STALE apply）；11/19 Barclays 首次覆盖超配 PT$640（带内）；12/9 Rosenblatt 620→640、Mizuho 550 重申（均在带内）",
   "last_change_pct": 0.97,
   "last_chg_pct": 0.97,
   "price_as_of": "2026-10-28T10:00:00-07:00",

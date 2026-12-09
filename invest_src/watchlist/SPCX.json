@@ -145,6 +145,12 @@
       "text_zh": "按Q3财报与10-Q拆分航天/Starlink/超级智能三分部，设A$85/B$110。现价约$136高于B，未触发买入。最大风险是算力收入集中在90天可退的单一客户、资本开支依赖外部融资，以及12/8解禁。",
       "detail_md": "详见 analysis/SPCX.md：Q3收入$145.75亿（+161%），SI $75.6亿，Starlink $52.48亿；9个月FCF约−$350亿；Q4 capex指引$350–400亿；客户B 34.5%；解禁12/8最多7.976亿股、Musk 2027-06-12。",
       "has_detail": true
+    },
+    {
+      "ts": "2026-12-09T05:55:00-08:00",
+      "title_zh": "法巴 Exane 首次覆盖给卖出",
+      "text_zh": "法巴 Exane 12/9 以卖出启动覆盖、目标100美元，高于现有街低70；当天也是最后一批约7.98亿股锁定期到期后的首个交易日。",
+      "detail_md": "来源：TipRanks 分析师动作（street_band_sweep 12/9）。街带不变（低 70 / 高 800）。"
     }
   ],
   "notes": "Added 2026-10-30 (replaces VICR slot); AB: A=85 B=110; Q4 earnings date unconfirmed (3rd-party est 2027-02-09)",
