@@ -7,7 +7,7 @@
 ## 用户与偏好
 - 用户在 America/Los_Angeles；中文、手机阅读。长期价值投资、只做多（MSTR 例外：做空观察）。
 - 提醒必须短、可操作、去重；静默轮次不发任何消息。
-- 买入推荐排除名单：中概 ADR（PDD 等）、GOOG、新云（NBIS）、NFLX、AVGO、APP —— 只评估，不提醒。
+- （2026-12-09 用户取消排除名单：中概 ADR、GOOG、NBIS、NFLX、AVGO、APP 与其他标的一视同仁，正常给买入判断与提醒。）
 - 看板 https://mertonwong.github.io/invest/ ，`bash /workspace/invest/publish_pages.sh` 发布。站点公开：不要写入不该公开的内容。
 - 绝不打印 GITHUB_PAGES_TOKEN。Mac 同步已停用（不运行 sync_to_mac.sh / CopyFromBox）；如被授权同步，只能写用户指定的 invest-watch 目录（路径见记忆），绝不碰 Desktop/Documents/Downloads，推送前先拉 Mac 的 ui_order.json。
 
