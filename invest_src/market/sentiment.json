@@ -1,35 +1,35 @@
 {
-  "as_of": "2026-12-08T13:24:00-08:00",
-  "session": "us_close",
+  "as_of": "2026-12-09T06:55:00-08:00",
+  "session": "us_open",
   "fear_greed": {
-    "value": 30.7,
+    "value": 30.6,
     "classification": "Fear",
     "label": "Fear",
-    "as_of": "2026-12-08T13:24:00-08:00",
-    "source": "CNN graphdata",
-    "prior": 32.0,
-    "note": "30.7 恐惧（CNN 21:12Z；前收32.0）"
+    "as_of": "2026-12-09T06:55:00-08:00",
+    "source": "CNN（搜索转述）",
+    "prior": 30.7,
+    "note": "约30.6 恐惧（开盘）"
   },
   "vix": {
-    "last": 21.7,
-    "chg_pct": -6.71,
-    "note": "收盘约21.7",
+    "last": 21.89,
+    "chg_pct": 0.27,
+    "note": "开盘约21.9（日高23.1）",
     "source": "Yahoo ^VIX",
-    "as_of": "2026-12-08T13:24:00-08:00"
+    "as_of": "2026-12-09T06:55:00-08:00"
   },
   "sp500": {
-    "last": 7256.97,
-    "chg_pct": 0.48,
-    "note": "收盘",
+    "last": 7270.36,
+    "chg_pct": 0.18,
+    "note": "开盘后",
     "source": "Yahoo ^GSPC",
-    "as_of": "2026-12-08T13:24:00-08:00"
+    "as_of": "2026-12-09T06:55:00-08:00"
   },
   "ndx": {
-    "last": 26691.38,
-    "chg_pct": 0.9,
-    "note": "收盘",
+    "last": 26795.11,
+    "chg_pct": 0.39,
+    "note": "开盘后",
     "source": "Yahoo ^NDX",
-    "as_of": "2026-12-08T13:24:00-08:00"
+    "as_of": "2026-12-09T06:55:00-08:00"
   },
   "dow": {
     "last": 50774.94,
