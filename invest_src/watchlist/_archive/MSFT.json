@@ -160,5 +160,7 @@
   "last_alert_kind": "b_zone_new",
   "last_alert_session": "us_preopen_20261204",
   "last_alert_reason": "盘前首次 ≤B465（OpenAI 收入失速）",
-  "prev_alert_price": null
+  "prev_alert_price": null,
+  "archived_at": "2026-12-09T13:43:00-08:00",
+  "archived_reason": "用户 12/9 移出关注列表"
 }

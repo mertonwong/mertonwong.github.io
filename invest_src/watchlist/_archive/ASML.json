@@ -188,5 +188,7 @@
   "last_checked_at": "2026-11-12T13:20:00-08:00",
   "last_checked_session": "us_close",
   "zone_as_of": "2026-11-17T09:55:00-08:00",
-  "prev_alert_price": 1279.672
+  "prev_alert_price": 1279.672,
+  "archived_at": "2026-12-09T13:43:00-08:00",
+  "archived_reason": "用户 12/9 移出关注列表"
 }
