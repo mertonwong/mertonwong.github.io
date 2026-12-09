@@ -1,512 +1,520 @@
 {
-  "ticker": "HYPE",
-  "as_of": "2026-12-08T14:15:16+00:00",
-  "currency": "USD",
-  "price": 59.29,
-  "market_cap_circ": 14085563567.0,
-  "fdv": 56307811668.0,
-  "circ_supply_cg": 237570792.14725065,
-  "total_supply": 949702250.6872506,
-  "max_supply": 1000000000.0,
-  "chg_24h_pct": 0.72589,
-  "chg_30d_pct": -26.34035,
-  "ath": 97.96,
-  "ath_date": "2026-09-23T05:16:50.000Z",
-  "spot_vol_24h_all_venues": 1020248659.0,
-  "fees_24h": 4660456.0,
-  "fees_30d": 125756177.0,
-  "fees_1y": 896840408.6899999,
-  "revenue_24h": 36179.0,
-  "revenue_30d": 95727289.0,
-  "revenue_1y": 704996551.0,
-  "revenue_annualized": 1164682016.1666667,
-  "circ_supply_hl": 300690801.5527522,
-  "total_supply_hl": 998656313.3167833,
-  "future_emissions": 409499414.8180045,
-  "team_locked_hype": 238486347.9354577,
-  "af_hype_nc": 49438292.78473923,
-  "staked_hype": 435460121.9928923,
-  "validators_active": 27,
-  "validators_total": 35,
-  "af_hype": 50123916.84473923,
-  "af_buy_window_days": 25.95,
-  "af_buy_window_hype": 777261.97,
-  "af_buy_window_usd": 52587618.94648,
-  "af_buy_daily_usd": 3618742.599375629,
-  "af_buy_vwap": 67.65752214337722,
-  "perp_vol_24h": 9057810134.09169,
-  "perp_vol_24h_hip3": 3197542753.9739976,
-  "hip3_vol_share": 0.3530149900072557,
-  "open_interest": 9655936859.310556,
-  "open_interest_hip3": 3875002215.4329667,
-  "perp_dexes": 11,
-  "hype_perp_mark": 63.893,
-  "hype_funding_8h": -2.47744e-05,
-  "hype_perp_oi": 1200870796.8420196,
-  "spot_vol_24h_hl": 131945195.9642485,
-  "perp_vol_30d": 346686741227.3288,
-  "perp_vol_30d_method": "top 39 markets 30 complete UTC days via candleSnapshot, scaled by 24h coverage 95.0%",
-  "history": [
-    {
-      "af_hype": 47887371.01473923,
-      "team_locked_hype": 237844882.77901688,
-      "staked_hype": 438191810.8924941,
-      "circ_supply_hl": 302201161.80411744,
-      "price": 87.62,
-      "date": "2026-10-07"
-    },
-    {
-      "af_hype": 47899807.91473923,
-      "team_locked_hype": 237859109.43538868,
-      "staked_hype": 438218207.866916,
-      "circ_supply_hl": 302189609.01734555,
-      "price": 85.78,
-      "date": "2026-10-08"
-    },
-    {
-      "af_hype": 47933364.29473923,
-      "team_locked_hype": 237873307.89082637,
-      "staked_hype": 440091062.7256999,
-      "circ_supply_hl": 302164901.69738734,
-      "price": 85.16,
-      "date": "2026-10-09"
-    },
-    {
-      "af_hype": 47942493.65473923,
-      "team_locked_hype": 237887492.71700835,
-      "staked_hype": 440037193.56478214,
-      "circ_supply_hl": 302166056.7767144,
-      "price": 84.27,
-      "date": "2026-10-10"
-    },
-    {
-      "af_hype": 47954336.65473923,
-      "team_locked_hype": 237901677.02087212,
-      "staked_hype": 440047696.00916415,
-      "circ_supply_hl": 302165107.28059775,
-      "price": 85.27,
-      "date": "2026-10-11"
-    },
-    {
-      "af_hype": 47973936.15473923,
-      "team_locked_hype": 237915860.4669794,
-      "staked_hype": 440156607.48780257,
-      "circ_supply_hl": 302155972.20253813,
-      "price": 85.17,
-      "date": "2026-10-12"
-    },
-    {
-      "af_hype": 48003555.56473923,
-      "team_locked_hype": 237930044.47947535,
-      "staked_hype": 440057649.84344256,
-      "circ_supply_hl": 302135738.1597001,
-      "price": 81.53,
-      "date": "2026-10-13"
-    },
-    {
-      "af_hype": 48021750.71473923,
-      "team_locked_hype": 237944227.4459484,
-      "staked_hype": 440173044.8219728,
-      "circ_supply_hl": 302127100.9700454,
-      "price": 80.34,
-      "date": "2026-10-14"
-    },
-    {
-      "af_hype": 48054695.46473923,
-      "team_locked_hype": 237958415.4118462,
-      "staked_hype": 439980777.48767585,
-      "circ_supply_hl": 302102766.71851176,
-      "price": 77.83,
-      "date": "2026-10-15"
-    },
-    {
-      "af_hype": 48080242.66473923,
-      "team_locked_hype": 237972598.44861913,
-      "staked_hype": 441347991.8719675,
-      "circ_supply_hl": 302087251.905171,
-      "price": 81.17,
-      "date": "2026-10-16"
-    },
-    {
-      "af_hype": 48098138.90473923,
-      "team_locked_hype": 237986770.84345305,
-      "staked_hype": 441688736.93293285,
-      "circ_supply_hl": 302079294.2476098,
-      "price": 78.61,
-      "date": "2026-10-17"
-    },
-    {
-      "af_hype": 48109343.58473923,
-      "team_locked_hype": null,
-      "staked_hype": 441743510.8747126,
-      "circ_supply_hl": null,
-      "price": 78.61,
-      "date": "2026-10-18"
-    },
-    {
-      "af_hype": 48133480.05473923,
-      "team_locked_hype": 238015095.0079601,
-      "staked_hype": 442144005.80400616,
-      "circ_supply_hl": 302064557.25025225,
-      "price": 78.38,
-      "date": "2026-10-19"
-    },
-    {
-      "af_hype": 48147491.49473923,
-      "team_locked_hype": 238029250.5262639,
-      "staked_hype": 442269736.78647065,
-      "circ_supply_hl": 302060793.0712381,
-      "price": 78.45,
-      "date": "2026-10-20"
-    },
-    {
-      "af_hype": 48169526.39473923,
-      "team_locked_hype": 238043398.7818088,
-      "staked_hype": 442387661.61823714,
-      "circ_supply_hl": 302048118.48778605,
-      "price": 81.64,
-      "date": "2026-10-21"
-    },
-    {
-      "af_hype": 48198394.27473923,
-      "team_locked_hype": 238057559.62845263,
-      "staked_hype": 442178428.65297186,
-      "circ_supply_hl": 302028324.36284816,
-      "price": 77.81,
-      "date": "2026-10-22"
-    },
-    {
-      "af_hype": 48218347.90473923,
-      "team_locked_hype": 238071720.38199833,
-      "staked_hype": 441912193.7725135,
-      "circ_supply_hl": 302018439.7581093,
-      "price": 77.54,
-      "date": "2026-10-23"
-    },
-    {
-      "af_hype": 48235034.27473923,
-      "team_locked_hype": 238085895.3651673,
-      "staked_hype": 441670648.6864525,
-      "circ_supply_hl": 302012888.1311497,
-      "price": 75.78,
-      "date": "2026-10-24"
-    },
-    {
-      "af_hype": 48253183.31473923,
-      "team_locked_hype": 238100067.6950466,
-      "staked_hype": 441588584.36677146,
-      "circ_supply_hl": 302005485.00755787,
-      "price": 76.69,
-      "date": "2026-10-25"
-    },
-    {
-      "af_hype": 48271031.62473923,
-      "team_locked_hype": 238114239.03988895,
-      "staked_hype": 441530119.62166584,
-      "circ_supply_hl": 301998486.55472255,
-      "price": 77.26,
-      "date": "2026-10-26"
-    },
-    {
-      "af_hype": 48286684.31473923,
-      "team_locked_hype": 238128411.11111316,
-      "staked_hype": 441667807.6110571,
-      "circ_supply_hl": 301993657.58961254,
-      "price": 79.01,
-      "date": "2026-10-27"
-    },
-    {
-      "af_hype": 48302839.35473923,
-      "team_locked_hype": 238142587.28860936,
-      "staked_hype": 441604017.04202145,
-      "circ_supply_hl": 301987290.11317205,
-      "price": 80.2,
-      "date": "2026-10-28"
-    },
-    {
-      "af_hype": 48321299.50473923,
-      "team_locked_hype": 238156758.53084093,
-      "staked_hype": 441386314.56233174,
-      "circ_supply_hl": 301977559.8054263,
-      "price": 91.09,
-      "date": "2026-10-29"
-    },
-    {
-      "af_hype": 48382439.43473923,
-      "team_locked_hype": 238170922.16421652,
-      "staked_hype": 442041818.23329794,
-      "circ_supply_hl": 301922360.1024065,
-      "price": 91.26,
-      "date": "2026-10-30"
-    },
-    {
-      "af_hype": 48400053.88473923,
-      "team_locked_hype": 238185086.60948217,
-      "staked_hype": 440248080.52371013,
-      "circ_supply_hl": 301914881.8474541,
-      "price": 87.19,
-      "date": "2026-10-31"
-    },
-    {
-      "af_hype": 48407299.81473923,
-      "team_locked_hype": 238199273.09540308,
-      "staked_hype": 440138650.0903593,
-      "circ_supply_hl": 301919903.1776244,
-      "price": 87.83,
-      "date": "2026-11-01"
-    },
-    {
-      "af_hype": 48420855.22473923,
-      "team_locked_hype": 238213464.8014992,
-      "staked_hype": 439605816.216652,
-      "circ_supply_hl": 301916600.9936992,
-      "price": 85.91,
-      "date": "2026-11-02"
-    },
-    {
-      "af_hype": 48532236.49473923,
-      "team_locked_hype": 238227666.52416316,
-      "staked_hype": 439328683.0125951,
-      "circ_supply_hl": 301815146.9717061,
-      "price": 85.92,
-      "date": "2026-11-03"
-    },
-    {
-      "af_hype": 48658372.40473923,
-      "team_locked_hype": 238241827.60011363,
-      "staked_hype": 439374686.21071583,
-      "circ_supply_hl": 301698099.6536592,
-      "price": 84.25,
-      "date": "2026-11-04"
-    },
-    {
-      "af_hype": 48687632.86473923,
-      "team_locked_hype": 238256029.26092032,
-      "staked_hype": 439373819.1106547,
-      "circ_supply_hl": 301677030.95663273,
-      "price": 81.53,
-      "date": "2026-11-05"
-    },
-    {
-      "af_hype": 48726530.88473923,
-      "team_locked_hype": 238270208.3330893,
-      "staked_hype": 439149365.55816287,
-      "circ_supply_hl": 301640559.6320945,
-      "price": 78.13,
-      "date": "2026-11-06"
-    },
-    {
-      "af_hype": 48740059.56473923,
-      "team_locked_hype": 238104719.5140327,
-      "staked_hype": 439146918.7794725,
-      "circ_supply_hl": 301816227.8284167,
-      "price": 77.79,
-      "date": "2026-11-07"
-    },
-    {
-      "af_hype": 48746145.98473923,
-      "team_locked_hype": 238118932.83889833,
-      "staked_hype": 439175169.31405693,
-      "circ_supply_hl": 301821129.42846507,
-      "price": 77.43,
-      "date": "2026-11-08"
-    },
-    {
-      "af_hype": 48776027.63473923,
-      "team_locked_hype": 238133144.3138684,
-      "staked_hype": 439194403.08508486,
-      "circ_supply_hl": 301797933.9638404,
-      "price": 73.71,
-      "date": "2026-11-09"
-    },
-    {
-      "af_hype": 48798528.74473923,
-      "team_locked_hype": 238147366.41921377,
-      "staked_hype": 438714798.1400388,
-      "circ_supply_hl": 301781616.1970402,
-      "price": 73.26,
-      "date": "2026-11-10"
-    },
-    {
-      "af_hype": 48826958.80473923,
-      "team_locked_hype": 238161588.46235737,
-      "staked_hype": 438638164.62948126,
-      "circ_supply_hl": 301761421.7542506,
-      "price": 72.94,
-      "date": "2026-11-11"
-    },
-    {
-      "af_hype": 48851355.88473923,
-      "team_locked_hype": 238175809.8987663,
-      "staked_hype": 438831392.05190927,
-      "circ_supply_hl": 301743981.50486815,
-      "price": 69.82,
-      "date": "2026-11-12"
-    },
-    {
-      "af_hype": 48892547.62473923,
-      "team_locked_hype": 238190022.49948028,
-      "staked_hype": 438961026.4136235,
-      "circ_supply_hl": 301708622.711172,
-      "price": 73.92,
-      "date": "2026-11-13"
-    },
-    {
-      "af_hype": 48920476.19473923,
-      "team_locked_hype": 238204241.25188968,
-      "staked_hype": 438902052.9659723,
-      "circ_supply_hl": 301689303.10326767,
-      "price": 67.25,
-      "date": "2026-11-14"
-    },
-    {
-      "af_hype": 48983343.31473923,
-      "team_locked_hype": 238218471.7843417,
-      "staked_hype": 438477853.93401664,
-      "circ_supply_hl": 301631973.6343144,
-      "price": 67.47,
-      "date": "2026-11-15"
-    },
-    {
-      "af_hype": 49007949.28473923,
-      "team_locked_hype": 238232696.5597135,
-      "staked_hype": 438297222.9882267,
-      "circ_supply_hl": 301616594.4505901,
-      "price": 65.93,
-      "date": "2026-11-16"
-    },
-    {
-      "af_hype": 49034698.34473923,
-      "team_locked_hype": 238246928.78147957,
-      "staked_hype": 438365072.8329568,
-      "circ_supply_hl": 301598600.7141252,
-      "price": 69.85,
-      "date": "2026-11-17"
-    },
-    {
-      "af_hype": 49062047.99473923,
-      "team_locked_hype": 238261138.88647828,
-      "staked_hype": 438267856.855056,
-      "circ_supply_hl": 301578635.7531761,
-      "price": 67.73,
-      "date": "2026-11-18"
-    },
-    {
-      "af_hype": 49090950.19473923,
-      "team_locked_hype": 238275372.86289704,
-      "staked_hype": 438380365.558023,
-      "circ_supply_hl": 301558265.1316591,
-      "price": 68.66,
-      "date": "2026-11-19"
-    },
-    {
-      "af_hype": 49130395.12473923,
-      "team_locked_hype": 238289597.33493116,
-      "staked_hype": 438393613.6567681,
-      "circ_supply_hl": 301524305.16671187,
-      "price": 63.17,
-      "date": "2026-11-20"
-    },
-    {
-      "af_hype": 49191269.55473923,
-      "team_locked_hype": 238303836.22922975,
-      "staked_hype": 437761200.793918,
-      "circ_supply_hl": 301464386.6739676,
-      "price": 60.85,
-      "date": "2026-11-21"
-    },
-    {
-      "af_hype": 49220984.04473923,
-      "team_locked_hype": 238318084.5573596,
-      "staked_hype": 437834858.4050681,
-      "circ_supply_hl": 301444464.03754646,
-      "price": 62.55,
-      "date": "2026-11-22"
-    },
-    {
-      "af_hype": 49241910.58473923,
-      "team_locked_hype": 238332327.63475087,
-      "staked_hype": 437551683.00756866,
-      "circ_supply_hl": 301428015.58929765,
-      "price": 66.47,
-      "date": "2026-11-23"
-    },
-    {
-      "af_hype": 49286450.02473923,
-      "team_locked_hype": 238346580.20655665,
-      "staked_hype": 437535203.02097017,
-      "circ_supply_hl": 301387599.67200357,
-      "price": 62.52,
-      "date": "2026-11-24"
-    },
-    {
-      "af_hype": 49314207.18473923,
-      "team_locked_hype": 238360840.87575448,
-      "staked_hype": 437205211.0909697,
-      "circ_supply_hl": 301366630.97308964,
-      "price": 56.61,
-      "date": "2026-11-25"
-    },
-    {
-      "af_hype": 49348790.54473923,
-      "team_locked_hype": 238375097.96908095,
-      "staked_hype": 437216550.8031654,
-      "circ_supply_hl": 301338251.49441123,
-      "price": 61.23,
-      "date": "2026-11-26"
-    },
-    {
-      "af_hype": 49370504.38473923,
-      "team_locked_hype": 238389434.09828383,
-      "staked_hype": 436964379.2945739,
-      "circ_supply_hl": 301324912.69503427,
-      "price": 66.01,
-      "date": "2026-11-27"
-    },
-    {
-      "af_hype": 49394037.71473923,
-      "team_locked_hype": 238403676.15003896,
-      "staked_hype": 436989882.0746443,
-      "circ_supply_hl": 301310822.3760313,
-      "price": 62.69,
-      "date": "2026-11-28"
-    },
-    {
-      "af_hype": 49406023.16473923,
-      "team_locked_hype": 238417890.63698125,
-      "staked_hype": 437005820.70907223,
-      "circ_supply_hl": 301308103.8167667,
-      "price": 63.64,
-      "date": "2026-11-29"
-    },
-    {
-      "af_hype": 49438292.78473923,
-      "team_locked_hype": 238432149.94593263,
-      "staked_hype": 437039268.65090334,
-      "circ_supply_hl": 301284779.26463026,
-      "price": 63.97,
-      "date": "2026-11-30"
-    }
-  ],
-  "af_buy_30d_hype": 1802617.3399999961,
-  "af_buy_30d_method": "AF 余额差 2026-10-29→2026-12-08",
-  "af_buy_30d_usd": 112639888.65838052,
-  "buyback_annualized_usd": 854643501.6302031,
-  "buyback_yield_circ": 0.0972947920868208,
-  "buyback_yield_fdv": 0.02433857644401758,
-  "af_value_usd": 2971847029.724589,
-  "stake_ratio": 0.4591215659072883,
-  "p_rev_circ": 12.093913507276433,
-  "p_rev_fdv": 48.346081493836955,
-  "next_unlock_date": "2027-01-06",
-  "unlock_monthly_cap": 9916666.666666666,
-  "last_unlock_actual": {
-    "date": "2026-10-06",
-    "amount": 3750000,
-    "note": "10/6 团队实际解锁 3.75M，经 OTC 转给单一机构（未上公开盘口）"
+ "ticker": "HYPE",
+ "as_of": "2026-12-09T06:17:06-08:00",
+ "currency": "USD",
+ "price": 63.67,
+ "market_cap_circ": 15125848085.0,
+ "fdv": 60467391821.0,
+ "circ_supply_cg": 237565626.81351078,
+ "total_supply": 949697085.3535107,
+ "max_supply": 1000000000.0,
+ "chg_24h_pct": 7.3792,
+ "chg_30d_pct": -13.28065,
+ "ath": 97.96,
+ "ath_date": "2026-09-23T05:16:50.000Z",
+ "spot_vol_24h_all_venues": 941028100.0,
+ "fees_24h": 2853649.0,
+ "fees_30d": 126300433.0,
+ "fees_1y": 926876404.6899999,
+ "revenue_24h": 2172406.0,
+ "revenue_30d": 96008242.0,
+ "revenue_1y": 705306906.0,
+ "revenue_annualized": 1168100277.6666667,
+ "circ_supply_hl": 300669685.62164134,
+ "total_supply_hl": 998582204.9033246,
+ "future_emissions": 409258008.5197062,
+ "team_locked_hype": 238500641.29399216,
+ "af_hype_nc": 50152192.63473923,
+ "staked_hype": 435550133.0720848,
+ "validators_active": 27,
+ "validators_total": 35,
+ "af_hype": 50152192.63473923,
+ "af_buy_window_days": 14.07,
+ "af_buy_window_hype": 841483.48,
+ "af_buy_window_usd": 52459983.55647,
+ "af_buy_daily_usd": 3728921.489680612,
+ "af_buy_vwap": 62.34226197342579,
+ "perp_vol_24h": 7907686488.288228,
+ "perp_vol_24h_hip3": 2744753794.064395,
+ "hip3_vol_share": 0.34709947063904784,
+ "open_interest": 9814283354.562937,
+ "open_interest_hip3": 3955556491.949713,
+ "perp_dexes": 11,
+ "hype_perp_mark": 63.56,
+ "hype_funding_8h": 0.0001,
+ "hype_perp_oi": 1180867493.2432003,
+ "spot_vol_24h_hl": 172518709.18152463,
+ "perp_vol_30d": 349183013017.06415,
+ "perp_vol_30d_method": "top 46 markets 30 complete UTC days via candleSnapshot, scaled by 24h coverage 95.0%",
+ "history": [
+  {
+   "af_hype": 47887371.01473923,
+   "team_locked_hype": 237844882.77901688,
+   "staked_hype": 438191810.8924941,
+   "circ_supply_hl": 302201161.80411744,
+   "price": 87.62,
+   "date": "2026-10-07"
   },
-  "team_locked_delta_since_prev": 14259.308951377869,
-  "source": "Hyperliquid API · DefiLlama · CoinGecko",
-  "errors": [],
-  "stale_fields": []
+  {
+   "af_hype": 47899807.91473923,
+   "team_locked_hype": 237859109.43538868,
+   "staked_hype": 438218207.866916,
+   "circ_supply_hl": 302189609.01734555,
+   "price": 85.78,
+   "date": "2026-10-08"
+  },
+  {
+   "af_hype": 47933364.29473923,
+   "team_locked_hype": 237873307.89082637,
+   "staked_hype": 440091062.7256999,
+   "circ_supply_hl": 302164901.69738734,
+   "price": 85.16,
+   "date": "2026-10-09"
+  },
+  {
+   "af_hype": 47942493.65473923,
+   "team_locked_hype": 237887492.71700835,
+   "staked_hype": 440037193.56478214,
+   "circ_supply_hl": 302166056.7767144,
+   "price": 84.27,
+   "date": "2026-10-10"
+  },
+  {
+   "af_hype": 47954336.65473923,
+   "team_locked_hype": 237901677.02087212,
+   "staked_hype": 440047696.00916415,
+   "circ_supply_hl": 302165107.28059775,
+   "price": 85.27,
+   "date": "2026-10-11"
+  },
+  {
+   "af_hype": 47973936.15473923,
+   "team_locked_hype": 237915860.4669794,
+   "staked_hype": 440156607.48780257,
+   "circ_supply_hl": 302155972.20253813,
+   "price": 85.17,
+   "date": "2026-10-12"
+  },
+  {
+   "af_hype": 48003555.56473923,
+   "team_locked_hype": 237930044.47947535,
+   "staked_hype": 440057649.84344256,
+   "circ_supply_hl": 302135738.1597001,
+   "price": 81.53,
+   "date": "2026-10-13"
+  },
+  {
+   "af_hype": 48021750.71473923,
+   "team_locked_hype": 237944227.4459484,
+   "staked_hype": 440173044.8219728,
+   "circ_supply_hl": 302127100.9700454,
+   "price": 80.34,
+   "date": "2026-10-14"
+  },
+  {
+   "af_hype": 48054695.46473923,
+   "team_locked_hype": 237958415.4118462,
+   "staked_hype": 439980777.48767585,
+   "circ_supply_hl": 302102766.71851176,
+   "price": 77.83,
+   "date": "2026-10-15"
+  },
+  {
+   "af_hype": 48080242.66473923,
+   "team_locked_hype": 237972598.44861913,
+   "staked_hype": 441347991.8719675,
+   "circ_supply_hl": 302087251.905171,
+   "price": 81.17,
+   "date": "2026-10-16"
+  },
+  {
+   "af_hype": 48098138.90473923,
+   "team_locked_hype": 237986770.84345305,
+   "staked_hype": 441688736.93293285,
+   "circ_supply_hl": 302079294.2476098,
+   "price": 78.61,
+   "date": "2026-10-17"
+  },
+  {
+   "af_hype": 48109343.58473923,
+   "team_locked_hype": null,
+   "staked_hype": 441743510.8747126,
+   "circ_supply_hl": null,
+   "price": 78.61,
+   "date": "2026-10-18"
+  },
+  {
+   "af_hype": 48133480.05473923,
+   "team_locked_hype": 238015095.0079601,
+   "staked_hype": 442144005.80400616,
+   "circ_supply_hl": 302064557.25025225,
+   "price": 78.38,
+   "date": "2026-10-19"
+  },
+  {
+   "af_hype": 48147491.49473923,
+   "team_locked_hype": 238029250.5262639,
+   "staked_hype": 442269736.78647065,
+   "circ_supply_hl": 302060793.0712381,
+   "price": 78.45,
+   "date": "2026-10-20"
+  },
+  {
+   "af_hype": 48169526.39473923,
+   "team_locked_hype": 238043398.7818088,
+   "staked_hype": 442387661.61823714,
+   "circ_supply_hl": 302048118.48778605,
+   "price": 81.64,
+   "date": "2026-10-21"
+  },
+  {
+   "af_hype": 48198394.27473923,
+   "team_locked_hype": 238057559.62845263,
+   "staked_hype": 442178428.65297186,
+   "circ_supply_hl": 302028324.36284816,
+   "price": 77.81,
+   "date": "2026-10-22"
+  },
+  {
+   "af_hype": 48218347.90473923,
+   "team_locked_hype": 238071720.38199833,
+   "staked_hype": 441912193.7725135,
+   "circ_supply_hl": 302018439.7581093,
+   "price": 77.54,
+   "date": "2026-10-23"
+  },
+  {
+   "af_hype": 48235034.27473923,
+   "team_locked_hype": 238085895.3651673,
+   "staked_hype": 441670648.6864525,
+   "circ_supply_hl": 302012888.1311497,
+   "price": 75.78,
+   "date": "2026-10-24"
+  },
+  {
+   "af_hype": 48253183.31473923,
+   "team_locked_hype": 238100067.6950466,
+   "staked_hype": 441588584.36677146,
+   "circ_supply_hl": 302005485.00755787,
+   "price": 76.69,
+   "date": "2026-10-25"
+  },
+  {
+   "af_hype": 48271031.62473923,
+   "team_locked_hype": 238114239.03988895,
+   "staked_hype": 441530119.62166584,
+   "circ_supply_hl": 301998486.55472255,
+   "price": 77.26,
+   "date": "2026-10-26"
+  },
+  {
+   "af_hype": 48286684.31473923,
+   "team_locked_hype": 238128411.11111316,
+   "staked_hype": 441667807.6110571,
+   "circ_supply_hl": 301993657.58961254,
+   "price": 79.01,
+   "date": "2026-10-27"
+  },
+  {
+   "af_hype": 48302839.35473923,
+   "team_locked_hype": 238142587.28860936,
+   "staked_hype": 441604017.04202145,
+   "circ_supply_hl": 301987290.11317205,
+   "price": 80.2,
+   "date": "2026-10-28"
+  },
+  {
+   "af_hype": 48321299.50473923,
+   "team_locked_hype": 238156758.53084093,
+   "staked_hype": 441386314.56233174,
+   "circ_supply_hl": 301977559.8054263,
+   "price": 91.09,
+   "date": "2026-10-29"
+  },
+  {
+   "af_hype": 48382439.43473923,
+   "team_locked_hype": 238170922.16421652,
+   "staked_hype": 442041818.23329794,
+   "circ_supply_hl": 301922360.1024065,
+   "price": 91.26,
+   "date": "2026-10-30"
+  },
+  {
+   "af_hype": 48400053.88473923,
+   "team_locked_hype": 238185086.60948217,
+   "staked_hype": 440248080.52371013,
+   "circ_supply_hl": 301914881.8474541,
+   "price": 87.19,
+   "date": "2026-10-31"
+  },
+  {
+   "af_hype": 48407299.81473923,
+   "team_locked_hype": 238199273.09540308,
+   "staked_hype": 440138650.0903593,
+   "circ_supply_hl": 301919903.1776244,
+   "price": 87.83,
+   "date": "2026-11-01"
+  },
+  {
+   "af_hype": 48420855.22473923,
+   "team_locked_hype": 238213464.8014992,
+   "staked_hype": 439605816.216652,
+   "circ_supply_hl": 301916600.9936992,
+   "price": 85.91,
+   "date": "2026-11-02"
+  },
+  {
+   "af_hype": 48532236.49473923,
+   "team_locked_hype": 238227666.52416316,
+   "staked_hype": 439328683.0125951,
+   "circ_supply_hl": 301815146.9717061,
+   "price": 85.92,
+   "date": "2026-11-03"
+  },
+  {
+   "af_hype": 48658372.40473923,
+   "team_locked_hype": 238241827.60011363,
+   "staked_hype": 439374686.21071583,
+   "circ_supply_hl": 301698099.6536592,
+   "price": 84.25,
+   "date": "2026-11-04"
+  },
+  {
+   "af_hype": 48687632.86473923,
+   "team_locked_hype": 238256029.26092032,
+   "staked_hype": 439373819.1106547,
+   "circ_supply_hl": 301677030.95663273,
+   "price": 81.53,
+   "date": "2026-11-05"
+  },
+  {
+   "af_hype": 48726530.88473923,
+   "team_locked_hype": 238270208.3330893,
+   "staked_hype": 439149365.55816287,
+   "circ_supply_hl": 301640559.6320945,
+   "price": 78.13,
+   "date": "2026-11-06"
+  },
+  {
+   "af_hype": 48740059.56473923,
+   "team_locked_hype": 238104719.5140327,
+   "staked_hype": 439146918.7794725,
+   "circ_supply_hl": 301816227.8284167,
+   "price": 77.79,
+   "date": "2026-11-07"
+  },
+  {
+   "af_hype": 48746145.98473923,
+   "team_locked_hype": 238118932.83889833,
+   "staked_hype": 439175169.31405693,
+   "circ_supply_hl": 301821129.42846507,
+   "price": 77.43,
+   "date": "2026-11-08"
+  },
+  {
+   "af_hype": 48776027.63473923,
+   "team_locked_hype": 238133144.3138684,
+   "staked_hype": 439194403.08508486,
+   "circ_supply_hl": 301797933.9638404,
+   "price": 73.71,
+   "date": "2026-11-09"
+  },
+  {
+   "af_hype": 48798528.74473923,
+   "team_locked_hype": 238147366.41921377,
+   "staked_hype": 438714798.1400388,
+   "circ_supply_hl": 301781616.1970402,
+   "price": 73.26,
+   "date": "2026-11-10"
+  },
+  {
+   "af_hype": 48826958.80473923,
+   "team_locked_hype": 238161588.46235737,
+   "staked_hype": 438638164.62948126,
+   "circ_supply_hl": 301761421.7542506,
+   "price": 72.94,
+   "date": "2026-11-11"
+  },
+  {
+   "af_hype": 48851355.88473923,
+   "team_locked_hype": 238175809.8987663,
+   "staked_hype": 438831392.05190927,
+   "circ_supply_hl": 301743981.50486815,
+   "price": 69.82,
+   "date": "2026-11-12"
+  },
+  {
+   "af_hype": 48892547.62473923,
+   "team_locked_hype": 238190022.49948028,
+   "staked_hype": 438961026.4136235,
+   "circ_supply_hl": 301708622.711172,
+   "price": 73.92,
+   "date": "2026-11-13"
+  },
+  {
+   "af_hype": 48920476.19473923,
+   "team_locked_hype": 238204241.25188968,
+   "staked_hype": 438902052.9659723,
+   "circ_supply_hl": 301689303.10326767,
+   "price": 67.25,
+   "date": "2026-11-14"
+  },
+  {
+   "af_hype": 48983343.31473923,
+   "team_locked_hype": 238218471.7843417,
+   "staked_hype": 438477853.93401664,
+   "circ_supply_hl": 301631973.6343144,
+   "price": 67.47,
+   "date": "2026-11-15"
+  },
+  {
+   "af_hype": 49007949.28473923,
+   "team_locked_hype": 238232696.5597135,
+   "staked_hype": 438297222.9882267,
+   "circ_supply_hl": 301616594.4505901,
+   "price": 65.93,
+   "date": "2026-11-16"
+  },
+  {
+   "af_hype": 49034698.34473923,
+   "team_locked_hype": 238246928.78147957,
+   "staked_hype": 438365072.8329568,
+   "circ_supply_hl": 301598600.7141252,
+   "price": 69.85,
+   "date": "2026-11-17"
+  },
+  {
+   "af_hype": 49062047.99473923,
+   "team_locked_hype": 238261138.88647828,
+   "staked_hype": 438267856.855056,
+   "circ_supply_hl": 301578635.7531761,
+   "price": 67.73,
+   "date": "2026-11-18"
+  },
+  {
+   "af_hype": 49090950.19473923,
+   "team_locked_hype": 238275372.86289704,
+   "staked_hype": 438380365.558023,
+   "circ_supply_hl": 301558265.1316591,
+   "price": 68.66,
+   "date": "2026-11-19"
+  },
+  {
+   "af_hype": 49130395.12473923,
+   "team_locked_hype": 238289597.33493116,
+   "staked_hype": 438393613.6567681,
+   "circ_supply_hl": 301524305.16671187,
+   "price": 63.17,
+   "date": "2026-11-20"
+  },
+  {
+   "af_hype": 49191269.55473923,
+   "team_locked_hype": 238303836.22922975,
+   "staked_hype": 437761200.793918,
+   "circ_supply_hl": 301464386.6739676,
+   "price": 60.85,
+   "date": "2026-11-21"
+  },
+  {
+   "af_hype": 49220984.04473923,
+   "team_locked_hype": 238318084.5573596,
+   "staked_hype": 437834858.4050681,
+   "circ_supply_hl": 301444464.03754646,
+   "price": 62.55,
+   "date": "2026-11-22"
+  },
+  {
+   "af_hype": 49241910.58473923,
+   "team_locked_hype": 238332327.63475087,
+   "staked_hype": 437551683.00756866,
+   "circ_supply_hl": 301428015.58929765,
+   "price": 66.47,
+   "date": "2026-11-23"
+  },
+  {
+   "af_hype": 49286450.02473923,
+   "team_locked_hype": 238346580.20655665,
+   "staked_hype": 437535203.02097017,
+   "circ_supply_hl": 301387599.67200357,
+   "price": 62.52,
+   "date": "2026-11-24"
+  },
+  {
+   "af_hype": 49314207.18473923,
+   "team_locked_hype": 238360840.87575448,
+   "staked_hype": 437205211.0909697,
+   "circ_supply_hl": 301366630.97308964,
+   "price": 56.61,
+   "date": "2026-11-25"
+  },
+  {
+   "af_hype": 49348790.54473923,
+   "team_locked_hype": 238375097.96908095,
+   "staked_hype": 437216550.8031654,
+   "circ_supply_hl": 301338251.49441123,
+   "price": 61.23,
+   "date": "2026-11-26"
+  },
+  {
+   "af_hype": 49370504.38473923,
+   "team_locked_hype": 238389434.09828383,
+   "staked_hype": 436964379.2945739,
+   "circ_supply_hl": 301324912.69503427,
+   "price": 66.01,
+   "date": "2026-11-27"
+  },
+  {
+   "af_hype": 49394037.71473923,
+   "team_locked_hype": 238403676.15003896,
+   "staked_hype": 436989882.0746443,
+   "circ_supply_hl": 301310822.3760313,
+   "price": 62.69,
+   "date": "2026-11-28"
+  },
+  {
+   "af_hype": 49406023.16473923,
+   "team_locked_hype": 238417890.63698125,
+   "staked_hype": 437005820.70907223,
+   "circ_supply_hl": 301308103.8167667,
+   "price": 63.64,
+   "date": "2026-11-29"
+  },
+  {
+   "af_hype": 49438292.78473923,
+   "team_locked_hype": 238432149.94593263,
+   "staked_hype": 437039268.65090334,
+   "circ_supply_hl": 301284779.26463026,
+   "price": 63.97,
+   "date": "2026-11-30"
+  },
+  {
+   "af_hype": 50152192.63473923,
+   "team_locked_hype": 238500641.29399216,
+   "staked_hype": 435550133.0720848,
+   "circ_supply_hl": 300669685.62164134,
+   "price": 63.67,
+   "date": "2026-12-09"
+  }
+ ],
+ "af_buy_30d_hype": 1376165.0,
+ "af_buy_30d_method": "AF 余额差 2026-11-09→2026-12-09",
+ "af_buy_30d_usd": 85793238.94865951,
+ "buyback_annualized_usd": 1043817740.542024,
+ "buyback_yield_circ": 0.06900887372901471,
+ "buyback_yield_fdv": 0.017262489899217245,
+ "af_value_usd": 3193190105.053847,
+ "stake_ratio": 0.45923276091851634,
+ "p_rev_circ": 12.949100667294221,
+ "p_rev_fdv": 51.7655829530204,
+ "next_unlock_date": "2027-01-06",
+ "unlock_monthly_cap": 9916666.666666666,
+ "last_unlock_actual": {
+  "date": "2026-11-06",
+  "amount": 180000,
+  "note": "11/6 团队分配约 18 万枚（链上质押转出 179,706）；远低于日历上限 ~992 万"
+ },
+ "team_locked_delta_since_prev": 68491.34805953503,
+ "source": "Hyperliquid API · DefiLlama · CoinGecko",
+ "errors": [],
+ "stale_fields": []
 }
