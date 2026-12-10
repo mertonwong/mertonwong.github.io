@@ -28,8 +28,8 @@
     "XOM",
     "CVX"
   ],
-  "last_price": 21.52,
-  "last_price_at": "2026-12-09T00:08:43-08:00",
+  "last_price": 21.44,
+  "last_price_at": "2026-12-09T17:30:05-08:00",
   "last_analysis_at": "2026-12-01T17:45:00-08:00",
   "analysis_summary": "深写：油价情景与H1记录利润/股息；维持A22/B26。",
   "latest_verdict": "地缘风险重新压过供给过剩：伊朗称3艘油轮在霍尔木兹触雷、扬言美方不解除封锁就不开放海峡，特朗普又称不再谈协议，布伦特单日涨近5%。这对当期现金流和派息有利，但海湾出口回升与 OPEC+ 配额松动仍压着中枢油价，估值继续按中枢油价下的派息能力定。年末留意海外资产减值与1月产量指引。",
@@ -145,11 +145,11 @@
   "day_high": 24.14,
   "day_low": 23.52,
   "day_open": 24.08,
-  "day_change_pct": 0.84,
+  "day_change_pct": -0.37,
   "day_change_basis": "day",
-  "day_change_price": 21.52,
-  "previous_close": 21.34,
-  "day_change_as_of": "2026-12-09T00:08:43-08:00",
+  "day_change_price": 21.44,
+  "previous_close": 21.52,
+  "day_change_as_of": "2026-12-09T17:30:05-08:00",
   "last_checked_at": "2026-11-18T17:50:00-08:00",
   "last_checked_session": "asia_open"
 }
