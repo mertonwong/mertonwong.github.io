@@ -1,100 +1,100 @@
 {
-  "as_of": "2026-12-10T09:58:00-08:00",
-  "session": "us_mid",
+  "as_of": "2026-12-10T13:30:00-08:00",
+  "session": "us_close",
   "fear_greed": {
-    "value": 26,
-    "classification": "Fear",
-    "label": "Fear",
-    "as_of": "2026-12-10T09:58:00-08:00",
-    "source": "CNN（fgscore 转载 11:21 ET）",
+    "value": 24,
+    "classification": "Extreme Fear",
+    "label": "Extreme Fear",
+    "as_of": "2026-12-10T13:30:00-08:00",
+    "source": "CNN dataviz graphdata（16:06 ET）",
     "prior": 26,
-    "note": "26 恐惧（1 周前 42、1 月前 37）；垃圾债需求 9.8、避险需求 8 极度恐惧"
+    "note": "24 极度恐惧（前收 29、1 周前 42、1 月前 37）；垃圾债需求 5.8、避险需求 4.6、动量 1.6 极度恐惧"
   },
   "vix": {
-    "last": 24.52,
-    "chg_pct": 18.3,
-    "note": "午盘约 24.5（前收 20.73，日内 19.89–24.68）",
+    "last": 26.3,
+    "chg_pct": 26.9,
+    "note": "收盘约 26.3（前收 20.73，日内 19.89–26.53）",
     "source": "Yahoo ^VIX",
-    "as_of": "2026-12-10T09:58:00-08:00"
+    "as_of": "2026-12-10T13:30:00-08:00"
   },
   "sp500": {
-    "last": 7092.41,
-    "chg_pct": -2.28,
-    "note": "午盘（日内 7090–7266）",
+    "last": 7046.57,
+    "chg_pct": -2.91,
+    "note": "收盘（日内 7038.67–7266.13）",
     "source": "Yahoo ^GSPC",
-    "as_of": "2026-12-10T09:58:00-08:00"
+    "as_of": "2026-12-10T13:30:00-08:00"
   },
   "ndx": {
-    "last": 26213.58,
-    "chg_pct": -2.38,
-    "note": "午盘（日内 26207–26991）",
+    "last": 25980.12,
+    "chg_pct": -3.25,
+    "note": "收盘（日内 25949–26991）",
     "source": "Yahoo ^NDX",
-    "as_of": "2026-12-10T09:58:00-08:00"
+    "as_of": "2026-12-10T13:30:00-08:00"
   },
   "dow": {
-    "last": 50469.26,
-    "chg_pct": -0.52,
-    "note": "开盘后",
+    "last": 49148.59,
+    "chg_pct": -3.13,
+    "note": "收盘 −1586 点，11/5 以来最差",
     "source": "Yahoo ^DJI",
-    "as_of": "2026-12-10T06:52:00-08:00"
+    "as_of": "2026-12-10T13:30:00-08:00"
   },
   "soxx": {
-    "last": 9186.71,
-    "chg_pct": 4.69,
-    "note": "收盘，日内8789–9214",
-    "source": "Yahoo ^SOX",
-    "as_of": "2026-11-27T13:20:00-08:00"
+    "last": 8798.52,
+    "chg_pct": -4.66,
+    "note": "收盘（AnalystBro）",
+    "source": "^SOX",
+    "as_of": "2026-12-10T13:30:00-08:00"
   },
   "brent": {
-    "last": 90.68,
-    "chg_pct": 1.09,
-    "note": "Brent 期货约 90.7（CNBC 称库存累积与 2027 过剩预期压价，油轮遇袭托底）",
+    "last": 89.69,
+    "chg_pct": -0.01,
+    "note": "收盘约 89.7（日内 87.4–90.9）",
     "source": "Yahoo BZ=F",
-    "as_of": "2026-12-10T05:48:00-08:00"
+    "as_of": "2026-12-10T13:30:00-08:00"
   },
   "wti": {
-    "last": 82.93,
-    "chg_pct": 1.12,
+    "last": 81.41,
+    "chg_pct": -0.73,
     "source": "Yahoo CL=F",
-    "as_of": "2026-12-10T05:48:00-08:00"
+    "as_of": "2026-12-10T13:30:00-08:00"
   },
   "ust10y": {
-    "last": 4.949,
+    "last": 4.93,
     "chg_pct": null,
-    "note": "约 4.95%（CPI 符合预期后基本不动）",
+    "note": "约 4.93%（日内 4.91–4.99，避险压住加息预期）",
     "source": "Yahoo ^TNX",
-    "as_of": "2026-12-10T05:48:00-08:00"
+    "as_of": "2026-12-10T13:30:00-08:00"
   },
   "dxy": {
-    "last": 104.04,
-    "chg_pct": 0.12,
+    "last": 105.75,
+    "chg_pct": 1.05,
     "source": "Yahoo DX-Y.NYB",
-    "as_of": "2026-11-27T13:20:00-08:00",
-    "note": "约104.0（+0.4%）"
+    "as_of": "2026-12-10T13:30:00-08:00",
+    "note": "约 105.8，2025 年 3 月以来最高"
   },
   "gold": {
-    "last": 3848.2,
-    "chg_pct": 1.22,
+    "last": 3716.6,
+    "chg_pct": -2.24,
     "source": "Yahoo GC=F",
-    "as_of": "2026-12-10T05:48:00-08:00",
-    "note": "期金 3848；现货 gold-api 3781（时间戳 22:58 PT）"
+    "as_of": "2026-12-10T13:30:00-08:00",
+    "note": "期金 3717；现货 gold-api 3693"
   },
   "crypto": {
     "btc": {
-      "last": 47974,
-      "chg_pct_24h": -4.86,
+      "last": 47392,
+      "chg_pct_24h": -5.71,
       "vs_B": ">B46000",
       "alert": "不提醒",
-      "as_of": "2026-12-10T05:48:00-08:00",
-      "source": "Yahoo BTC-USD / CoinGecko 48085"
+      "as_of": "2026-12-10T13:30:00-08:00",
+      "source": "CoinGecko；Yahoo 日内 47150–50434"
     },
     "eth": {
-      "last": 1677,
-      "chg_pct_24h": -1.86
+      "last": 1460,
+      "chg_pct_24h": -3.3
     },
     "etf_flow": {
-      "date": "2026-11-23",
-      "btc_m": -569.7,
+      "date": "2026-12-09",
+      "btc_m": 177.1,
       "source": "Farside"
     },
     "ahr999": {
@@ -114,7 +114,7 @@
       "value": 5,
       "classification": "Extreme Fear",
       "source": "alternative.me",
-      "as_of": "2026-12-10T05:48:00-08:00"
+      "as_of": "2026-12-10T13:30:00-08:00"
     }
   },
   "btc": {
@@ -182,7 +182,7 @@
     "revisions_2m_k": 84,
     "note_zh": "10月非农+16.5万（预期约+6.5万），失业率4.1%，时薪+0.4%/+3.1%，前两月上修合计+8.4万；偏鹰，抬升12月加息辩论"
   },
-  "volume_note": "11/25 开盘 fetch_volume us n=22 无 flags",
+  "volume_note": "12/10 收盘 fetch_volume us n=20 无 flags",
   "preopen_futures": {
     "es_chg_pct": -0.3,
     "nq_chg_pct": -0.9,

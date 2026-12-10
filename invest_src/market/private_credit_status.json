@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-10T09:58:00-08:00",
+  "as_of": "2026-12-10T13:30:00-08:00",
   "phase": "liquidity_stress",
   "phase_zh": "流动性尴尬（非崩盘）· Q3 赎回略缓",
   "severity": "watch",
@@ -13,8 +13,8 @@
   ],
   "metrics": {
     "hy_oas_bp": 365,
-    "hy_oas_as_of": "2026-12-08",
-    "hy_oas_note": "FRED 12/7 363bp（12/4 355）",
+    "hy_oas_as_of": "2026-12-09",
+    "hy_oas_note": "FRED 12/9 365bp（12/8 360、12/7 363）",
     "ocic_q2_redeem_pct": 18.8,
     "otic_q2_redeem_pct": 38.1,
     "cap_pct": 5.0,
@@ -36,10 +36,10 @@
     "industry_q3_unmet_bn": 8.2,
     "bcred_q3_requests_pct": 10.0,
     "bdc_prices": {
-      "ARCC": 19.04,
-      "OBDC": 10.83,
+      "ARCC": 18.29,
+      "OBDC": 10.22,
       "FSK": 11.38,
-      "as_of": "2026-12-03T09:55:00-08:00",
+      "as_of": "2026-12-10T13:30:00-08:00",
       "note": "12/3 盘中：HY OAS 12/2 收窄到 348bp；BDC 小幅波动、OWL +2.9%；无闸门/被迫卖贷/非应计新闻",
       "BIZD": 12.46,
       "HYG": 76.32
@@ -51,7 +51,7 @@
     {
       "label_zh": "HY OAS",
       "value": "365bp",
-      "hint_zh": "FRED 12/7",
+      "hint_zh": "FRED 12/9",
       "as_of": "2026-12-09"
     },
     {
