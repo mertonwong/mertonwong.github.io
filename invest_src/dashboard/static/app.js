@@ -348,6 +348,124 @@
     return '<section class="panel fundamentals-panel crypto-metrics-panel"><h2>做空监控</h2>' + grid + foot + "</section>";
   }
 
+
+  // ---- MSTR detail: mNAV history line chart (strategy.com official daily series) ----
+  function mnavDayNum(d) {
+    const m = /^(\d{4})-(\d{2})-(\d{2})/.exec(String(d || ""));
+    if (!m) return NaN;
+    return Date.UTC(+m[1], +m[2] - 1, +m[3]) / 86400000;
+  }
+  function mnavMD(d) {
+    const m = /^(\d{4})-(\d{2})-(\d{2})/.exec(String(d || ""));
+    return m ? +m[2] + "/" + +m[3] : String(d || "");
+  }
+  function mnavX(v) { return v == null || isNaN(v) ? "-" : Number(v).toFixed(2) + "x"; }
+  function renderMnavChart(h) {
+    const W = 380, H = 220, L = 32, R = 10, T = 18, B = 28;
+    const raw = (h.series || []).map((p) => [String(p[0]), Number(p[1]), mnavDayNum(p[0])]).filter((p) => !isNaN(p[2]) && !isNaN(p[1]));
+    if (raw.length < 2) return "";
+    const t0 = raw[0][2], t1 = raw[raw.length - 1][2];
+    let lo = Infinity, hi = -Infinity;
+    for (const p of raw) { lo = Math.min(lo, p[1]); hi = Math.max(hi, p[1]); }
+    lo = Math.min(lo, 1.0); hi = Math.max(hi, 1.0);
+    const pad = (hi - lo) * 0.12 || 0.1; lo -= pad; hi += pad;
+    const X = (t) => L + ((t - t0) / (t1 - t0 || 1)) * (W - L - R);
+    const Y = (v) => T + (1 - (v - lo) / (hi - lo)) * (H - T - B);
+    const f = (n) => n.toFixed(1);
+    let svg = '<svg class="ah-svg mnav-svg" viewBox="0 0 ' + W + " " + H + '" role="img" aria-label="MSTR mNAV 历史曲线">';
+    // y grid + labels
+    const span = hi - lo;
+    const step = span > 1.2 ? 0.25 : span > 0.5 ? 0.1 : 0.05;
+    for (let v = Math.ceil(lo / step) * step; v <= hi + 1e-9; v += step) {
+      const y = Y(v);
+      svg += '<line class="mnav-grid" x1="' + L + '" y1="' + f(y) + '" x2="' + (W - R) + '" y2="' + f(y) + '"/>';
+      svg += '<text class="mnav-ytick" text-anchor="end" x="' + (L - 4) + '" y="' + f(y + 4) + '">' + v.toFixed(2) + "</text>";
+    }
+    svg += '<line class="ah-axis" x1="' + L + '" y1="' + (H - B) + '" x2="' + (W - R) + '" y2="' + (H - B) + '"/>';
+    // reference line mNAV = 1.0
+    const y1 = Y(1.0);
+    svg += '<line class="mnav-ref" x1="' + L + '" y1="' + f(y1) + '" x2="' + (W - R) + '" y2="' + f(y1) + '"/>';
+    // line (break on gaps > 7 calendar days)
+    let seg = [];
+    const flush = () => { if (seg.length > 1) svg += '<polyline class="ah-line" points="' + seg.join(" ") + '"/>'; seg = []; };
+    for (let i = 0; i < raw.length; i++) {
+      if (i > 0 && raw[i][2] - raw[i - 1][2] > 7) flush();
+      seg.push(f(X(raw[i][2])) + "," + f(Y(raw[i][1])));
+    }
+    flush();
+    // max / min markers
+    const st = h.stats || {};
+    const mark = (d, v, up, label) => {
+      const t = mnavDayNum(d); if (isNaN(t)) return "";
+      const x = X(t), y = Y(v);
+      const anchor = x > W - 80 ? "end" : x < L + 60 ? "start" : "middle";
+      const dx = anchor === "start" ? 4 : anchor === "end" ? -4 : 0;
+      return '<circle class="ah-pk" cx="' + f(x) + '" cy="' + f(y) + '" r="2.6"/><text class="ah-lbl" text-anchor="' + anchor + '" x="' + f(x + dx) + '" y="' + f(y + (up ? -7 : 14)) + '">' + label + " " + mnavMD(d) + " " + mnavX(v) + "</text>";
+    };
+    const cur = raw[raw.length - 1];
+    if (st.max && st.max[0] !== cur[0]) svg += mark(st.max[0], Number(st.max[1]), true, "最高");
+    if (st.min && st.min[0] !== cur[0]) svg += mark(st.min[0], Number(st.min[1]), false, "最低");
+    // current dot + label
+    {
+      const x = X(cur[2]), y = Y(cur[1]);
+      svg += '<circle class="ah-cur-ring" cx="' + f(x) + '" cy="' + f(y) + '" r="6.5"/><circle class="ah-cur" cx="' + f(x) + '" cy="' + f(y) + '" r="3.8"/>';
+      svg += '<text class="ah-lbl ah-lbl-cur" text-anchor="end" x="' + f(x - 9) + '" y="' + f(y + (cur[1] > (lo + hi) / 2 ? 15 : -9)) + '">现值 ' + mnavX(cur[1]) + "</text>";
+    }
+    // x-axis: month ticks (labelled with year), thinned on narrow screens
+    {
+      const months = [];
+      const d0 = new Date(t0 * 86400000), d1 = new Date(t1 * 86400000);
+      let yy = d0.getUTCFullYear(), mm = d0.getUTCMonth();
+      for (let k = 0; k < 240; k++) {
+        const t = Date.UTC(yy, mm, 1) / 86400000;
+        if (t > t1) break;
+        if (t >= t0) months.push({ t: t, y: yy, m: mm + 1 });
+        mm++; if (mm > 11) { mm = 0; yy++; }
+      }
+      const totalMonths = (d1.getUTCFullYear() - d0.getUTCFullYear()) * 12 + d1.getUTCMonth() - d0.getUTCMonth() + 1;
+      const stepWide = totalMonths > 48 ? 6 : totalMonths > 24 ? 3 : totalMonths > 8 ? 2 : 1;
+      const stepNarrow = totalMonths > 48 ? 12 : totalMonths > 24 ? 6 : totalMonths > 8 ? 3 : 2;
+      for (const mo of months) {
+        const x = X(mo.t);
+        if (x - L < 78 || (W - R) - x < 92) continue;
+        const idx = (mo.y - d0.getUTCFullYear()) * 12 + mo.m - 1 - d0.getUTCMonth();
+        const wide = idx % stepWide === 0, narrow = idx % stepNarrow === 0;
+        if (!wide && !narrow) continue;
+        const cls = wide && narrow ? "" : wide ? " ah-tick-wide-only" : " ah-tick-narrow-only";
+        svg += '<line class="ah-tick' + cls + '" x1="' + f(x) + '" y1="' + (H - B) + '" x2="' + f(x) + '" y2="' + (H - B + 4) + '"/>';
+        const lab = (mo.m === 1 || mo === months[0]) ? mo.y + "-" + String(mo.m).padStart(2, "0") : mo.m + "月";
+        svg += '<text class="ah-year' + cls.replace(/tick/g, "year") + '" text-anchor="middle" x="' + f(x) + '" y="' + (H - 8) + '">' + lab + "</text>";
+      }
+    }
+    // start / end dates at the axis ends
+    svg += '<text class="ah-year" x="' + L + '" y="' + (H - 8) + '">' + raw[0][0].slice(0, 4) + "/" + mnavMD(raw[0][0]) + "</text>";
+    svg += '<text class="ah-year" text-anchor="end" x="' + (W - R) + '" y="' + (H - 8) + '">' + cur[0].slice(0, 4) + "/" + mnavMD(cur[0]) + "</text>";
+    return svg + "</svg>";
+  }
+  function renderMnavHistory(h) {
+    if (!h || !Array.isArray(h.series) || h.series.length < 2) return "";
+    const st = h.stats || {};
+    const chart = renderMnavChart(h);
+    if (!chart) return "";
+    const md = (d) => { const m = /^(\d{4})-(\d{2})-(\d{2})/.exec(String(d || "")); return m ? +m[2] + "/" + +m[3] : String(d || ""); };
+    const maxD = (st.max_dates || [st.max && st.max[0]]).map(md).join("、");
+    const minD = (st.min_dates || [st.min && st.min[0]]).map(md).join("、");
+    const cur = st.current || h.series[h.series.length - 1];
+    let pos = "";
+    if (st.max && st.min) {
+      const rng = Number(st.max[1]) - Number(st.min[1]);
+      const frac = rng > 0 ? (Number(cur[1]) - Number(st.min[1])) / rng : 0.5;
+      pos = frac <= 0.33 ? "处于区间偏低位置" : frac >= 0.67 ? "处于区间偏高位置" : "处于区间中部";
+    }
+    const cap = "数据为 strategy.com 图表接口公布的官方日度 mNAV（收盘），口径为股价÷每股净 BTC 价值，与上方卡片一致；官方序列自 " +
+      md(st.start) + " 起。区间最高 " + mnavX(st.max && st.max[1]) + "（" + maxD + "），最低 " +
+      mnavX(st.min && st.min[1]) + "（" + minD + "）；最新 " + mnavX(cur[1]) + "（" + md(cur[0]) + " 收盘）" + (pos ? "，" + pos : "") + "。";
+    return '<section class="panel mnav-history-panel"><h2>mNAV 历史曲线</h2>' +
+      '<div class="ah-legend"><span><i class="ah-k ah-k-line"></i>mNAV（日度）</span><span><i class="ah-k mnav-k-ref"></i>1.0x 参考线</span><span><i class="ah-k ah-k-cur"></i>现值</span></div>' +
+      '<div class="mnav-chart">' + chart + "</div>" +
+      '<p class="mnav-caption">' + escapeText(cap) + "</p></section>";
+  }
+
   // ---- gold valuation panel: 7 horizontal row cards (text left, SVG history chart right) ----
   function ahTime(d) {
     let m = /^(\d{4})Q(\d)$/.exec(d);
@@ -1273,6 +1391,7 @@
     html += renderFundamentals(data.fundamentals);
     html += renderCryptoMetrics(data.crypto_metrics, data.ticker);
     html += renderShortMetrics(data.short_metrics);
+    html += renderMnavHistory(data.mnav_history);
     html += renderValuationRead(data.valuation_read, data.anchor_history);
     html += renderGoldMetrics(data.gold_metrics);
     html += renderPbocPanel(data.gold_metrics);

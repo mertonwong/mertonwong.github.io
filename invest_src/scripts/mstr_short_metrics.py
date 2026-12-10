@@ -131,6 +131,14 @@ def main():
     print(f"MSTR_METRICS (display-only, no alert) mNAV={f2(mn.get('strategy_def'))}x STRC=${f2(sc.get('price'))} "
           f"rate={f2(sc.get('rate_pct'))}% borrow={f2(bo.get('fee_pct'))}% MSTR=${f2(P)} BTC={f2(B,0)}"
           + (" NEW_8K_PENDING" if h.get("new_8k_pending") else "") + (f" errors={errors}" if errors else ""))
+    try:  # append latest official daily mNAV to market/mstr_mnav_history.json (detail-page chart)
+        sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+        import mstr_mnav_history
+        h = mstr_mnav_history.update()
+        hs = h.get("series") or []
+        print(f"MSTR_MNAV_HISTORY points={len(hs)} last={hs[-1] if hs else None}" + ("" if h.get("last_fetch_ok") else f" fetch_failed={h.get('last_error')}"))
+    except Exception as e:
+        print(f"MSTR_MNAV_HISTORY skipped: {type(e).__name__}")
     return 0
 
 if __name__ == "__main__":

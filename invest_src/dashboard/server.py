@@ -33,6 +33,7 @@ PC_STATUS = MARKET / "private_credit_status.json"
 BUBBLE_STATUS = MARKET / "ai_bubble_status.json"
 KIM_STATUS = MARKET / "kimpremium_status.json"
 MSTR_SHORT_METRICS = MARKET / "mstr_short_metrics.json"   # scripts/mstr_short_metrics.py (display-only)
+MSTR_MNAV_HISTORY = MARKET / "mstr_mnav_history.json"     # scripts/mstr_mnav_history.py (detail-page mNAV chart)
 XAU_HISTORY = MARKET / "xau_anchor_history.json"               # scripts/xau_anchor_history.py
 XAU_METRICS = MARKET / "xau_metrics.json"                 # scripts/xau_metrics.py
 PBOC_GOLD = MARKET / "pboc_gold.json"                     # scripts/pboc_gold.py --if-due
@@ -207,6 +208,16 @@ def load_short_metrics(sym: str, data: dict | None) -> dict | None:
         return None
     m = _read_json(MSTR_SHORT_METRICS) if sym.upper() == "MSTR" else None
     return m if isinstance(m, dict) else None
+
+
+def load_mnav_history(sym: str, data: dict | None) -> dict | None:
+    """MSTR detail page: official strategy.com daily mNAV series (chart)."""
+    if sym.upper() != "MSTR":
+        return None
+    h = _read_json(MSTR_MNAV_HISTORY)
+    if not isinstance(h, dict) or not h.get("series"):
+        return None
+    return {k: h.get(k) for k in ("series", "stats", "definition", "source", "coverage_note", "updated_at")}
 
 
 def short_summary(m: dict | None) -> dict | None:
@@ -865,6 +876,7 @@ def get_ticker(sym: str) -> dict | None:
         "valuation_read": (data or {}).get("valuation_read") if (data or {}).get("no_value_line") else None,
         "watch_mode": (data or {}).get("watch_mode"),
         "short_metrics": load_short_metrics(sym, data),
+        "mnav_history": load_mnav_history(sym, data),
         "street_pt_low": _num((data or {}).get("street_pt_low")),
         "street_pt_high": _num((data or {}).get("street_pt_high")),
         "street_pt_avg": _num((data or {}).get("street_pt_avg")),
