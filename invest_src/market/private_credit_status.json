@@ -1,10 +1,10 @@
 {
-  "as_of": "2026-12-09T13:21:03-08:00",
+  "as_of": "2026-12-10T05:55:00-08:00",
   "phase": "liquidity_stress",
   "phase_zh": "流动性尴尬（非崩盘）· Q3 赎回略缓",
   "severity": "watch",
   "title_zh": "私募信贷 / refinancing",
-  "summary_zh": "收盘轻扫：FRED 11/24 HY OAS 372bp（较11/23回扩9bp，未急扩）；上市 BDC 收涨（OBDC +1.5%、FSK +1.9%）、HYG 持平，无闸门、被迫卖贷或非应计跳升新闻。AI 公开信用端仍在恶化：甲骨文、Alphabet、SpaceX、CoreWeave 5 年 CDS 创纪录，软银 CDS 破 500bp，标普把英伟达列入负面观察（治理）；尚未传导到 BDC。维持 watch。",
+  "summary_zh": "开盘前轻扫：FRED HY OAS 12/8 360bp（12/7 363，未急扩，12/9 尚未更新）；无 BDC 闸门、被迫卖贷或非应计跳升新闻。AI 融资链压力在公开与私有信用端继续显形：英伟达 10-Q 首次写明新云融资延迟，Nscale 因融资未落实暂停 Anthropic 园区；尚未传导到上市 BDC。维持 watch。",
   "bullets": [
     "结构：OCIC Q3 赎回申请降至 16.8%（仍 ≫5%）；OTIC 39% 仍远高同业 10–17% 带",
     "流动性：Blue Owl 两基金合计申请 $42亿（Q2 $47亿）；全行业 19 家 NAV BDC Q3 申请 $138亿、占 11.5%（Q2 12.7%），只兑付约 40%，未满足 $82亿；KKR K-FITS 申请 5.06% 略超上限但全额兑付——方向缓解，闸门摊薄退出未解",

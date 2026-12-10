@@ -31,10 +31,17 @@
   ],
   "last_price": 132.82,
   "last_price_at": "2026-12-09T13:00:01-08:00",
-  "last_analysis_at": "2026-12-09T14:15:00-08:00",
+  "last_analysis_at": "2026-12-10T05:55:00-08:00",
   "analysis_summary": "2026-12-09 10-Q 13:41 PT 按期提交（EDGAR 核对）：无重述、数字与财报一致；披露控制无效、补救计划无完成时间；SEC/司法部/商务部/多州调查与台湾发货「可能重大」罚款入文；会计/信披 16→14、地缘/出口 9→11，A 115 / B 170 维持；A 100 条件剔除「未交 10-Q」，保留重述、审计师异动、Wells/公司被列为对象、台湾违规确认。",
   "latest_verdict": "英伟达 10-Q 按期交出，没有重述，季度数字与 11/17 财报一致，但内控重大缺陷、SEC 与司法部等多方调查、台湾发货可能产生的重大罚款第一次写进正式文件。生意本身没被动摇：本季收入 1158 亿美元、同比 +103%，单一直接客户占比从 22% 降到 14%。没解决的是董事会独立调查结论、罚款金额和 1180 亿美元客户担保的尾部，12 月 10 日黄仁勋的国会听证是下一道检验。",
   "updates": [
+    {
+      "ts": "2026-12-10T05:55:00-08:00",
+      "title_zh": "10-Q 新云风险首个落地案例：Nscale 停工",
+      "text_zh": "10-Q 写明新云融资延迟，当晚 Nscale 因融资未到位暂停 Anthropic 园区，英伟达担保条款未敲定；属已入账的循环融资暴露首次落地，权重与目标维持，盯是否为该园区提供担保。",
+      "detail_md": "- 10-Q：对新云云服务协议承诺 320 亿，大多未生效（以融资到位、验收为前提）；新增新云融资延迟措辞\n- Nscale Monarch 暂停，预计 2027 Q1 复工；媒体称英伟达担保条款未定\n- A 115 / B 170 维持；检查点：Monarch 担保；12/10 黄仁勋众院情报委闭门听证（无公开纪要）",
+      "has_detail": true
+    },
     {
       "ts": "2026-12-09T14:15:00-08:00",
       "title_zh": "10-Q 按期提交：无重述，但调查与重大罚款风险写进正式文件",
@@ -432,9 +439,9 @@
   "target_a": 115.0,
   "target_b": 170.0,
   "street_pt_low": 130.0,
-  "street_pt_high": 369.0,
-  "street_pt_avg": 239.11,
-  "street_pt_source": "stockanalysis S&P 2026-12-01 sweep 街低 $130/均 239.11/高 369（HIGH_STALE 425→369 同步，原高点已撤出汇总）；stockanalysis S&P 2026-11-19 街低 $130/均 246.67/高 425（HIGH_STALE 450→425 同步）；财报后：JPM 230、Wedbush 293、Jefferies 250、Wells 250、UBS 220、MS 260、Daiwa 245→185（11/19，维持跑赢）；BofA 280、Citi 225、Goldman 220、Barclays 210、TD Cowen 200、Bernstein 200、Truist 持有 174、HSBC 持有 170；Summit Insights 降至持有；11/23 复职后：Citi 225→240、Melius 升买入 220、Bernstein 升跑赢 200、Yorkville 225、Stifel 225、KeyBanc 行业权重；12/7 UBS 买入 220→170、Citi 买入 240→190、Baird 200→154（均带内，不动带；现价已略低于街低 130）",
+  "street_pt_high": 350.0,
+  "street_pt_avg": 232.6,
+  "street_pt_source": "stockanalysis S&P 2026-12-10 sweep 街高 369→350（HIGH_STALE，原高点撤出汇总）、均 232.6；12/9 Canaccord 首评买入 180；stockanalysis S&P 2026-12-01 sweep 街低 $130/均 239.11/高 369（HIGH_STALE 425→369 同步，原高点已撤出汇总）；stockanalysis S&P 2026-11-19 街低 $130/均 246.67/高 425（HIGH_STALE 450→425 同步）；财报后：JPM 230、Wedbush 293、Jefferies 250、Wells 250、UBS 220、MS 260、Daiwa 245→185（11/19，维持跑赢）；BofA 280、Citi 225、Goldman 220、Barclays 210、TD Cowen 200、Bernstein 200、Truist 持有 174、HSBC 持有 170；Summit Insights 降至持有；11/23 复职后：Citi 225→240、Melius 升买入 220、Bernstein 升跑赢 200、Yorkville 225、Stifel 225、KeyBanc 行业权重；12/7 UBS 买入 220→170、Citi 买入 240→190、Baird 200→154（均带内，不动带；现价已略低于街低 130）",
   "last_change_pct": -0.19,
   "last_chg_pct": -0.19,
   "price_as_of": "2026-10-28T10:00:00-07:00",
@@ -473,5 +480,6 @@
   "deepen_count": {
     "2026-11-19-us": 1
   },
-  "session_deepen_count": 1
+  "session_deepen_count": 1,
+  "street_pt_as_of": "2026-12-10"
 }

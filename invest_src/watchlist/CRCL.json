@@ -148,8 +148,8 @@
   "target_b": 58.0,
   "street_pt_low": 34.0,
   "street_pt_high": 243.0,
-  "street_pt_avg": 93.23,
-  "street_pt_source": "stockanalysis 2026-09-15；10/26 sweep：S&P 街均刷新为 107.27；11/2 周检：Morgan Stanley（James Faucette）卖出重申、目标价 37→34（具名券商低于共识低 37，同步街低 34）；11/24 Wedbush 首评 Hold $55（带内）；Mizuho 低于大市（11/5 目标 43→46，带内，街低仍为 MS $34）；12/4 sweep：S&P 街均 97.26→93.23（低仍为 MS 34）；12/7 Baird 目标下调到 60（加密走弱、USDC 余额，带内，不动带）",
+  "street_pt_avg": 89.07,
+  "street_pt_source": "stockanalysis 2026-09-15；10/26 sweep：S&P 街均刷新为 107.27；11/2 周检：Morgan Stanley（James Faucette）卖出重申、目标价 37→34（具名券商低于共识低 37，同步街低 34）；11/24 Wedbush 首评 Hold $55（带内）；Mizuho 低于大市（11/5 目标 43→46，带内，街低仍为 MS $34）；12/4 sweep：S&P 街均 97.26→93.23（低仍为 MS 34）；12/7 Baird 目标下调到 60（加密走弱、USDC 余额，带内，不动带）；12/10 sweep：S&P 均 93.23→89.07（低仍为 MS 34）；12/9 Chardan 首评持有 $53（带内）",
   "last_change_pct": -2.48,
   "last_chg_pct": -2.48,
   "price_as_of": "2026-10-28T10:00:00-07:00",
@@ -187,5 +187,6 @@
   "zone_reason": "开盘约44.7≤新A45",
   "last_checked_at": "2026-11-06T07:45:00-08:00",
   "last_checked_session": "us_open",
-  "zone_as_of": "2026-11-25T06:50:00-08:00"
+  "zone_as_of": "2026-11-25T06:50:00-08:00",
+  "street_pt_as_of": "2026-12-10"
 }

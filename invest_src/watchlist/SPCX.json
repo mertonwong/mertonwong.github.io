@@ -35,6 +35,13 @@
   "latest_verdict": "与特斯拉的合并谈判因估值分歧终止，此前「高溢价全股票并入特斯拉、股本接近翻倍」的稀释情景基本消失，操作位随加权价值回调到 110。主要风险回到地面算力租价下行和表外芯片融资；12/8 约 8 亿股锁定期到期是近端的供给压力。",
   "updates": [
     {
+      "ts": "2026-12-10T05:55:00-08:00",
+      "title_zh": "法巴 Exane 首评跑输大盘，目标 100",
+      "text_zh": "受监管券商的看空首评，目标仍高于街低 70，街带不变；记录为空头观点，不改情景。",
+      "detail_md": "- Exane BNP Paribas（Sam McHugh）12/9 首评 Underperform，PT $100\n- 街带 70–800 不变，S&P 均值 253.03",
+      "has_detail": true
+    },
+    {
       "ts": "2026-12-07T05:50:00-08:00",
       "title_zh": "与特斯拉合并谈判终止，操作位恢复",
       "text_zh": "特斯拉 8-K 称合并讨论终止；高溢价全股票并入的稀释情景移除，稀释权重 20→10%，加权价值约 111，B 105→110。",
@@ -158,8 +165,8 @@
   "target_b": 110.0,
   "street_pt_low": 70.0,
   "street_pt_high": 800.0,
-  "street_pt_avg": 257.11,
-  "street_pt_source": "stockanalysis/S&P 2026-10-27（39家，均$257.11、中位$247.5、$70–800）；MarketWatch均$226.63（46家）；JPM $500、MS $300、HSBC $150 持有、CFRA $115 卖出",
+  "street_pt_avg": 253.03,
+  "street_pt_source": "stockanalysis/S&P 2026-10-27（39家，均$257.11、中位$247.5、$70–800）；MarketWatch均$226.63（46家）；JPM $500、MS $300、HSBC $150 持有、CFRA $115 卖出；12/9 法巴 Exane（Sam McHugh）首评跑输大盘 $100（高于街低 70，带内，不动带）；12/10 S&P 均值 257.11→253.03",
   "lockup_next": "2026-12-08",
   "lockup_next_shares": 797600000,
   "next_earnings_est": "2027-02-09（未确认）",
@@ -175,5 +182,6 @@
   "price": 132.1,
   "updated_at": "2026-11-12T10:05:00-08:00",
   "last_checked_at": "2026-11-16T09:55:00-08:00",
-  "last_checked_session": "us_mid"
+  "last_checked_session": "us_mid",
+  "street_pt_as_of": "2026-12-10"
 }

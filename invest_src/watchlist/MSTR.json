@@ -18,8 +18,8 @@
   "day_change_price": 70.1,
   "street_pt_low": 59.0,
   "street_pt_high": 435.0,
-  "street_pt_avg": 222.38,
-  "street_pt_source": "stockanalysis（S&P 共识，16 家）2026-12-04：低59/均222.38/中位211.5/高435；具名：Monness（Gustavo Gala）$59（12/4，TipRanks记卖出重申、Investing.com报为上调至中性，目标价一致）；Bernstein $350 买入（12/3–4 重申）；StoneX/Benchmark（Mark Palmer）$435（7/31，偏旧，为街高）；TD Cowen $260、BTIG $250、H.C. Wainwright $250、Citi $240、Maxim $215、Clear Street $209、Cantor $208、B. Riley 195→180（11/3）、Canaccord $179、Barclays $175、Mizuho $165。TipRanks 3个月均 $210.77。",
+  "street_pt_avg": 229.6,
+  "street_pt_source": "stockanalysis（S&P 共识，16 家）2026-12-04：低59/均222.38/中位211.5/高435；具名：Monness（Gustavo Gala）$59（12/4，TipRanks记卖出重申、Investing.com报为上调至中性，目标价一致）；Bernstein $350 买入（12/3–4 重申）；StoneX/Benchmark（Mark Palmer）$435（7/31，偏旧，为街高）；TD Cowen $260、BTIG $250、H.C. Wainwright $250、Citi $240、Maxim $215、Clear Street $209、Cantor $208、B. Riley 195→180（11/3）、Canaccord $179、Barclays $175、Mizuho $165。TipRanks 3个月均 $210.77。；12/10 sweep：S&P 低 160/均 229.6，街低保留具名 Monness $59（LOW_STALE 不采用）",
   "updates": [
     {
       "ts": "2026-12-06T20:50:00-08:00",
@@ -50,5 +50,6 @@
   "never_alert": true,
   "price_source": "Yahoo chart meta MSTR（previousClose 基准）",
   "previous_close": 64.4,
-  "day_change_as_of": "2026-12-09T13:00:01-08:00"
+  "day_change_as_of": "2026-12-09T13:00:01-08:00",
+  "street_pt_as_of": "2026-12-10"
 }

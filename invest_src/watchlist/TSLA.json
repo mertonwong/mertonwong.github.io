@@ -156,8 +156,8 @@
   "target_b": 340.0,
   "street_pt_low": 25.0,
   "street_pt_high": 600.0,
-  "street_pt_avg": 421.98,
-  "street_pt_source": "stockanalysis (S&P Global) sweep 2026-11-16; recent: Gordon Johnson GLJ Research GLJ Research | Sell Maintains $25 Nov 13, 2026；12/8 法巴 Exane 降至跑输大盘 PT $268（James Picariello，仅移除合并溢价；高于钉住街低 GLJ $25，街低不变）；Baird 中性 475→375、摩根大通 430→380、Wedbush 500（12/7）",
+  "street_pt_avg": 409.74,
+  "street_pt_source": "stockanalysis (S&P Global) sweep 2026-11-16; recent: Gordon Johnson GLJ Research GLJ Research | Sell Maintains $25 Nov 13, 2026；12/8 法巴 Exane 降至跑输大盘 PT $268（James Picariello，仅移除合并溢价；高于钉住街低 GLJ $25，街低不变）；Baird 中性 475→375、摩根大通 430→380、Wedbush 500（12/7）；12/10 sweep：S&P 均 421.98→409.74，街低钉住 GLJ $25",
   "last_change_pct": -1.31,
   "last_chg_pct": -1.31,
   "price_as_of": "2026-10-28T10:00:00-07:00",
@@ -182,5 +182,6 @@
   "day_change_basis": "day",
   "day_change_price": 349.02,
   "day_change_as_of": "2026-12-09T13:00:00-08:00",
-  "street_pt_low_pinned": true
+  "street_pt_low_pinned": true,
+  "street_pt_as_of": "2026-12-10"
 }
