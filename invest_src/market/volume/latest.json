@@ -1,7 +1,7 @@
 {
- "as_of": "2026-12-10T00:26:51",
- "session": "asia",
- "us_elapsed_frac": 0.0,
+ "as_of": "2026-12-10T06:40:28",
+ "session": "us",
+ "us_elapsed_frac": 0.18,
  "flags": [],
  "data": {
   "APP": {
@@ -32,20 +32,20 @@
    "flag": false
   },
   "META": {
-   "date": "2026-12-09",
-   "vol": 12139462,
-   "avg20": 14722055,
-   "rvol": 0.82,
-   "pace_rvol": 0.82,
+   "date": "2026-12-10",
+   "vol": 1683297,
+   "avg20": 14691150,
+   "rvol": 0.11,
+   "pace_rvol": 0.63,
    "label": null,
    "flag": false
   },
   "CRCL": {
-   "date": "2026-12-09",
-   "vol": 12659757,
-   "avg20": 10757230,
-   "rvol": 1.18,
-   "pace_rvol": 1.18,
+   "date": "2026-12-10",
+   "vol": 1127282,
+   "avg20": 10958955,
+   "rvol": 0.1,
+   "pace_rvol": 0.57,
    "label": null,
    "flag": false
   },
@@ -104,11 +104,11 @@
    "flag": false
   },
   "NVDA": {
-   "date": "2026-12-09",
-   "vol": 234625875,
-   "avg20": 377314980,
-   "rvol": 0.62,
-   "pace_rvol": 0.62,
+   "date": "2026-12-10",
+   "vol": 32173422,
+   "avg20": 369337395,
+   "rvol": 0.09,
+   "pace_rvol": 0.48,
    "label": null,
    "flag": false
   },
@@ -131,11 +131,11 @@
    "flag": false
   },
   "BRK.B": {
-   "date": "2026-12-09",
-   "vol": 3472150,
-   "avg20": 4602105,
-   "rvol": 0.75,
-   "pace_rvol": 0.75,
+   "date": "2026-12-10",
+   "vol": 188693,
+   "avg20": 4548185,
+   "rvol": 0.04,
+   "pace_rvol": 0.23,
    "label": null,
    "flag": false
   },
@@ -185,20 +185,20 @@
    "flag": false
   },
   "PDD": {
-   "date": "2026-12-09",
-   "vol": 5530505,
-   "avg20": 8862240,
-   "rvol": 0.62,
-   "pace_rvol": 0.62,
+   "date": "2026-12-10",
+   "vol": 615007,
+   "avg20": 8897245,
+   "rvol": 0.07,
+   "pace_rvol": 0.38,
    "label": null,
    "flag": false
   },
   "NFLX": {
-   "date": "2026-12-09",
-   "vol": 27018455,
-   "avg20": 36821030,
-   "rvol": 0.73,
-   "pace_rvol": 0.73,
+   "date": "2026-12-10",
+   "vol": 2395620,
+   "avg20": 36824545,
+   "rvol": 0.07,
+   "pace_rvol": 0.36,
    "label": null,
    "flag": false
   },
@@ -212,38 +212,38 @@
    "flag": false
   },
   "GOOG": {
-   "date": "2026-12-09",
-   "vol": 18197035,
-   "avg20": 23496225,
-   "rvol": 0.77,
-   "pace_rvol": 0.77,
+   "date": "2026-12-10",
+   "vol": 1661507,
+   "avg20": 23729800,
+   "rvol": 0.07,
+   "pace_rvol": 0.39,
    "label": null,
    "flag": false
   },
   "NBIS": {
-   "date": "2026-12-09",
-   "vol": 20279177,
-   "avg20": 33796220,
-   "rvol": 0.6,
-   "pace_rvol": 0.6,
+   "date": "2026-12-10",
+   "vol": 4209455,
+   "avg20": 33833430,
+   "rvol": 0.12,
+   "pace_rvol": 0.69,
    "label": null,
    "flag": false
   },
   "SNPS": {
-   "date": "2026-12-09",
-   "vol": 4341053,
-   "avg20": 1678535,
-   "rvol": 2.59,
-   "pace_rvol": 2.59,
+   "date": "2026-12-10",
+   "vol": 181458,
+   "avg20": 1849355,
+   "rvol": 0.1,
+   "pace_rvol": 0.54,
    "label": null,
-   "flag": true
+   "flag": false
   },
   "TSLA": {
-   "date": "2026-12-09",
-   "vol": 37613326,
-   "avg20": 34100310,
-   "rvol": 1.1,
-   "pace_rvol": 1.1,
+   "date": "2026-12-10",
+   "vol": 3691703,
+   "avg20": 34832790,
+   "rvol": 0.11,
+   "pace_rvol": 0.59,
    "label": null,
    "flag": false
   },
@@ -293,20 +293,20 @@
    "flag": false
   },
   "INTC": {
-   "date": "2026-12-09",
-   "vol": 79603513,
-   "avg20": 112170250,
-   "rvol": 0.71,
-   "pace_rvol": 0.71,
+   "date": "2026-12-10",
+   "vol": 8721742,
+   "avg20": 111303585,
+   "rvol": 0.08,
+   "pace_rvol": 0.43,
    "label": null,
    "flag": false
   },
   "AVGO": {
-   "date": "2026-12-09",
-   "vol": 28778706,
-   "avg20": 29904400,
-   "rvol": 0.96,
-   "pace_rvol": 0.96,
+   "date": "2026-12-10",
+   "vol": 8471384,
+   "avg20": 30332285,
+   "rvol": 0.28,
+   "pace_rvol": 1.55,
    "label": null,
    "flag": false
   },
@@ -329,56 +329,56 @@
    "flag": false
   },
   "PLTR": {
-   "date": "2026-12-09",
-   "vol": 16878307,
-   "avg20": 19884990,
-   "rvol": 0.85,
-   "pace_rvol": 0.85,
+   "date": "2026-12-10",
+   "vol": 1523829,
+   "avg20": 19757650,
+   "rvol": 0.08,
+   "pace_rvol": 0.43,
    "label": null,
    "flag": false
   },
   "HOOD": {
-   "date": "2026-12-09",
-   "vol": 23643542,
-   "avg20": 19684185,
-   "rvol": 1.2,
-   "pace_rvol": 1.2,
+   "date": "2026-12-10",
+   "vol": 1340923,
+   "avg20": 20218025,
+   "rvol": 0.07,
+   "pace_rvol": 0.37,
    "label": null,
    "flag": false
   },
   "AMZN": {
-   "date": "2026-12-09",
-   "vol": 27652899,
-   "avg20": 43401585,
-   "rvol": 0.64,
-   "pace_rvol": 0.64,
+   "date": "2026-12-10",
+   "vol": 2604200,
+   "avg20": 42886885,
+   "rvol": 0.06,
+   "pace_rvol": 0.34,
    "label": null,
    "flag": false
   },
   "SPY": {
-   "date": "2026-12-09",
-   "vol": 43337080,
-   "avg20": 57211825,
-   "rvol": 0.76,
-   "pace_rvol": 0.76,
+   "date": "2026-12-10",
+   "vol": 5691344,
+   "avg20": 57494295,
+   "rvol": 0.1,
+   "pace_rvol": 0.55,
    "label": "S&P500 ETF",
    "flag": false
   },
   "QQQ": {
-   "date": "2026-12-09",
-   "vol": 41195943,
-   "avg20": 53895455,
-   "rvol": 0.76,
-   "pace_rvol": 0.76,
+   "date": "2026-12-10",
+   "vol": 6654442,
+   "avg20": 54175775,
+   "rvol": 0.12,
+   "pace_rvol": 0.68,
    "label": "Nasdaq100 ETF",
    "flag": false
   },
   "SMH": {
-   "date": "2026-12-09",
-   "vol": 7491829,
-   "avg20": 11596790,
-   "rvol": 0.65,
-   "pace_rvol": 0.65,
+   "date": "2026-12-10",
+   "vol": 712136,
+   "avg20": 11479025,
+   "rvol": 0.06,
+   "pace_rvol": 0.34,
    "label": "半导体 ETF",
    "flag": false
   },
@@ -401,11 +401,11 @@
    "flag": false
   },
   "SPCX": {
-   "date": "2026-12-09",
-   "vol": 114352664,
-   "avg20": 91816265,
-   "rvol": 1.25,
-   "pace_rvol": 1.25,
+   "date": "2026-12-10",
+   "vol": 14462062,
+   "avg20": 93667940,
+   "rvol": 0.15,
+   "pace_rvol": 0.85,
    "label": null,
    "flag": false
   },
@@ -419,11 +419,11 @@
    "flag": false
   },
   "MSTR": {
-   "date": "2026-12-09",
-   "vol": 45004452,
-   "avg20": 31474045,
-   "rvol": 1.43,
-   "pace_rvol": 1.43,
+   "date": "2026-12-10",
+   "vol": 4305233,
+   "avg20": 33022650,
+   "rvol": 0.13,
+   "pace_rvol": 0.72,
    "label": null,
    "flag": false
   }
