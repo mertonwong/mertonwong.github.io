@@ -1186,3 +1186,13 @@ details.pc-collapsible { margin-bottom: 12px; }
 .pboc-table { font-size: 12.5px; }
 .pboc-row-zero td { color: var(--text-mute); }
 .pboc-ylabel { font-size: 12px; fill: var(--text-dim); font-family: var(--mono); }
+
+/* MSTR mNAV history chart */
+.mnav-chart { margin: 8px 0 6px; }
+.mnav-grid { stroke: #1f2a3a; stroke-width: 1; }
+.mnav-ytick { font-size: 11px; fill: var(--text-dim); font-family: var(--mono); }
+.mnav-ref { stroke: #e8eef6; stroke-width: 1.1; stroke-dasharray: 5 4; opacity: 0.75; }
+.mnav-ref-lbl { fill: #e8eef6; font-weight: 700; }
+.mnav-k-ref { border-top: 2px dashed #e8eef6; }
+.mnav-caption { margin: 4px 0 0; font-size: 13px; line-height: 1.7; color: var(--text-dim); }
+.mnav-chart { max-width: 760px; }
