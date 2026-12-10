@@ -25,8 +25,8 @@
     "GM",
     "F"
   ],
-  "last_price": 355.095,
-  "last_price_at": "2026-12-10T06:40:17-08:00",
+  "last_price": 350.325,
+  "last_price_at": "2026-12-10T09:52:12-08:00",
   "last_analysis_at": "2026-12-07T05:50:00-08:00",
   "analysis_summary": "2026-12-07 合并谈判终止（8-K），签约分支移除；溢价从未进 base，情景 30/40/20/10 与 A200/B340 维持。",
   "latest_verdict": "与 SpaceX 合并谈判终止后，卖方开始只按独立业务定价，法巴降至跑输大盘，理由是未来几年数百亿美元的现金消耗和 AI 进展兑现风险。基准估值从未计入合并溢价，判断不变。下一个硬节点是12月15日欧盟 FSD 全境批准表决，通过会改善欧洲需求，否决则可能波及现有12国的 FSD 准入。",
@@ -171,7 +171,7 @@
   "price": 376.3,
   "as_of": "2026-10-28T10:00:00-07:00",
   "chg_pct": -1.31,
-  "day_change_pct": 1.74,
+  "day_change_pct": 0.37,
   "previous_close": 349.02,
   "quote_as_of": "2026-11-05T05:49:43-08:00",
   "quote_source": "Nasdaq premarket",
@@ -180,8 +180,8 @@
   "day_chg_pct": -1.31,
   "updated_at": "2026-10-28T06:50:00-07:00",
   "day_change_basis": "day",
-  "day_change_price": 355.095,
-  "day_change_as_of": "2026-12-10T06:40:17-08:00",
+  "day_change_price": 350.325,
+  "day_change_as_of": "2026-12-10T09:52:12-08:00",
   "street_pt_low_pinned": true,
   "street_pt_as_of": "2026-12-10"
 }

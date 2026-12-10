@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-10T06:52:00-08:00",
+  "as_of": "2026-12-10T09:58:00-08:00",
   "phase": "liquidity_stress",
   "phase_zh": "流动性尴尬（非崩盘）· Q3 赎回略缓",
   "severity": "watch",
@@ -12,7 +12,7 @@
     "下一观察：盯赎回%再抬升、被迫卖贷、HY OAS 急扩；Blue Owl 提示约 2028 年到期墙的再融资风险、新募资偏弱；非应计/PIK 下季报窗；AI 芯片私贷潮在扩大：WSJ 10/7 称博通为 OpenAI 筹逾 500 亿美元；10/8 Firmus 约 55 亿美元 IPO 认购不足线仍在；HY OAS 10/8 走阔至 315bp（+6bp），量级仍偏紧、未进压力区；IMF 10/13 全球金融稳定报告点名约 1.4 万亿美元循环 AI 交易可能放大回调，并把私募信贷借款人压力与流动性列为传导渠道、建议加强监管——属官方警示，非新违约事件"
   ],
   "metrics": {
-    "hy_oas_bp": 360,
+    "hy_oas_bp": 365,
     "hy_oas_as_of": "2026-12-08",
     "hy_oas_note": "FRED 12/7 363bp（12/4 355）",
     "ocic_q2_redeem_pct": 18.8,
@@ -50,8 +50,9 @@
   "display_metrics": [
     {
       "label_zh": "HY OAS",
-      "value": "360bp",
-      "hint_zh": "FRED 12/7"
+      "value": "365bp",
+      "hint_zh": "FRED 12/7",
+      "as_of": "2026-12-09"
     },
     {
       "label_zh": "OCIC 赎回申请",

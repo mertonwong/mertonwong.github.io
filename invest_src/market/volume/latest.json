@@ -1,7 +1,7 @@
 {
- "as_of": "2026-12-10T06:40:28",
+ "as_of": "2026-12-10T09:52:27",
  "session": "us",
- "us_elapsed_frac": 0.18,
+ "us_elapsed_frac": 0.67,
  "flags": [],
  "data": {
   "APP": {
@@ -33,19 +33,19 @@
   },
   "META": {
    "date": "2026-12-10",
-   "vol": 1683297,
+   "vol": 7143722,
    "avg20": 14691150,
-   "rvol": 0.11,
-   "pace_rvol": 0.63,
+   "rvol": 0.49,
+   "pace_rvol": 0.72,
    "label": null,
    "flag": false
   },
   "CRCL": {
    "date": "2026-12-10",
-   "vol": 1127282,
+   "vol": 4436921,
    "avg20": 10958955,
-   "rvol": 0.1,
-   "pace_rvol": 0.57,
+   "rvol": 0.4,
+   "pace_rvol": 0.6,
    "label": null,
    "flag": false
   },
@@ -105,10 +105,10 @@
   },
   "NVDA": {
    "date": "2026-12-10",
-   "vol": 32173422,
+   "vol": 142771983,
    "avg20": 369337395,
-   "rvol": 0.09,
-   "pace_rvol": 0.48,
+   "rvol": 0.39,
+   "pace_rvol": 0.57,
    "label": null,
    "flag": false
   },
@@ -132,10 +132,10 @@
   },
   "BRK.B": {
    "date": "2026-12-10",
-   "vol": 188693,
+   "vol": 1946284,
    "avg20": 4548185,
-   "rvol": 0.04,
-   "pace_rvol": 0.23,
+   "rvol": 0.43,
+   "pace_rvol": 0.64,
    "label": null,
    "flag": false
   },
@@ -186,19 +186,19 @@
   },
   "PDD": {
    "date": "2026-12-10",
-   "vol": 615007,
+   "vol": 2624321,
    "avg20": 8897245,
-   "rvol": 0.07,
-   "pace_rvol": 0.38,
+   "rvol": 0.29,
+   "pace_rvol": 0.44,
    "label": null,
    "flag": false
   },
   "NFLX": {
    "date": "2026-12-10",
-   "vol": 2395620,
+   "vol": 14271299,
    "avg20": 36824545,
-   "rvol": 0.07,
-   "pace_rvol": 0.36,
+   "rvol": 0.39,
+   "pace_rvol": 0.58,
    "label": null,
    "flag": false
   },
@@ -213,37 +213,37 @@
   },
   "GOOG": {
    "date": "2026-12-10",
-   "vol": 1661507,
+   "vol": 8248760,
    "avg20": 23729800,
-   "rvol": 0.07,
-   "pace_rvol": 0.39,
+   "rvol": 0.35,
+   "pace_rvol": 0.52,
    "label": null,
    "flag": false
   },
   "NBIS": {
    "date": "2026-12-10",
-   "vol": 4209455,
+   "vol": 13469174,
    "avg20": 33833430,
-   "rvol": 0.12,
-   "pace_rvol": 0.69,
+   "rvol": 0.4,
+   "pace_rvol": 0.59,
    "label": null,
    "flag": false
   },
   "SNPS": {
    "date": "2026-12-10",
-   "vol": 181458,
+   "vol": 940276,
    "avg20": 1849355,
-   "rvol": 0.1,
-   "pace_rvol": 0.54,
+   "rvol": 0.51,
+   "pace_rvol": 0.76,
    "label": null,
    "flag": false
   },
   "TSLA": {
    "date": "2026-12-10",
-   "vol": 3691703,
+   "vol": 17913327,
    "avg20": 34832790,
-   "rvol": 0.11,
-   "pace_rvol": 0.59,
+   "rvol": 0.51,
+   "pace_rvol": 0.76,
    "label": null,
    "flag": false
   },
@@ -294,19 +294,19 @@
   },
   "INTC": {
    "date": "2026-12-10",
-   "vol": 8721742,
+   "vol": 43771646,
    "avg20": 111303585,
-   "rvol": 0.08,
-   "pace_rvol": 0.43,
+   "rvol": 0.39,
+   "pace_rvol": 0.58,
    "label": null,
    "flag": false
   },
   "AVGO": {
    "date": "2026-12-10",
-   "vol": 8471384,
+   "vol": 30392866,
    "avg20": 30332285,
-   "rvol": 0.28,
-   "pace_rvol": 1.55,
+   "rvol": 1.0,
+   "pace_rvol": 1.49,
    "label": null,
    "flag": false
   },
@@ -330,55 +330,55 @@
   },
   "PLTR": {
    "date": "2026-12-10",
-   "vol": 1523829,
+   "vol": 8574489,
    "avg20": 19757650,
-   "rvol": 0.08,
-   "pace_rvol": 0.43,
+   "rvol": 0.43,
+   "pace_rvol": 0.64,
    "label": null,
    "flag": false
   },
   "HOOD": {
    "date": "2026-12-10",
-   "vol": 1340923,
+   "vol": 8776260,
    "avg20": 20218025,
-   "rvol": 0.07,
-   "pace_rvol": 0.37,
+   "rvol": 0.43,
+   "pace_rvol": 0.65,
    "label": null,
    "flag": false
   },
   "AMZN": {
    "date": "2026-12-10",
-   "vol": 2604200,
+   "vol": 14109271,
    "avg20": 42886885,
-   "rvol": 0.06,
-   "pace_rvol": 0.34,
+   "rvol": 0.33,
+   "pace_rvol": 0.49,
    "label": null,
    "flag": false
   },
   "SPY": {
    "date": "2026-12-10",
-   "vol": 5691344,
+   "vol": 31086323,
    "avg20": 57494295,
-   "rvol": 0.1,
-   "pace_rvol": 0.55,
+   "rvol": 0.54,
+   "pace_rvol": 0.8,
    "label": "S&P500 ETF",
    "flag": false
   },
   "QQQ": {
    "date": "2026-12-10",
-   "vol": 6654442,
+   "vol": 30125627,
    "avg20": 54175775,
-   "rvol": 0.12,
-   "pace_rvol": 0.68,
+   "rvol": 0.56,
+   "pace_rvol": 0.83,
    "label": "Nasdaq100 ETF",
    "flag": false
   },
   "SMH": {
    "date": "2026-12-10",
-   "vol": 712136,
+   "vol": 4115867,
    "avg20": 11479025,
-   "rvol": 0.06,
-   "pace_rvol": 0.34,
+   "rvol": 0.36,
+   "pace_rvol": 0.53,
    "label": "半导体 ETF",
    "flag": false
   },
@@ -402,10 +402,10 @@
   },
   "SPCX": {
    "date": "2026-12-10",
-   "vol": 14462062,
+   "vol": 57555975,
    "avg20": 93667940,
-   "rvol": 0.15,
-   "pace_rvol": 0.85,
+   "rvol": 0.61,
+   "pace_rvol": 0.91,
    "label": null,
    "flag": false
   },
@@ -420,10 +420,10 @@
   },
   "MSTR": {
    "date": "2026-12-10",
-   "vol": 4305233,
+   "vol": 20154373,
    "avg20": 33022650,
-   "rvol": 0.13,
-   "pace_rvol": 0.72,
+   "rvol": 0.61,
+   "pace_rvol": 0.91,
    "label": null,
    "flag": false
   }
