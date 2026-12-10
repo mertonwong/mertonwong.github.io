@@ -30,12 +30,12 @@
   ],
   "last_price": 59.94,
   "last_price_at": "2026-12-09T13:00:01-08:00",
-  "last_analysis_at": "2026-12-10T05:55:00-08:00",
+  "last_analysis_at": "2026-12-10T05:48:00-08:00",
   "analysis_summary": "13:08 PT 收盘：DB 升 Buy/$95；维持 A65/B72。现价~$70.30≤B。",
   "latest_verdict": "卖方继续把观看时长停滞当作主要风险，Stifel 和摩根大通相继首评持有、目标都在 65，但没有新的公司数据证实时长或广告恶化。订阅利润和回购托底仍在，现价已进价值区，可小仓位分批；1 月四季报的美国时长与 2027 广告指引是证伪点。",
   "updates": [
     {
-      "ts": "2026-12-10T05:55:00-08:00",
+      "ts": "2026-12-10T05:48:00-08:00",
       "title_zh": "排除名单取消后处在价值区：A 复核维持",
       "text_zh": "Stifel、摩根大通首评持有目标 65，无公司新数据；情景加权约 72 不变，价值位与条件价值位 58 维持，可小仓位分批，1 月四季报检验时长与广告。",
       "detail_md": "- 价格：12/9 收 59.94、盘前约 59.4，低于 A 65 约 8.6%\n- 新信息：Stifel 12/7 首评持有 65（内容执行改善需要时间）；摩根大通 12/8 首评中性 65\n- 对称：无利好新增；利空为卖方对时长停滞共识加深，未被数据证实；FCF 收益率约 5.2% 加回购约 2%\n- 结论：A 65 / B 72 维持，条件 A 58 保留\n- 下一检查点：2027 年 1 月 Q4 财报",
@@ -159,7 +159,7 @@
   "street_pt_high": 126.0,
   "street_pt_avg": 84.83,
   "street_pt_source": "stockanalysis consensus + Wells Fargo UW PT$57 outlier 2026-09-18/21 + Deutsche Bank Buy PT$95 2026-09-29；Goldman Buy $94→$90（10/6，Sensor Tower 美国时长同比 −20%）；Barclays 均配 $80→$70（10/7，街带内）；Yorkville Ives & Co（Dan Ives）首评持有 $75（10/7，TipRanks，街带内）；Morgan Stanley $83→$80（10/13 前后，街带内）；Huber Research 由增持降至低配 PT$70（10/13 TheFly，理由未公开；高于 Wells $57，街低不变）；KeyBanc 增持维持 $92→$85（10/13，汇率逆风+内容投入下利润率扩张放缓，按 2028 年 19 倍 PE）；Wedbush 跑赢 $105→$90、Jefferies 买入 $85（10/16，均在街带内）；10/19 BMO 跑赢大市 $135→$125 后 S&P 汇总街高降至 $126 → street_pt_high 135→126；10/21 财报后：Needham 买入降为持有（无目标价）、Barclays 均配 70→65、Pivotal 持有 70→65、Rosenblatt 中性 75→71、Guggenheim 买入 80→78、Bernstein 跑赢 95→80、JPM 增持 85→81、Oppenheimer 80、Evercore 90，均高于 Wells $57，街带不动；10/21 美银 Reif Ehrlich 维持买入 $90（不到 20 倍盈利、Q3 回购约 48 亿），摩根士丹利/BMO 维持增持/跑赢，均在街带内；10/26 sweep：S&P 街均刷新为 84.83；10/26 sweep：Wolfe 降至持有（10/22），带内；12/7 Stifel 首评持有 $65、12/8 摩根大通首评中性 $65（带内）",
-  "last_alerted_at": "2026-12-10T05:55:00-08:00",
+  "last_alerted_at": "2026-12-10T05:48:00-08:00",
   "last_alert_price": 59.44,
   "last_change_pct": -1.07,
   "last_chg_pct": -1.07,
