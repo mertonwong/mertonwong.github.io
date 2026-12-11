@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-11T05:53:25-08:00",
+  "as_of": "2026-12-11T06:48:46-08:00",
   "phase": "liquidity_stress",
   "phase_zh": "流动性尴尬（非崩盘）· Q3 赎回略缓",
   "severity": "watch",
@@ -12,9 +12,9 @@
     "下一观察：盯赎回%再抬升、被迫卖贷、HY OAS 急扩；Blue Owl 提示约 2028 年到期墙的再融资风险、新募资偏弱；非应计/PIK 下季报窗；AI 芯片私贷潮在扩大：WSJ 10/7 称博通为 OpenAI 筹逾 500 亿美元；10/8 Firmus 约 55 亿美元 IPO 认购不足线仍在；HY OAS 10/8 走阔至 315bp（+6bp），量级仍偏紧、未进压力区；IMF 10/13 全球金融稳定报告点名约 1.4 万亿美元循环 AI 交易可能放大回调，并把私募信贷借款人压力与流动性列为传导渠道、建议加强监管——属官方警示，非新违约事件"
   ],
   "metrics": {
-    "hy_oas_bp": 365,
-    "hy_oas_as_of": "2026-12-09",
-    "hy_oas_note": "FRED 12/9 365bp（12/8 360、12/7 363）",
+    "hy_oas_bp": 376,
+    "hy_oas_as_of": "2026-12-10",
+    "hy_oas_note": "FRED 12/10 376bp（12/9 365、12/8 360）：单日 +11bp，一周约 +21bp，走阔但远低于 500–600bp 压力区",
     "ocic_q2_redeem_pct": 18.8,
     "otic_q2_redeem_pct": 38.1,
     "cap_pct": 5.0,
@@ -36,13 +36,12 @@
     "industry_q3_unmet_bn": 8.2,
     "bcred_q3_requests_pct": 10.0,
     "bdc_prices": {
-      "ARCC": 18.29,
-      "OBDC": 10.22,
-      "FSK": 11.38,
-      "as_of": "2026-12-10T13:30:00-08:00",
-      "note": "12/3 盘中：HY OAS 12/2 收窄到 348bp；BDC 小幅波动、OWL +2.9%；无闸门/被迫卖贷/非应计新闻",
-      "BIZD": 12.46,
-      "HYG": 76.32
+      "ARCC": 18.36,
+      "OBDC": 10.19,
+      "FSK": 10.85,
+      "as_of": "2026-12-11T06:48:46-08:00",
+      "note": "开盘后：ARCC +0.4%、OBDC −0.4%、FSK +0.1%，HYG +0.1%；无异常",
+      "HYG": 76.05
     },
     "hy_oas_checked_at": "2026-12-11T05:53:25-08:00"
   },
@@ -50,9 +49,9 @@
   "display_metrics": [
     {
       "label_zh": "HY OAS",
-      "value": "365bp",
-      "hint_zh": "FRED 12/9",
-      "as_of": "2026-12-09"
+      "value": "376bp",
+      "hint_zh": "FRED 12/10",
+      "as_of": "2026-12-10"
     },
     {
       "label_zh": "OCIC 赎回申请",
@@ -87,7 +86,7 @@
   ],
   "refreshed_at": "2026-11-25T05:50:00-08:00",
   "asia_poll_glance": "as_of_only_quiet_hy_oas_280_keep_lunch",
-  "us_poll_glance": "11/24 盘中：HY OAS 363bp（11/23），HYG −0.1%，ARCC +0.5% / OBDC −0.6% / FSK +1.1%；无实质恶化",
+  "us_poll_glance": "12/11 开盘轻扫：HY OAS 12/10 376bp（+11bp，走阔未急扩）；上市 BDC 平稳；CNBC 12/11 引 KBRA：2027 年中端市场私贷到期 1070 亿美元（2026 年 269 亿），中端市场违约压力指标 10 月 3.9% 为该指标最高——属再融资墙前瞻，无闸门/被迫卖贷；维持 watch",
   "routine": "美股时段盯盘",
   "run_id": "20261124T0953-usmid",
   "crypto_poll_glance": "as_of_only_quiet_hy_oas_268_keep",

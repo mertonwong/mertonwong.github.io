@@ -1,7 +1,7 @@
 {
- "as_of": "2026-12-11T00:33:09",
- "session": "asia",
- "us_elapsed_frac": 0.0,
+ "as_of": "2026-12-11T06:43:37",
+ "session": "us",
+ "us_elapsed_frac": 0.19,
  "flags": [],
  "data": {
   "APP": {
@@ -32,20 +32,20 @@
    "flag": false
   },
   "META": {
-   "date": "2026-12-10",
-   "vol": 13542408,
-   "avg20": 14693265,
-   "rvol": 0.92,
-   "pace_rvol": 0.92,
+   "date": "2026-12-11",
+   "vol": 2971544,
+   "avg20": 14653980,
+   "rvol": 0.2,
+   "pace_rvol": 1.07,
    "label": null,
    "flag": false
   },
   "CRCL": {
-   "date": "2026-12-10",
-   "vol": 8024133,
-   "avg20": 10966435,
-   "rvol": 0.73,
-   "pace_rvol": 0.73,
+   "date": "2026-12-11",
+   "vol": 936285,
+   "avg20": 11003605,
+   "rvol": 0.09,
+   "pace_rvol": 0.45,
    "label": null,
    "flag": false
   },
@@ -104,11 +104,11 @@
    "flag": false
   },
   "NVDA": {
-   "date": "2026-12-10",
-   "vol": 255838584,
-   "avg20": 369560315,
-   "rvol": 0.69,
-   "pace_rvol": 0.69,
+   "date": "2026-12-11",
+   "vol": 41349064,
+   "avg20": 365896040,
+   "rvol": 0.11,
+   "pace_rvol": 0.6,
    "label": null,
    "flag": false
   },
@@ -131,11 +131,11 @@
    "flag": false
   },
   "BRK.B": {
-   "date": "2026-12-10",
-   "vol": 4824509,
-   "avg20": 4548185,
-   "rvol": 1.06,
-   "pace_rvol": 1.06,
+   "date": "2026-12-11",
+   "vol": 329678,
+   "avg20": 4537240,
+   "rvol": 0.07,
+   "pace_rvol": 0.38,
    "label": null,
    "flag": false
   },
@@ -185,20 +185,20 @@
    "flag": false
   },
   "PDD": {
-   "date": "2026-12-10",
-   "vol": 5539469,
-   "avg20": 8897245,
-   "rvol": 0.62,
-   "pace_rvol": 0.62,
+   "date": "2026-12-11",
+   "vol": 743657,
+   "avg20": 9000420,
+   "rvol": 0.08,
+   "pace_rvol": 0.44,
    "label": null,
    "flag": false
   },
   "NFLX": {
-   "date": "2026-12-10",
-   "vol": 34996250,
-   "avg20": 36825935,
-   "rvol": 0.95,
-   "pace_rvol": 0.95,
+   "date": "2026-12-11",
+   "vol": 2925464,
+   "avg20": 37125785,
+   "rvol": 0.08,
+   "pace_rvol": 0.42,
    "label": null,
    "flag": false
   },
@@ -212,38 +212,38 @@
    "flag": false
   },
   "GOOG": {
-   "date": "2026-12-10",
-   "vol": 20804299,
-   "avg20": 23735130,
-   "rvol": 0.88,
-   "pace_rvol": 0.88,
+   "date": "2026-12-11",
+   "vol": 3894724,
+   "avg20": 24038110,
+   "rvol": 0.16,
+   "pace_rvol": 0.86,
    "label": null,
    "flag": false
   },
   "NBIS": {
-   "date": "2026-12-10",
-   "vol": 23627676,
-   "avg20": 33848555,
-   "rvol": 0.7,
-   "pace_rvol": 0.7,
+   "date": "2026-12-11",
+   "vol": 3706443,
+   "avg20": 32984820,
+   "rvol": 0.11,
+   "pace_rvol": 0.6,
    "label": null,
    "flag": false
   },
   "SNPS": {
-   "date": "2026-12-10",
-   "vol": 2457125,
-   "avg20": 1849355,
-   "rvol": 1.33,
-   "pace_rvol": 1.33,
+   "date": "2026-12-11",
+   "vol": 85939,
+   "avg20": 1930415,
+   "rvol": 0.04,
+   "pace_rvol": 0.24,
    "label": null,
    "flag": false
   },
   "TSLA": {
-   "date": "2026-12-10",
-   "vol": 31653986,
-   "avg20": 34843870,
-   "rvol": 0.91,
-   "pace_rvol": 0.91,
+   "date": "2026-12-11",
+   "vol": 3585388,
+   "avg20": 35082615,
+   "rvol": 0.1,
+   "pace_rvol": 0.54,
    "label": null,
    "flag": false
   },
@@ -293,20 +293,20 @@
    "flag": false
   },
   "INTC": {
-   "date": "2026-12-10",
-   "vol": 89764821,
-   "avg20": 111331285,
-   "rvol": 0.81,
-   "pace_rvol": 0.81,
+   "date": "2026-12-11",
+   "vol": 8576416,
+   "avg20": 109210275,
+   "rvol": 0.08,
+   "pace_rvol": 0.42,
    "label": null,
    "flag": false
   },
   "AVGO": {
-   "date": "2026-12-10",
-   "vol": 52578836,
-   "avg20": 30360815,
-   "rvol": 1.73,
-   "pace_rvol": 1.73,
+   "date": "2026-12-11",
+   "vol": 5525482,
+   "avg20": 31526375,
+   "rvol": 0.18,
+   "pace_rvol": 0.93,
    "label": null,
    "flag": false
   },
@@ -329,56 +329,56 @@
    "flag": false
   },
   "PLTR": {
-   "date": "2026-12-10",
-   "vol": 17432184,
-   "avg20": 19759865,
-   "rvol": 0.88,
-   "pace_rvol": 0.88,
+   "date": "2026-12-11",
+   "vol": 1978196,
+   "avg20": 19843565,
+   "rvol": 0.1,
+   "pace_rvol": 0.53,
    "label": null,
    "flag": false
   },
   "HOOD": {
-   "date": "2026-12-10",
-   "vol": 18165300,
-   "avg20": 20227830,
-   "rvol": 0.9,
-   "pace_rvol": 0.9,
+   "date": "2026-12-11",
+   "vol": 1669558,
+   "avg20": 20430630,
+   "rvol": 0.08,
+   "pace_rvol": 0.43,
    "label": null,
    "flag": false
   },
   "AMZN": {
-   "date": "2026-12-10",
-   "vol": 33511023,
-   "avg20": 42891015,
-   "rvol": 0.78,
-   "pace_rvol": 0.78,
+   "date": "2026-12-11",
+   "vol": 2643671,
+   "avg20": 42757295,
+   "rvol": 0.06,
+   "pace_rvol": 0.33,
    "label": null,
    "flag": false
   },
   "SPY": {
-   "date": "2026-12-10",
-   "vol": 65985991,
-   "avg20": 57505835,
-   "rvol": 1.15,
-   "pace_rvol": 1.15,
+   "date": "2026-12-11",
+   "vol": 5170762,
+   "avg20": 59026735,
+   "rvol": 0.09,
+   "pace_rvol": 0.46,
    "label": "S&P500 ETF",
    "flag": false
   },
   "QQQ": {
-   "date": "2026-12-10",
-   "vol": 55725176,
-   "avg20": 54192815,
-   "rvol": 1.03,
-   "pace_rvol": 1.03,
+   "date": "2026-12-11",
+   "vol": 6654134,
+   "avg20": 54847715,
+   "rvol": 0.12,
+   "pace_rvol": 0.64,
    "label": "Nasdaq100 ETF",
    "flag": false
   },
   "SMH": {
-   "date": "2026-12-10",
-   "vol": 9484813,
-   "avg20": 11481010,
-   "rvol": 0.83,
-   "pace_rvol": 0.83,
+   "date": "2026-12-11",
+   "vol": 730431,
+   "avg20": 11200755,
+   "rvol": 0.07,
+   "pace_rvol": 0.35,
    "label": "半导体 ETF",
    "flag": false
   },
@@ -401,11 +401,11 @@
    "flag": false
   },
   "SPCX": {
-   "date": "2026-12-10",
-   "vol": 92681123,
-   "avg20": 93686710,
-   "rvol": 0.99,
-   "pace_rvol": 0.99,
+   "date": "2026-12-11",
+   "vol": 9542430,
+   "avg20": 92665650,
+   "rvol": 0.1,
+   "pace_rvol": 0.55,
    "label": null,
    "flag": false
   },
@@ -419,11 +419,11 @@
    "flag": false
   },
   "MSTR": {
-   "date": "2026-12-10",
-   "vol": 34184591,
-   "avg20": 33038755,
-   "rvol": 1.03,
-   "pace_rvol": 1.03,
+   "date": "2026-12-11",
+   "vol": 3568358,
+   "avg20": 34065875,
+   "rvol": 0.1,
+   "pace_rvol": 0.55,
    "label": null,
    "flag": false
   }
