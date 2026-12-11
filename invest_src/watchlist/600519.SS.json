@@ -28,8 +28,8 @@
     "000596.SZ",
     "603369.SS"
   ],
-  "last_price": 1518.08,
-  "last_price_at": "2026-12-10T17:41:37-08:00",
+  "last_price": 1542.0,
+  "last_price_at": "2026-12-11T00:14:59-08:00",
   "last_analysis_at": "2026-12-10T17:40:00-08:00",
   "analysis_summary": "深写：高端周期情景+批价/提价日历；维持A1150/B1250。",
   "latest_verdict": "三季度靠提价和直销把单季收入、利润拉回约3%增长，直销占比升到56%、i茅台收入翻了几倍，批价守在1700附近。但这是渠道利润搬回公司，不是需求变好：合同负债较年初骤降74%，经销商打款意愿弱，全年利润大致零增长。仍按换挡后的现金牛定价，改革兑现概率上调，等回到操作区再分批。",
@@ -96,11 +96,11 @@
   "day_high": 1354.98,
   "day_low": 1322.6,
   "day_open": 1354.98,
-  "day_change_pct": -0.49,
+  "day_change_pct": 1.08,
   "day_change_basis": "day",
-  "day_change_price": 1518.08,
+  "day_change_price": 1542.0,
   "previous_close": 1525.52,
-  "day_change_as_of": "2026-12-10T17:41:37-08:00",
+  "day_change_as_of": "2026-12-11T00:14:59-08:00",
   "last_checked_at": "2026-11-18T17:50:00-08:00",
   "last_checked_session": "asia_open"
 }

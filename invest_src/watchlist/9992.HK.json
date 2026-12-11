@@ -28,8 +28,8 @@
     "MAT",
     "Hasbro"
   ],
-  "last_price": 131.8,
-  "last_price_at": "2026-12-10T17:20:25-08:00",
+  "last_price": 134.5,
+  "last_price_at": "2026-12-11T00:08:39-08:00",
   "last_analysis_at": "2026-12-07T08:55:00-08:00",
   "analysis_summary": "Q3官方更新−45%~−50%差于预期，后继乏力情景45→50%；加权FY27经调整净利约78.5亿元，A=15倍≈95、B=18倍≈115（港元）。",
   "latest_verdict": "第三季官方收入同比跌45%至50%，退潮已被确认，卖方随后集体下调盈利与目标，里昂按全年收入约降16%、海外降42%、中国增4%建模，并认为利空已大部分反映。双11与新IP接棒至今没有可量化的公开证据，回购是近期主要支撑。下一个硬节点是2027年3月下旬的全年业绩，在此之前价值判断不变。",
@@ -124,11 +124,11 @@
   "last_alerted_at": "2026-10-27T18:50:00-07:00",
   "last_alert_price": 127.1,
   "last_alert_reason": "命名节点：官方Q3收入同比−45%至−50%差于卖方，按计划重导 A 100→95、B 145→115；现价约127高于新B，退出操作区（目标变更提醒，非价格触发）",
-  "day_change_pct": -1.27,
+  "day_change_pct": 0.75,
   "day_change_basis": "day",
-  "day_change_price": 131.8,
+  "day_change_price": 134.5,
   "previous_close": 133.5,
-  "day_change_as_of": "2026-12-10T17:20:25-08:00",
+  "day_change_as_of": "2026-12-11T00:08:39-08:00",
   "last_checked_at": "2026-11-18T17:50:00-08:00",
   "last_checked_session": "asia_open"
 }
