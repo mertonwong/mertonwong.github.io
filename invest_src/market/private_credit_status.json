@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-11T09:50:00-08:00",
+  "as_of": "2026-12-11T13:20:00-08:00",
   "phase": "liquidity_stress",
   "phase_zh": "流动性尴尬（非崩盘）· Q3 赎回略缓",
   "severity": "watch",
@@ -14,7 +14,7 @@
   "metrics": {
     "hy_oas_bp": 376,
     "hy_oas_as_of": "2026-12-10",
-    "hy_oas_note": "FRED 12/10 376bp（12/9 365、12/8 360）：单日 +11bp，一周约 +21bp，走阔但远低于 500–600bp 压力区",
+    "hy_oas_note": "FRED 最新仍 12/10 376bp（12/11 未更新）；12/11 收盘 HYG 76.12（+0.2%）、ARCC 18.45、OBDC 10.20、FSK 10.82 平稳，无闸门/被迫卖贷新闻",
     "ocic_q2_redeem_pct": 18.8,
     "otic_q2_redeem_pct": 38.1,
     "cap_pct": 5.0,
@@ -43,7 +43,7 @@
       "note": "开盘后：ARCC +0.4%、OBDC −0.4%、FSK +0.1%，HYG +0.1%；无异常",
       "HYG": 76.05
     },
-    "hy_oas_checked_at": "2026-12-11T05:53:25-08:00"
+    "hy_oas_checked_at": "2026-12-11T13:20:00-08:00"
   },
   "source_note": "基线见 market/private_credit_checklist.md；Q3 赎回据路透股东信 10/2；盯盘恶化才改 severity/alert",
   "display_metrics": [
