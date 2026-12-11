@@ -35,8 +35,8 @@
     "Binance/OKX/Bybit 永续",
     "Coinbase/CME 合规永续"
   ],
-  "last_price": 63.594,
-  "last_price_at": "2026-12-10T06:13:00-08:00",
+  "last_price": 58.2705,
+  "last_price_at": "2026-12-11T06:13:39-08:00",
   "last_price_as_of": "2026-11-30T06:14:08-08:00",
   "last_price_ts": "2026-11-30T06:14:08-08:00",
   "price_as_of": "2026-11-30T06:14:08-08:00",
@@ -49,7 +49,7 @@
   "last_price_chg_pct": 0.55,
   "last_change_pct": 0.55,
   "prev_close": 63.562,
-  "last_checked_at": "2026-11-30T06:25:00-08:00",
+  "last_checked_at": "2026-12-11T06:14:52-08:00",
   "last_checked_session": "hype_daily",
   "last_analysis_at": "2026-12-06T06:25:00-08:00",
   "updated_at": "2026-11-30T06:25:00-08:00",
@@ -241,11 +241,11 @@
       "has_detail": true
     }
   ],
-  "day_change_pct": -0.19,
+  "day_change_pct": -8.25,
   "day_change_basis": "24h",
-  "day_change_price": 63.594,
-  "previous_close": 63.715,
-  "day_change_as_of": "2026-12-10T06:13:00-08:00",
+  "day_change_price": 58.2705,
+  "previous_close": 63.507,
+  "day_change_as_of": "2026-12-11T06:13:39-08:00",
   "last_alerted_at": "2026-11-25T06:25:00-08:00",
   "last_alert_price": 56.615
 }
