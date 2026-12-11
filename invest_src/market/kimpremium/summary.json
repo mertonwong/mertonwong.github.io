@@ -1,39 +1,39 @@
 {
-  "asof": "20261209",
-  "generated": "2026-12-10 21:35",
+  "asof": "20261210",
+  "generated": "2026-12-11 21:31",
   "unit": "trillion KRW unless noted (percent for ratios)",
   "leverage_thermometer": {
-    "value": 53.7,
-    "weighted": 53.7,
+    "value": 52.72,
+    "weighted": 52.72,
     "unit": "percent",
     "anchor": "20240102",
-    "asof": "20261209",
+    "asof": "20261210",
     "note": "(margin balance + leveraged-ETF cumulative net creation @cost) / investor deposits"
   },
   "r2_financing_ratio": {
-    "value": 27.58,
-    "pct_rank_10y": 4.8,
+    "value": 27.06,
+    "pct_rank_10y": 3.9,
     "unit": "percent",
     "note": "credit margin balance / investor deposits (KOFIA daily)"
   },
   "forced_liquidation": {
-    "misu_bn_krw": 0.952,
+    "misu_bn_krw": 0.855,
     "liq_5d_bn_krw": 65,
-    "pct_rank": 30
+    "pct_rank": 31
   },
   "indices": {
-    "kospi": 5260.88,
-    "spx": 7258.07
+    "kospi": 5351.09,
+    "spx": 7046.57
   },
   "alert": {
     "level": "critical",
     "metric": "leverage_thermometer",
-    "value": 53.7,
+    "value": 52.72,
     "thresholds": {
       "warning": 40,
       "critical": 45
     },
-    "message": "KR杠杆温度计 53.7% — 高位报警(>45) · ETF修正Δ+26.1pp"
+    "message": "KR杠杆温度计 52.7% — 高位报警(>45) · ETF修正Δ+25.7pp"
   },
   "freshness": {
     "stale_days": 1,
