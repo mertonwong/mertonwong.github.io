@@ -1,0 +1,37 @@
+{
+  "asof": "20261211",
+  "generated": "2026-12-14 21:31",
+  "kpi": {
+    "fin": 25.173,
+    "finKospi": 19.119,
+    "finKosdaq": 6.054,
+    "dep": 91.151,
+    "r2": 27.62,
+    "r2Pct": 5,
+    "col": 24.71,
+    "liq5d": 66,
+    "liqPct": 32,
+    "misu": 0.85,
+    "r1": 0.552,
+    "r1Pct": 21,
+    "r1p": 0.46,
+    "r1q": 1.493,
+    "kospi": 5064.32,
+    "spx": 7066.17,
+    "mcap": 4558.9,
+    "mg": 155.9,
+    "mgPct": 92,
+    "util": 42,
+    "capEq": 118.92,
+    "capQ": "20260930"
+  },
+  "range": {
+    "start": "19980701",
+    "end": "20261211",
+    "rows": 7238
+  },
+  "sources": {
+    "kofia": "KOFIA FreeSIS 금융투자협회 (신용공여/증시자금/시장지표, 일간)",
+    "spx": "Naver Finance 세계지수 .INX (2010.07-) + Yahoo Finance 백필 (1998-2010)"
+  }
+}
