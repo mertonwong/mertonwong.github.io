@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T05:44:04-08:00",
+  "generated_at": "2026-12-14T06:46:34-08:00",
   "ticker": "XAU",
   "unit": "USD/oz",
   "manual": {
@@ -54,36 +54,36 @@
     }
   },
   "spot": {
-    "price": 3709.830078,
-    "as_of": "2026-12-14T05:44:00-08:00",
+    "price": 3696.719971,
+    "as_of": "2026-12-14T06:46:31-08:00",
     "source": "gold-api.com XAU/USD spot",
     "is_spot": true
   },
   "gc_futures": {
-    "price": 3729.8,
+    "price": 3709.5,
     "prev_close": 3743.7,
-    "chg_pct": -0.37,
-    "as_of": "2026-12-14T05:34:00-08:00"
+    "chg_pct": -0.91,
+    "as_of": "2026-12-14T06:36:29-08:00"
   },
   "gld": {
-    "price": 340.79,
-    "prev_close": 338.14,
-    "chg_pct": 0.78,
-    "as_of": "2026-12-11T13:00:00-08:00",
-    "per_oz": 0.0919,
+    "price": 338.65,
+    "prev_close": 340.79,
+    "chg_pct": -0.63,
+    "as_of": "2026-12-14T06:46:29-08:00",
+    "per_oz": 0.0916,
     "usd_per_gld_share_equiv": null
   },
   "dxy": {
-    "price": 105.818,
+    "price": 105.778,
     "prev_close": 105.506,
-    "chg_pct": 0.3,
-    "as_of": "2026-12-14T05:33:59-08:00"
+    "chg_pct": 0.26,
+    "as_of": "2026-12-14T06:36:30-08:00"
   },
   "brent": {
-    "price": 85.68,
+    "price": 85.53,
     "prev_close": 84.77,
-    "chg_pct": 1.07,
-    "as_of": "2026-12-14T05:33:28-08:00"
+    "chg_pct": 0.9,
+    "as_of": "2026-12-14T06:36:03-08:00"
   },
   "real_10y": {
     "pct": 2.8,
@@ -102,9 +102,9 @@
     "source": "FRED M2SL"
   },
   "derived": {
-    "gold_stock_mcap_usd_tn": 26.23,
-    "share_of_global_debt_pct": 7.1,
-    "gold_to_m2": 0.158,
+    "gold_stock_mcap_usd_tn": 26.13,
+    "share_of_global_debt_pct": 7.0,
+    "gold_to_m2": 0.157,
     "gold_to_m2_ref": {
       "median_2000_2026": 0.096,
       "peak_2011_09": 0.1918,
@@ -112,32 +112,32 @@
       "note": "price per oz / M2SL (USD bn), monthly GC=F close vs M2SL, own calc",
       "peak_note": "2011 peak = 2011-08 monthly close (0.192); 2026-01 high 0.212; see market/xau_anchor_history.json"
     },
-    "aisc_multiple_median_q3": 1.84,
+    "aisc_multiple_median_q3": 1.83,
     "anchor_values": {
-      "gold_oil_wti": 47.556,
-      "gold_oil_brent": 43.299,
-      "gold_silver": 85.786,
-      "gold_spx": 0.525,
-      "as_of": "2026-12-14T05:44:00-08:00"
+      "gold_oil_wti": 47.339,
+      "gold_oil_brent": 43.221,
+      "gold_silver": 86.615,
+      "gold_spx": 0.519,
+      "as_of": "2026-12-14T06:46:31-08:00"
     }
   },
   "errors": [],
   "wti": {
-    "price": 78.01,
+    "price": 78.09,
     "prev_close": 77.2,
-    "chg_pct": 1.05,
-    "as_of": "2026-12-14T05:34:00-08:00"
+    "chg_pct": 1.15,
+    "as_of": "2026-12-14T06:36:29-08:00"
   },
   "silver": {
-    "price": 43.245,
+    "price": 42.68,
     "prev_close": 43.682,
-    "chg_pct": -1.0,
-    "as_of": "2026-12-14T05:33:53-08:00"
+    "chg_pct": -2.29,
+    "as_of": "2026-12-14T06:36:32-08:00"
   },
   "spx": {
-    "price": 7066.17,
-    "prev_close": 7046.57,
-    "chg_pct": 0.28,
-    "as_of": "2026-12-11T13:39:52-08:00"
+    "price": 7117.95,
+    "prev_close": 7066.17,
+    "chg_pct": 0.73,
+    "as_of": "2026-12-14T06:46:32-08:00"
   }
 }

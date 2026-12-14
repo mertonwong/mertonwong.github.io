@@ -1,11 +1,12 @@
 {
-  "as_of": "2026-12-11T13:20:00-08:00",
+  "as_of": "2026-12-14T06:45:00-08:00",
   "phase": "liquidity_stress",
   "phase_zh": "流动性尴尬（非崩盘）· Q3 赎回略缓",
   "severity": "watch",
   "title_zh": "私募信贷 / refinancing",
   "summary_zh": "开盘前轻扫：FRED HY OAS 12/8 360bp（12/7 363，未急扩，12/9 尚未更新）；无 BDC 闸门、被迫卖贷或非应计跳升新闻。AI 融资链压力在公开与私有信用端继续显形：英伟达 10-Q 首次写明新云融资延迟，Nscale 因融资未落实暂停 Anthropic 园区；尚未传导到上市 BDC。维持 watch。",
   "bullets": [
+    "信用（12/14 彭博引 KBRA）：中低端市场私贷借款人（EBITDA≤2500 万、债务≤1 亿美元）违约或濒临违约比例 11 月升到 6.6%（10 月 5.8%、Q2 4.8%），原因是放宽契约、递延付息等宽容手段用尽；属小借款人尾部恶化，尚未传导到上市 BDC 或 HY 利差，维持 watch",
     "结构：OCIC Q3 赎回申请降至 16.8%（仍 ≫5%）；OTIC 39% 仍远高同业 10–17% 带",
     "流动性：Blue Owl 两基金合计申请 $42亿（Q2 $47亿）；全行业 19 家 NAV BDC Q3 申请 $138亿、占 11.5%（Q2 12.7%），只兑付约 40%，未满足 $82亿；KKR K-FITS 申请 5.06% 略超上限但全额兑付——方向缓解，闸门摊薄退出未解",
     "AI 借款人信用传导（10/14）：CoreWeave 2032 年无担保债跌破 80 美分、收益率约 15%，甲骨文与 CoreWeave CDS 成本创纪录（S&P Global MI）；属公开债单名困境，尚未见 BDC 闸门或被迫卖贷，但若扩散到 AI 数据中心私贷估值即升级",
@@ -14,7 +15,7 @@
   "metrics": {
     "hy_oas_bp": 376,
     "hy_oas_as_of": "2026-12-10",
-    "hy_oas_note": "FRED 最新仍 12/10 376bp（12/11 未更新）；12/11 收盘 HYG 76.12（+0.2%）、ARCC 18.45、OBDC 10.20、FSK 10.82 平稳，无闸门/被迫卖贷新闻",
+    "hy_oas_note": "FRED 最新仍 12/10 376bp（12/11 未更新）；12/14 开盘 HYG 76.16 平稳，ARCC 18.74（+1.6%）、OBDC 10.47（+2.6%）、FSK 11.06（+2.2%）反弹；无闸门/被迫卖贷新闻",
     "ocic_q2_redeem_pct": 18.8,
     "otic_q2_redeem_pct": 38.1,
     "cap_pct": 5.0,
@@ -36,14 +37,17 @@
     "industry_q3_unmet_bn": 8.2,
     "bcred_q3_requests_pct": 10.0,
     "bdc_prices": {
-      "ARCC": 18.36,
-      "OBDC": 10.19,
-      "FSK": 10.85,
-      "as_of": "2026-12-11T06:48:46-08:00",
-      "note": "开盘后：ARCC +0.4%、OBDC −0.4%、FSK +0.1%，HYG +0.1%；无异常",
-      "HYG": 76.05
+      "ARCC": 18.74,
+      "OBDC": 10.465,
+      "FSK": 11.055,
+      "HYG": 76.16,
+      "as_of": "2026-12-14T06:45:00-08:00",
+      "note": "开盘后上市 BDC 普涨 1.6–2.6%，无异常"
     },
-    "hy_oas_checked_at": "2026-12-11T13:20:00-08:00"
+    "hy_oas_checked_at": "2026-12-14T06:45:00-08:00",
+    "kbra_lmm_default_pct_nov": 6.6,
+    "kbra_lmm_default_pct_oct": 5.8,
+    "kbra_lmm_default_pct_q2": 4.8
   },
   "source_note": "基线见 market/private_credit_checklist.md；Q3 赎回据路透股东信 10/2；盯盘恶化才改 severity/alert",
   "display_metrics": [
@@ -86,7 +90,7 @@
   ],
   "refreshed_at": "2026-11-25T05:50:00-08:00",
   "asia_poll_glance": "as_of_only_quiet_hy_oas_280_keep_lunch",
-  "us_poll_glance": "12/11 开盘轻扫：HY OAS 12/10 376bp（+11bp，走阔未急扩）；上市 BDC 平稳；CNBC 12/11 引 KBRA：2027 年中端市场私贷到期 1070 亿美元（2026 年 269 亿），中端市场违约压力指标 10 月 3.9% 为该指标最高——属再融资墙前瞻，无闸门/被迫卖贷；维持 watch",
+  "us_poll_glance": "12/14 开盘轻扫：HY OAS 12/10 376bp 未更新；上市 BDC 反弹；KBRA 中低端私贷违约率 11 月 6.6%（10 月 5.8%）为新增尾部恶化信号，未触发提醒阈值",
   "routine": "美股时段盯盘",
   "run_id": "20261124T0953-usmid",
   "crypto_poll_glance": "as_of_only_quiet_hy_oas_268_keep",
