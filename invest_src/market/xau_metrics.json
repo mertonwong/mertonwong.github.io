@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T09:54:21-08:00",
+  "generated_at": "2026-12-14T13:17:26-08:00",
   "ticker": "XAU",
   "unit": "USD/oz",
   "manual": {
@@ -54,36 +54,36 @@
     }
   },
   "spot": {
-    "price": 3665.02002,
-    "as_of": "2026-12-14T09:54:01-08:00",
+    "price": 3664.560059,
+    "as_of": "2026-12-14T13:17:01-08:00",
     "source": "gold-api.com XAU/USD spot",
     "is_spot": true
   },
   "gc_futures": {
-    "price": 3684.6,
+    "price": 3684.2,
     "prev_close": 3743.7,
-    "chg_pct": -1.58,
-    "as_of": "2026-12-14T09:44:15-08:00"
+    "chg_pct": -1.59,
+    "as_of": "2026-12-14T13:07:20-08:00"
   },
   "gld": {
-    "price": 335.668,
+    "price": 335.36,
     "prev_close": 340.79,
-    "chg_pct": -1.5,
-    "as_of": "2026-12-14T09:54:18-08:00",
-    "per_oz": 0.0916,
+    "chg_pct": -1.59,
+    "as_of": "2026-12-14T13:00:00-08:00",
+    "per_oz": 0.0915,
     "usd_per_gld_share_equiv": null
   },
   "dxy": {
-    "price": 105.888,
+    "price": 105.926,
     "prev_close": 105.506,
-    "chg_pct": 0.36,
-    "as_of": "2026-12-14T09:44:16-08:00"
+    "chg_pct": 0.4,
+    "as_of": "2026-12-14T13:07:21-08:00"
   },
   "brent": {
-    "price": 85.17,
+    "price": 84.78,
     "prev_close": 84.77,
-    "chg_pct": 0.47,
-    "as_of": "2026-12-14T09:44:09-08:00"
+    "chg_pct": 0.01,
+    "as_of": "2026-12-14T13:04:31-08:00"
   },
   "real_10y": {
     "pct": 2.8,
@@ -114,30 +114,30 @@
     },
     "aisc_multiple_median_q3": 1.82,
     "anchor_values": {
-      "gold_oil_wti": 46.987,
-      "gold_oil_brent": 43.032,
-      "gold_silver": 87.304,
-      "gold_spx": 0.522,
-      "as_of": "2026-12-14T09:54:01-08:00"
+      "gold_oil_wti": 47.254,
+      "gold_oil_brent": 43.224,
+      "gold_silver": 87.293,
+      "gold_spx": 0.525,
+      "as_of": "2026-12-14T13:17:01-08:00"
     }
   },
   "errors": [],
   "wti": {
-    "price": 78.0,
+    "price": 77.55,
     "prev_close": 77.2,
-    "chg_pct": 1.04,
-    "as_of": "2026-12-14T09:44:17-08:00"
+    "chg_pct": 0.45,
+    "as_of": "2026-12-14T13:07:16-08:00"
   },
   "silver": {
     "price": 41.98,
     "prev_close": 43.682,
     "chg_pct": -3.9,
-    "as_of": "2026-12-14T09:44:14-08:00"
+    "as_of": "2026-12-14T13:07:10-08:00"
   },
   "spx": {
-    "price": 7023.01,
+    "price": 6984.58,
     "prev_close": 7066.17,
-    "chg_pct": -0.61,
-    "as_of": "2026-12-14T09:54:18-08:00"
+    "chg_pct": -1.15,
+    "as_of": "2026-12-14T13:17:23-08:00"
   }
 }

@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-14T09:58:00-08:00",
+  "as_of": "2026-12-14T13:25:00-08:00",
   "phase": "liquidity_stress",
   "phase_zh": "流动性尴尬（非崩盘）· Q3 赎回略缓",
   "severity": "watch",
@@ -88,9 +88,9 @@
       "hint_zh": "占投资收益（TII）· Q2'26"
     }
   ],
-  "refreshed_at": "2026-12-14T09:58:00-08:00",
+  "refreshed_at": "2026-12-14T13:25:00-08:00",
   "asia_poll_glance": "as_of_only_quiet_hy_oas_280_keep_lunch",
-  "us_poll_glance": "12/14 开盘轻扫：HY OAS 12/10 376bp 未更新；上市 BDC 反弹；KBRA 中低端私贷违约率 11 月 6.6%（10 月 5.8%）为新增尾部恶化信号，未触发提醒阈值",
+  "us_poll_glance": "12/14 收盘轮：HYG 76.10 持平（日内 76.04–76.20），HY OAS 沿用 FRED 12/11 380bp；无 BDC 闸门/被迫卖贷新闻 → quiet",
   "routine": "美股时段盯盘",
   "run_id": "20261124T0953-usmid",
   "crypto_poll_glance": "as_of_only_quiet_hy_oas_268_keep",
