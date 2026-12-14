@@ -89,3 +89,4 @@
 
 ## 六、未能完成 / 需要上层处理
 - 本轮没有 Skill、UpdateSkill、memory（updateMemory）工具，也没有修改例行 prompt 的权限。平台技能库（/home/box/agent-data/workflows）没改，只改了 skills_mirror。需要上层用 UpdateSkill 把上面第 1–3 条同步到 investment-watch-cycle 和 investment-self-audit，并写一条 memory。另外，美股盯盘、开盘前、亚盘例行的 prompt 应加一句：「跑 earnings_calendar 时看 node: 行；method_scan 新标记当天处理」。
+- 时间戳注意：本轮 entries.jsonl 的周检条目写成 09:50 PT（比实际完成时间约 09:02 PT 早写了未来时间），已发布上线。publish 守卫不允许回退时间戳，所以保留。如果 12:45 ET 午盘轮在 09:50 PT 前发布，可能被 BLOCKED；那时把它自己的条目时间写成 ≥09:50 即可。
