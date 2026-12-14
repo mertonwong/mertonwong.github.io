@@ -1,0 +1,2 @@
+{"ts": "2026-11-30T05:36:36-08:00", "phase": "start", "routine": "开盘前情报扫一遍", "run_id": "20261130T0535-preopen", "pid": 227311, "host": "grok-bot-vm-213752257", "message": "pre-open Mon 11/30", "error": null, "extra": null}
+{"ts": "2026-11-30T05:41:42-08:00", "phase": "ok", "routine": "开盘前情报扫一遍", "run_id": "20261130T0535-preopen", "pid": 230217, "host": "grok-bot-vm-213752257", "message": "alert=false; SPCX B110->105; publish ok", "error": null, "extra": null}

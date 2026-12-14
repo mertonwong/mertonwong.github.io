@@ -47,7 +47,8 @@ for off in range(-back, fwd+1):
 # manual ledger: non-US names carry next_earnings_date in their watchlist JSON
 for f in glob.glob(f'{ROOT}/watchlist/*.json'):
     t = os.path.basename(f)[:-5]
-    if t in tick: continue
+    # 2026-12-14 audit: US names also honour next_earnings_date when the Nasdaq API misses them (SNPS 12/8 absent from API rows)
+    if t in tick and any(x['ticker'] == t for x in rec + up): continue
     try:
         nd = (json.load(open(f)).get('next_earnings_date') or '')[:10]
         d = dt.date.fromisoformat(nd)
@@ -55,6 +56,17 @@ for f in glob.glob(f'{ROOT}/watchlist/*.json'):
         continue
     if -back <= (d - today).days <= fwd:
         (rec if d < today else up).append({'ticker': t, 'date': d.isoformat(), 'time': 'manual'})
+# named non-earnings nodes (2026-12-14 audit, MSTR Nasdaq-100 12/11 missed): watchlist JSON "named_nodes": [{"date":"YYYY-MM-DD","label":"..."}]
+# covers index reconstitutions, hearings, regulatory votes, upstream earnings; NODE_MISS if analysis header predates the node once it has passed
+for f in glob.glob(f'{ROOT}/watchlist/*.json'):
+    t = os.path.basename(f)[:-5]
+    try: nodes = json.load(open(f)).get('named_nodes') or []
+    except Exception: continue
+    for n in nodes:
+        try: d = dt.date.fromisoformat(str(n.get('date', ''))[:10])
+        except Exception: continue
+        if -back <= (d - today).days <= fwd:
+            (rec if d < today else up).append({'ticker': t, 'date': d.isoformat(), 'time': 'node:' + str(n.get('label', ''))})
 json.dump({'as_of': dt.datetime.now().isoformat(timespec='minutes'), 'upcoming': up, 'recent': rec, 'failed_days': fail},
           open(f'{ROOT}/market/earnings_calendar.json', 'w'), ensure_ascii=False, indent=1)
 for i in up: print('UPCOMING', i['ticker'], i['date'], i['time'])

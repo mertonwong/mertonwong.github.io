@@ -1,0 +1,77 @@
+{
+  "run_id": "us_cash_20260923_1226",
+  "routine": "us_cash",
+  "phase": "ok",
+  "ts": "2026-09-23T12:26:23-07:00",
+  "clock_pt": "2026-09-23T12:26:23-07:00",
+  "indices": {
+    "spx": 7705.85,
+    "ixic": 26936.343,
+    "ndx": 30449.079,
+    "vix": 15.14,
+    "fg": 35
+  },
+  "macro": {
+    "brent": 103.23,
+    "wti": 92.33,
+    "ust10y": 5.112,
+    "dxy": 101.107,
+    "gold": 4320.8,
+    "hy_oas_bp": 268
+  },
+  "buy_zone": {
+    "APP": {
+      "px": 315.39,
+      "A": 250,
+      "B": 310,
+      "status": "OUT"
+    },
+    "AVGO": {
+      "px": 354.64,
+      "A": 300,
+      "B": 370,
+      "status": "DEDUPE"
+    },
+    "LEGN": {
+      "px": 18.48,
+      "A": 14,
+      "B": 20,
+      "status": "DEDUPE"
+    },
+    "NFLX": {
+      "px": 71.51,
+      "A": 65,
+      "B": 72,
+      "status": "DEDUPE"
+    },
+    "PDD": {
+      "px": 79.15,
+      "A": 82,
+      "B": 92,
+      "status": "DEDUPE"
+    },
+    "SNPS": {
+      "px": 414.5,
+      "A": 360,
+      "B": 415,
+      "status": "ALERT"
+    }
+  },
+  "alerts": [
+    "SNPS"
+  ],
+  "wake_parent": true,
+  "material_updates": [],
+  "thesis_target_changes": [],
+  "attribution": {
+    "地缘": "有",
+    "油价": "有",
+    "中美": "有",
+    "美债": "有",
+    "AI": "有",
+    "二阶": "无"
+  },
+  "pc_severity": "watch",
+  "pc_breach": false,
+  "daily_rewritten": true
+}

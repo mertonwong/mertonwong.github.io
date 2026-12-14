@@ -1,0 +1,47 @@
+{
+  "routine": "加密货币价格触及检查",
+  "event": "ok",
+  "phase": "ok",
+  "status": "ok",
+  "session": "crypto",
+  "ts_pt": "2026-10-04T02:18:00-07:00",
+  "run_id": "20261004T021644-49ee0a1f",
+  "btc": 85143.665,
+  "eth": 2698.95,
+  "vs_AB": "BTC ≫ B76k/A71k; ETH no target book",
+  "price_vs_B": "above",
+  "etf_latest_full": {
+    "date": "2026-10-01",
+    "btc_m": 102.7,
+    "eth_m": -55.4,
+    "prior": {
+      "date": "2026-09-30",
+      "btc_m": -148.7,
+      "eth_m": -59.6
+    },
+    "new": false,
+    "status": "full_settled_unchanged",
+    "oct2_row": "IBIT_dash_total_31.7_ETHA_dash_total_-17.3_OMIT"
+  },
+  "ahr999": {
+    "value": 0.565,
+    "as_of": "2026-10-03",
+    "streak_dca": 45,
+    "new_print": false,
+    "ma200": 71462.41
+  },
+  "crypto_fg": {
+    "value": 65,
+    "classification": "Greed",
+    "prior": 67
+  },
+  "material_updates": false,
+  "material_updates_why": "none — ETF still 10/1 settled; ahr999 still UTC 10/3; price ≫B; FG65 still Greed; news=noise",
+  "alert": false,
+  "alert_needed": false,
+  "notify_user": false,
+  "buy_zone_alert": false,
+  "daily_rewritten": false,
+  "wake_parent": false,
+  "mac_sync": "DEFERRED"
+}

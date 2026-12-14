@@ -1,0 +1,1 @@
+{"ts": "2026-11-04T06:30:00-08:00", "routine": "HYPE 每日更新", "steps": {"fetch_hype_metrics": "ok", "fetch_quotes": "ok 84.482 -1.64%", "news": "CFTC equity perps + lawsuit; unlock 180k reports", "card": "rewritten", "daily": "not touched (no 重要变化)", "alert": "none"}}

@@ -41,6 +41,7 @@ For **every** watchlist ticker under `/workspace/invest/watchlist/`:
    - A-breach re-check: each A_BREACH_NO_RECHECK needs a dated analysis section within 1 trading day (rewrite or "A holds because X" + symmetric check + `[重写触发: 价<A×0.9]`).
    - Cross-ticker node ledger: upstream US nodes cited by dependent names' cards must be written into those names' analysis md within 1 trading day.
    - Price-triggered rewrites need a non-price anchor (ETF cost band, realized price, production cost).
+   - **2026-12-14 additions:** `method_scan.py` now also flags SECTION_LAG (dated section newer than header), IN_A_ZONE_STALE (≤A >7 days, no dated section), STALE_DEDUPE_BASELINE (alert baseline predates `alert_eligible_since`), CARD_AB_STALE (card thesis/summary/verdict quotes old A/B). `earnings_calendar.py` reads card `named_nodes` (index changes, hearings, votes, upstream earnings) — every named node in an analysis §节点 must be mirrored there. When an exclusion list is lifted, re-check every un-excluded name for ≤B entries that were never alerted.
 7. Convert each diagnosis into a generalizable lesson (Investment lesson generalize): memory, skills, poll/routine prompts. If the box lost files, `/workspace/invest/skills_mirror/RULES.md` is the on-box rules mirror; keep it in sync.
 
 ## Outputs

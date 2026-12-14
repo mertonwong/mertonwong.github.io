@@ -1,0 +1,44 @@
+{
+  "event": "ok",
+  "routine": "asia_poll",
+  "ts": "2026-09-29T20:09:00-07:00",
+  "run_id": "20260929T201021-7f13df45",
+  "session": "KR OPEN · HK OPEN · A OPEN",
+  "clock": "2026-09-29T20:09 PT",
+  "alert_needed": false,
+  "buy_zone_deduped": [
+    "0700.HK",
+    "0883.HK",
+    "600519.SS"
+  ],
+  "buy_zone_suppressed_closed": [],
+  "buy_zone_alerted": [],
+  "alerts": [],
+  "out": [
+    "000660.KS",
+    "9992.HK"
+  ],
+  "material_updates": [],
+  "daily_rewritten": true,
+  "daily_lead": "9/29 20:09 PT · 亚盘 · 韩股/港股/A股 OPEN",
+  "prices": {
+    "000660.KS": 1786500.0,
+    "0700.HK": 428.2,
+    "0883.HK": 23.62,
+    "600519.SS": 1237.66,
+    "9992.HK": 152.1,
+    "KOSPI": 6871.57,
+    "HSI": 24519.91,
+    "SSE": 3845.11,
+    "brent": 96.45,
+    "wti": 89.63
+  },
+  "mac_sync": "DEFERRED (WCs-MacBook-Pro connected=false; bundle ready)",
+  "mac_sync_bundle": "/workspace/invest-watch-bundle.tgz",
+  "wake_needed": false,
+  "wake_parent": false,
+  "note": "Same-session 2h dedupe: 0700/0883/600519 still ≤A/B but price not worsened ≥2% vs 19:03 alerts; no new catalyst. hynix/Pop Mart out. No user alert.",
+  "finished_at": "2026-09-29T20:14:07-07:00",
+  "alert_payload": null,
+  "thesis_target_changes": []
+}

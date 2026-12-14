@@ -1,0 +1,49 @@
+{"ts": "2026-09-30T08:13:21-0700", "routine": "美股时段盯盘", "event": "start", "note": "US cash 08:13 PT"}
+{"ts": "2026-10-01T11:08:00-07:00", "run_id": "20261001T110549-1d8f707a", "phase": "poll", "session": "OPEN", "wake": false, "realert": [], "deduped": ["APP", "PDD", "NFLX", "LEGN", "AVGO", "BRK.B"]}
+{"ts": "2026-10-02T08:14:00-07:00", "run_id": "us_cash_20261002_0814", "phase": "ok", "session": "OPEN", "wake": false, "realert": [], "deduped": ["APP", "PDD", "NFLX", "LEGN", "AVGO"], "out": ["BRK.B", "SNPS", "COHR", "VRT", "VICR"], "mac_sync": "DEFERRED"}
+{"ts": "2026-10-02T10:03:00-07:00", "run_id": "us_cash_20261002_1003", "phase": "poll", "wake": true}
+{"ts": "2026-10-02T13:11:00-07:00", "run_id": "20261002T130927-29256ef0", "phase": "ok", "session": "CLOSED", "wake": false, "realert": [], "deduped": ["APP", "PDD", "NFLX", "AVGO", "LEGN"], "out": ["BRK.B", "SNPS", "COHR", "VRT", "VICR", "TSLA"], "mac_sync": "DEFERRED", "material_updates": []}
+{"ts": "2026-10-05T07:15:00-07:00", "run_id": "20261005T071146-696aee98", "phase": "ok", "session": "OPEN", "wake": true, "realert": ["APP","PDD","NFLX","AVGO","LEGN"], "mac_sync": "DEFERRED", "material_updates": []}
+{"ts": "2026-10-05T09:12:00-07:00", "run_id": "20261005T090936-303a79a7", "phase": "ok", "session": "OPEN", "wake": false, "deduped": ["APP","PDD","NFLX","AVGO","LEGN"], "mac_sync": "DEFERRED", "material_updates": []}
+{"ts": "2026-10-06T07:16:00-07:00", "run_id": "20261006T071637-us", "phase": "ok", "session": "OPEN", "wake": true, "realert": ["APP","PDD","NFLX","LEGN"], "out": ["AVGO"], "mac_sync": "DEFERRED", "material_updates": ["MRVL"]}
+{"ts": "2026-10-07T08:16:00-07:00", "run_id": "20261007T081439-d941800b", "phase": "ok", "session": "OPEN", "wake": false, "deduped": ["APP","PDD","NFLX","LEGN"], "mac_sync": "DEFERRED", "material_updates": []}
+{"ts": "2026-10-09T10:23:00-07:00", "run_id": "20261009T102119-us-cash", "phase": "ok", "session": "OPEN", "wake": false, "realert": [], "deduped": ["AVGO", "APP", "LEGN", "NFLX", "PDD"], "mac_sync": "DEFERRED", "alert_needed": false, "fg": 45, "vix": 14.89, "spx": 7806.22, "ndx": 30856.1, "hy_oas_bp": 315}
+{"ts": "2026-10-09T12:13:00-07:00", "run_id": "us-poll-20261009T1213", "phase": "ok", "session": "OPEN", "wake": false, "realert": [], "deduped": ["AVGO", "APP", "LEGN", "NFLX", "PDD"], "mac_sync": "DEFERRED", "alert_needed": false, "fg": 46, "vix": 14.84, "spx": 7817.2, "ndx": 30885.518, "hy_oas_bp": 315}
+{"ts": "2026-10-12T07:30:00-07:00", "run_id": "us-20261012T0729", "phase": "ok", "session": "OPEN", "wake": false, "realert": [], "deduped": ["AVGO", "APP", "LEGN", "NFLX", "PDD"], "alert_needed": false, "fg": 47, "vix": 15.36, "spx": 7806.34, "ndx": 30671.66, "hy_oas_bp": 315}
+{"ts": "2026-10-12T09:29:00-07:00", "run_id": "us-cash-20261012-0929", "phase": "ok", "session": "OPEN", "wake": false, "realert": [], "deduped": ["AVGO", "APP", "LEGN", "NFLX", "PDD"], "near": ["VRT", "COHR", "VICR"], "mac_sync": "DEFERRED", "daily_lead": "09:29 PT"}
+{"ts": "2026-10-12T12:17:00-07:00", "run_id": "us-cash-20261012-1217", "phase": "ok", "session": "OPEN", "wake": false, "realert": [], "deduped": ["AVGO", "APP", "LEGN", "NFLX", "PDD"], "near": ["COHR", "VRT", "VICR"], "alert_needed": false, "fg": 45, "vix": 15.31, "spx": 7798.46, "ndx": 30624.49, "hy_oas_bp": 315, "daily_lead": "12:17 PT"}
+{"ts": "2026-10-12T13:16:00-07:00", "run_id": "us-cash-20261012-1316", "phase": "ok", "session": "OPEN", "wake": true, "realert": ["LEGN"], "deduped": ["AVGO", "APP", "NFLX", "PDD"], "near": ["COHR", "VRT", "VICR"], "alert_needed": true, "fg": 45, "vix": 15.25, "spx": 7807.24, "ndx": 30664.7, "hy_oas_bp": 315, "daily_lead": "13:16 PT", "mac_sync": "OK"}
+{"ts": "2026-10-16T08:17:00-07:00", "routine": "us_cash", "event": "ok", "note": "ALERT LEGN/NBIS/VICR deepen + SNPS enter; Mac SKIPPED_OFFLINE", "alerts": ["LEGN", "NBIS", "VICR", "SNPS"]}
+{"ts": "2026-10-16T08:17:38.312128-07:00", "routine": "us_cash", "event": "ok", "note": "alert LEGN/NBIS/VICR/SNPS; Mac offline", "alert": true}
+{"ts":"2026-11-24T06:42:07-08:00","run_id":"20261124T0641-usopen","phase":"start","session":"OPEN"}
+{"ts":"2026-11-24T06:46:40-08:00","run_id":"20261124T0641-usopen","phase":"ok","session":"OPEN","alert_needed":false,"deduped":["NVDA","BTC"],"fg":14.9,"vix":29.34,"spx":7175.17,"ndx":26241.56,"hy_oas_bp":376,"daily_lead":"06:45 PT"}
+{"ts":"2026-11-24T09:53:49-08:00","run_id":"20261124T0953-usmid","phase":"start","session":"MID"}
+{"ts":"2026-11-24T09:57:59-08:00","run_id":"20261124T0953-usmid","phase":"ok","session":"MID","alert_needed":true,"alerts":["NVDA deepen 152.77","SoftBank monitor: Anthropic <=77"],"deduped":["CRCL","HOOD","INTC","ASML","SNPS","META","BTC"],"fg":17.6,"vix":26.5,"spx":7200.71,"ndx":26239.0,"hy_oas_bp":363,"daily_lead":"09:55 PT","commit":"26c0f98"}
+{"ts":"2026-11-25T09:52:14-08:00","routine":"美股时段盯盘","event":"start","run":"盘中 12:45 ET"}
+{"ts":"2026-11-25T09:54:59-08:00","routine":"美股时段盯盘","event":"end","run":"盘中 12:45 ET","alert":false,"publish":"c762090","exit":0}
+{"ts":"2026-11-25T13:23:03-08:00","event":"start","run":"close"}
+{"ts":"2026-11-25T13:25:01-08:00","event":"end","run":"close","alert":false}
+{"ts":"2026-11-26T06:43:25-08:00","routine":"美股时段盯盘","phase":"skip","reason":"US market closed Thanksgiving 2026-11-26","alerts":0}
+{"ts":"2026-11-26T09:51:01-08:00","routine":"美股时段盯盘","phase":"skip","run":"盘中 12:45 ET","reason":"US market closed Thanksgiving 2026-11-26","alerts":0}
+{"event": "start", "routine": "美股时段盯盘", "ts": "2026-11-27T06:44:30-0800", "run_id": "20261127T0644-usopen", "note": "开盘 · Black Friday half day"}
+{"event":"ok","routine":"美股时段盯盘","ts":"2026-11-27T06:46:11-0800","run_id":"20261127T0644-usopen","alert":false,"publish":"fde9e19"}
+{"event":"start","routine":"美股时段盯盘","ts":"2026-11-27T09:50:47-0800","run_id":"20261127T0950-usmid","note":"盘中 · half day (close 13:00 ET)"}
+{"event":"ok","routine":"美股时段盯盘","ts":"2026-11-27T09:52:42-0800","run_id":"20261127T0950-usmid","alert":false,"publish":"ac057c3"}
+{"event":"start","routine":"美股时段盯盘","ts":"2026-11-27T13:20:08-0800","run_id":"20261127T1320-usclose","note":"收盘 · half day (close 13:00 ET)"}
+{"event":"ok","routine":"美股时段盯盘","ts":"2026-11-27T13:23:02-0800","run_id":"20261127T1320-usclose","alert":false,"publish":"e4f7562"}
+{"event":"start","routine":"美股时段盯盘","ts":"2026-12-08T13:22:00-0800","run_id":"20261208T1322-usclose","note":"收盘 · box replaced 12:56 PT, local state = 11/30 snapshot"}
+{"event":"ok","routine":"美股时段盯盘","ts":"2026-12-08T13:26:05-0800","run_id":"20261208T1322-usclose","alert":false,"publish":"96323f7 (patched live build; publish_pages.sh NOT run — local state stale)"}
+{"ts": "2026-12-09T06:55:00-08:00", "run": "us_open", "status": "done", "alert": "softbank_cds_621"}
+{"ts":"2026-12-09T09:50:32-08:00","run":"us_mid","status":"start"}
+{"ts":"2026-12-09T09:52:10-08:00","run":"us_mid","status":"done","alert":false,"publish":"a2e368c"}
+{"ts":"2026-12-09T13:19:09-08:00","run":"us_close","status":"start"}
+{"ts":"2026-12-09T13:21:17-08:00","run":"us_close","status":"done","alert":false,"publish":"bf674f9"}
+{"ts":"2026-12-10T13:16:57-08:00","routine":"美股时段盯盘","event":"start","run":"收盘 16:05 ET","run_id":"20261210T1316-usclose"}
+{"ts":"2026-12-10T13:22:18-08:00","routine":"美股时段盯盘","event":"end","run":"收盘 16:05 ET","run_id":"20261210T1316-usclose","alert":true,"alerts":["NBIS deepen 90.23 (A95)","INTC deepen 53.28 (B55)"],"deduped":["GOOG","NVDA","HOOD","PDD","CRCL","NFLX","BTC"],"fg":24.1,"vix":26.3,"spx":7046.57,"ndx":25980.12,"hy_oas_bp":365,"publish":"7f91fbf","exit":0,"daily_lead":"13:30 PT"}
+{"ts":"2026-12-11T06:42:43-08:00","routine":"美股时段盯盘","event":"start","run":"开盘 09:35 ET","run_id":"20261211T0642-usopen"}
+{"ts":"2026-12-11T06:50:02-08:00","routine":"美股时段盯盘","event":"end","run":"开盘 09:35 ET","run_id":"20261211T0642-usopen","alert":true,"alerts":["NBIS deepen 85.07 (A95)","BTC new ≤B 45936","HOOD deepen 67.63 (B72)"],"deduped":["GOOG","NVDA","INTC","CRCL","NFLX"],"fg":24.6,"vix":25.81,"spx":7040.09,"ndx":26011.98,"hy_oas_bp":376,"publish":"9e2185c","exit":0,"daily_lead":"06:50 PT"}
+{"ts":"2026-12-11T13:19:27-08:00","routine":"美股时段盯盘","event":"start","run":"收盘 16:05 ET","run_id":"20261211T1320-usclose"}
+{"ts":"2026-12-11T13:24:47-08:00","routine":"美股时段盯盘","event":"end","run":"收盘 16:05 ET","run_id":"20261211T1320-usclose","alert":false,"alerts":[],"deduped":["NBIS","HOOD","GOOG","CRCL","INTC","NVDA","NFLX","BTC"],"fg":24.4,"vix":23.42,"spx":7066.17,"ndx":26312.85,"hy_oas_bp":376,"publish":"b18c6d2","exit":0,"daily_lead":"13:20 PT"}
+{"ts":"2026-12-14T06:46:28-08:00","routine":"美股时段盯盘","event":"start","run":"开盘 09:35 ET","run_id":"20261214T0645-usopen"}
+{"ts":"2026-12-14T06:51:48-08:00","routine":"美股时段盯盘","event":"end","run":"开盘 09:35 ET","run_id":"20261214T0645-usopen","alert":true,"alerts":["PDD"],"deduped":["NVDA","INTC","HOOD","NBIS","GOOG","CRCL","NFLX","BTC"],"fg":27.8,"vix":23.01,"spx":7121.13,"ndx":26673.77,"hy_oas_bp":376,"method_scan":"clean","exit":0,"daily_lead":"06:47 PT"}
+{"ts":"2026-12-14T06:52:05-08:00","routine":"美股时段盯盘","event":"publish","run_id":"20261214T0645-usopen","publish":"da22663","exit":0,"note":"first publish e9818a5 ok; second attempt exit 5 BLOCKED after log ts moved back, reverted ts to 07:05"}

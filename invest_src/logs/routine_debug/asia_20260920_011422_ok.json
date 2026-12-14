@@ -1,0 +1,66 @@
+{
+  "run_id": "asia_20260920_011422",
+  "clock_pt": "~01:15 PT",
+  "session_state": "asia_weekend_closed_fri_closes",
+  "routine": "亚盘盯盘（港股+韩股+A股）",
+  "wake_parent": false,
+  "alerts": [],
+  "material_updates": [],
+  "buy_zone": [
+    {
+      "ticker": "0700.HK",
+      "decision": "DEDUPED",
+      "price": 419.0
+    },
+    {
+      "ticker": "0883.HK",
+      "decision": "DEDUPED",
+      "price": 23.6
+    },
+    {
+      "ticker": "000660.KS",
+      "decision": "none",
+      "price": 1857000.0
+    },
+    {
+      "ticker": "600519.SS",
+      "decision": "none",
+      "price": 1257.12
+    },
+    {
+      "ticker": "9992.HK",
+      "decision": "none",
+      "price": 155.1
+    }
+  ],
+  "buy_zone_deduped": [
+    "0700.HK",
+    "0883.HK"
+  ],
+  "thesis_or_target_changes": false,
+  "mac_sync": "DEFERRED",
+  "mac_sync_note": "WCs-MacBook-Pro.local offline; bundle /workspace/invest-watch-bundle.tgz",
+  "daily_path": "/workspace/invest/daily/2026-09-20.md",
+  "kimpremium": {
+    "thermo_pct": 55.5,
+    "level": "critical",
+    "jump": false
+  },
+  "private_credit": {
+    "hy_oas_bp": 270,
+    "severity": "watch",
+    "material_change": false
+  },
+  "prices": {
+    "0700.HK": 419.0,
+    "0883.HK": 23.6,
+    "000660.KS": 1857000.0,
+    "600519.SS": 1257.12,
+    "9992.HK": 155.1,
+    "KOSPI": 6894.23,
+    "HSI": 24750.78,
+    "SSE": 3911.8713,
+    "BZ=F": 99.29,
+    "CL=F": 96.08
+  }
+}

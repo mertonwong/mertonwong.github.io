@@ -1,0 +1,16 @@
+{
+  "ts": "2026-09-22T02:10:00-07:00",
+  "routine": "加密货币价格触及检查",
+  "run_id": "20260922T020915-e5727710",
+  "phase": "ok",
+  "alert": false,
+  "wake_parent": false,
+  "btc": 85884.955,
+  "eth": 2738.025,
+  "crypto_fg": 78,
+  "ahr999": 0.6034,
+  "etf_latest_full": "2026-09-21",
+  "sep22": "none",
+  "mac_sync": "DEFERRED",
+  "mac_sync_reason": "WCs-MacBook-Pro.local connected=false; bundle /workspace/invest-watch-bundle.tgz ready"
+}

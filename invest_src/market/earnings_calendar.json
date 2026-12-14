@@ -1,11 +1,37 @@
 {
- "as_of": "2026-12-14T05:45",
- "upcoming": [],
+ "as_of": "2026-12-14T08:57",
+ "upcoming": [
+  {
+   "ticker": "NVDA",
+   "date": "2026-12-17",
+   "time": "node:卢特尼克参院银行委员会作证"
+  },
+  {
+   "ticker": "MSTR",
+   "date": "2026-12-21",
+   "time": "node:纳斯达克100调整生效"
+  },
+  {
+   "ticker": "000660.KS",
+   "date": "2026-12-17",
+   "time": "node:美光财报（上游）"
+  },
+  {
+   "ticker": "TSLA",
+   "date": "2026-12-15",
+   "time": "node:欧盟TCMV FSD表决（可能投票）"
+  }
+ ],
  "recent": [
   {
    "ticker": "AVGO",
    "date": "2026-12-09",
    "time": "time-not-supplied"
+  },
+  {
+   "ticker": "MSTR",
+   "date": "2026-12-11",
+   "time": "node:纳斯达克100年度调整公布"
   }
  ],
  "failed_days": []

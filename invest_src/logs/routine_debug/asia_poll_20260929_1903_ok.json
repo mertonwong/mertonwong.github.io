@@ -1,0 +1,59 @@
+{
+  "event": "ok",
+  "routine": "asia_poll",
+  "ts": "2026-09-29T19:03:00-07:00",
+  "run_id": "asia_20260929_1903",
+  "session": "KR OPEN · HK OPEN · A OPEN",
+  "clock": "2026-09-29T19:03 PT",
+  "alert_needed": true,
+  "buy_zone_deduped": [],
+  "buy_zone_suppressed_closed": [],
+  "buy_zone_alerted": [
+    "0700.HK",
+    "0883.HK",
+    "600519.SS"
+  ],
+  "alerts": [
+    {
+      "ticker": "0700.HK",
+      "kind": "value_A",
+      "price": 425.4
+    },
+    {
+      "ticker": "0883.HK",
+      "kind": "buy_B",
+      "price": 23.6
+    },
+    {
+      "ticker": "600519.SS",
+      "kind": "buy_B",
+      "price": 1237.27
+    }
+  ],
+  "out": [
+    "000660.KS",
+    "9992.HK"
+  ],
+  "material_updates": [],
+  "daily_rewritten": true,
+  "daily_lead": "9/29 19:03 PT · 亚盘 · 韩股/港股/A股 OPEN",
+  "prices": {
+    "000660.KS": 1798000.0,
+    "0700.HK": 425.4,
+    "0883.HK": 23.6,
+    "600519.SS": 1237.27,
+    "9992.HK": 152.6,
+    "KOSPI": 6907.6,
+    "HSI": 24392.59,
+    "SSE": 3844.19,
+    "brent": 96.62,
+    "wti": 89.62
+  },
+  "mac_sync": "OK → WCs-MacBook-Pro /Users/sargrass/invest-watch",
+  "mac_sync_bundle": "/workspace/invest-watch-bundle.tgz",
+  "wake_needed": true,
+  "wake_parent": true,
+  "note": "First LIVE open-market print after 17:06/18:06 closed-market suppress → alert 0700≤A, 0883≤B, 600519≤B; last_alerted ~24h ago outside 2h dedupe",
+  "finished_at": "2026-09-29T19:06:32-07:00",
+  "alert_payload": "/workspace/invest/logs/_alert_payload_20260929_1903.txt"
+}

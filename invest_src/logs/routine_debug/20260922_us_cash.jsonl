@@ -1,0 +1,3 @@
+{"ts": "2026-09-22T08:49:09-0700", "routine": "美股时段盯盘", "event": "start", "note": "US cash session poll 2026-09-22 ~08:49 PT"}
+{"ts": "2026-09-22T08:53:00-0700", "routine": "美股时段盯盘", "event": "ok", "note": "DEDUP buyzone x5; Brent>100; mac DEFERRED; wake=NO"}
+{"ts": "2026-09-22T08:54:17-0700", "routine": "美股时段盯盘", "event": "ok", "note": "US cash ~08:53 PT: FG36 VIX14.32 SPX7759/−0.07% IXIC27191/+0.26%; Brent~$100.2; buy-zone PDD/AVGO/SNPS/LEGN/NFLX DEDUPED; material none; HY OAS 268bp quiet; daily rewritten; Mac DEFERRED; alert=false"}

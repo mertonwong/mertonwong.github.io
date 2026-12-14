@@ -1,0 +1,13 @@
+{
+  "routine": "加密货币价格触及检查",
+  "status": "start",
+  "session": "crypto",
+  "clock": "2026-09-29T12:08:00-07:00",
+  "baseline": {
+    "btc_last": 83105.85,
+    "last_poll": "2026-09-29T10:16:00-07:00",
+    "farside_full": "2026-09-28",
+    "ahr999": "0.5529 UTC 9/28",
+    "fg": 73
+  }
+}

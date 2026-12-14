@@ -1,0 +1,12 @@
+{
+  "routine": "kimpremium_daily",
+  "event": "ok",
+  "ts": "2026-09-24T08:17:48-0700",
+  "material_update": false,
+  "wake_parent": false,
+  "mac_sync": "FAIL",
+  "thermo_pct": 52.68,
+  "alert_level": "critical",
+  "generated": "2026-09-24 21:30",
+  "run_id": "20260924T081748-kimdaily"
+}

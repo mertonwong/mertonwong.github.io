@@ -1,0 +1,19 @@
+{
+  "routine": "加密货币价格触及检查",
+  "phase": "ok",
+  "run_id": "20260925T140625-a459d1c7",
+  "session": "crypto",
+  "ts_pt": "2026-09-25T14:06:40-07:00",
+  "btc": 83703.265,
+  "eth": 2679.335,
+  "vs_AB": "OUT (≫ B76k / A71k)",
+  "alert_needed": false,
+  "wake_parent": false,
+  "material_updates": false,
+  "mac_sync": "OK",
+  "etf_latest_full": "2026-09-24 +190.7/+66.1",
+  "etf_sep25_provisional": "placeholder_dashes Total 0.0",
+  "crypto_fg": 71,
+  "ahr999": "0.5693×36 asof UTC 9/24",
+  "mac_sync_note": "WCs-MacBook-Pro.local connected=true; CopyFromBox+unpack OK"
+}

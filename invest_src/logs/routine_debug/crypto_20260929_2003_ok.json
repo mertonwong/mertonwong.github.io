@@ -1,0 +1,50 @@
+{
+  "routine": "加密货币价格触及检查",
+  "status": "ok",
+  "session": "crypto",
+  "clock": "2026-09-29T20:03:00-07:00",
+  "run_id": "20260929T2003-49fe84bd",
+  "btc": 83375.485,
+  "eth": 2674.155,
+  "vs_AB": "≫B76k/A71k",
+  "etf_latest_full": {
+    "date": "2026-09-28",
+    "btc_m": 31.0,
+    "eth_m": 17.1,
+    "sep29": "partial_IBIT_dash_total_15.1_eth_ETHA_ETHB_dash_total_6.1_omitted"
+  },
+  "ahr999": {
+    "value": 0.5529,
+    "as_of": "2026-09-28",
+    "streak_dca": 40,
+    "new": false,
+    "ma200": 71173.97
+  },
+  "crypto_fg": {
+    "value": 71,
+    "classification": "Greed",
+    "prior": 73
+  },
+  "oil_yahoo": {
+    "brent": 96.36,
+    "wti": 89.55
+  },
+  "material_updates": false,
+  "material_updates_why": "same FULL ETF day 9/28; same ahr999 UTC 9/28; FG71 still Greed; no thesis news",
+  "alert_needed": false,
+  "thesis_targets_changed": false,
+  "daily_rewritten": false,
+  "daily_lead_left": "9/29 19:03 PT · 亚盘",
+  "mac_sync": "DEFERRED",
+  "mac_sync_detail": "WCs-MacBook-Pro connected=false; bundle refreshed",
+  "wake_parent_recommended": false,
+  "files_touched": [
+    "/workspace/invest/watchlist/BTC.json",
+    "/workspace/invest/logs/entries.jsonl",
+    "/workspace/invest/market/sentiment.json",
+    "/workspace/invest/market/btc_ahr999.json",
+    "/workspace/invest/logs/routine_debug/crypto_20260929_2003_start.json",
+    "/workspace/invest/logs/routine_debug/crypto_20260929_2003_ok.json",
+    "/workspace/invest-watch-bundle.tgz"
+  ]
+}

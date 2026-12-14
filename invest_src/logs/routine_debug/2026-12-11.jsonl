@@ -1,0 +1,4 @@
+{"ts":"2026-12-11T09:49:16-08:00","routine":"us_session_mid","phase":"start"}
+{"ts":"2026-12-11T09:52:55-08:00","routine":"us_session_mid","phase":"end","alert":false}
+{"ts": "2026-12-11T13:19:27-08:00", "phase": "start", "routine": "美股时段盯盘", "run_id": "20261211T131927-0af4d2c0", "pid": 223080, "host": "grok-bot-vm-213752257", "message": null, "error": null, "extra": {"run": "收盘 16:05 ET", "run_id": "20261211T1320-usclose"}}
+{"ts": "2026-12-11T13:24:47-08:00", "phase": "ok", "routine": "美股时段盯盘", "run_id": "20261211T131927-0af4d2c0", "pid": 226304, "host": "grok-bot-vm-213752257", "message": null, "error": null, "extra": {"publish": "b18c6d2"}}

@@ -1,0 +1,18 @@
+{
+  "event": "ok",
+  "routine": "asia",
+  "ts": "2026-09-24T20:13:50-07:00",
+  "run_id": "20260924T201033-asia",
+  "note": "20:10 PT Asia poll complete; quiet/deduped; mac_sync ok",
+  "wake_parent": false,
+  "mac_sync": "ok",
+  "alert": false,
+  "prices": {
+    "0700.HK": 432.8,
+    "0883.HK": 23.34,
+    "9992.HK": 151.0,
+    "600519.SS": 1237.0,
+    "000660.KS": 1862000,
+    "HSI": 24307.49
+  }
+}

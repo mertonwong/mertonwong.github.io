@@ -1,0 +1,68 @@
+{
+  "run_id": "20260924T101005-uscash10",
+  "routine": "us_cash",
+  "phase": "ok",
+  "ts": "2026-09-24T10:10:05-07:00",
+  "clock_pt": "2026-09-24T10:10:05-07:00",
+  "session_state": "美股常规盘",
+  "indices": {
+    "spx": 7713.79,
+    "ixic": 26960.113,
+    "ndx": 30513.516,
+    "vix": 15.41,
+    "fg": 35
+  },
+  "macro": {
+    "brent": 105.77,
+    "wti": 94.42,
+    "ust10y": 5.137,
+    "dxy": 101.228,
+    "gold": 4309.1,
+    "hy_oas_bp": 273
+  },
+  "buy_zone": {
+    "AVGO": {
+      "px": 351.32,
+      "A": 300,
+      "B": 370,
+      "status": "DEDUPED",
+      "vs_alert_pct": 0.83
+    },
+    "LEGN": {
+      "px": 18.33,
+      "A": 14,
+      "B": 20,
+      "status": "DEDUPED",
+      "vs_alert_pct": -1.08
+    },
+    "NFLX": {
+      "px": 71.96,
+      "A": 65,
+      "B": 72,
+      "status": "DEDUPED",
+      "vs_alert_pct": 0.5
+    },
+    "PDD": {
+      "px": 78.34,
+      "A": 82,
+      "B": 92,
+      "status": "DEDUPED",
+      "vs_alert_pct": -0.09
+    }
+  },
+  "narrative_movers": [
+    {
+      "ticker": "NBIS",
+      "chg_pct": 9.44
+    }
+  ],
+  "material_updates": [],
+  "private_credit": {
+    "severity": "watch",
+    "hy_oas_bp": 273,
+    "alert": false
+  },
+  "wake_parent": false,
+  "mac_sync": "FAIL",
+  "mac_sync_note": "WCs-MacBook-Pro.local connected=false"
+}

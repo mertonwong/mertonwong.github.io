@@ -1,0 +1,3 @@
+{"ts": "2026-10-16T08:12:43.254739-07:00", "routine": "us_cash", "event": "start", "note": "美股时段盯盘 08:12 PT"}
+{"ts": "2026-10-16T08:17:00-07:00", "routine": "us_cash", "event": "ok", "note": "ALERT LEGN/NBIS/VICR deepen + SNPS enter; Mac SKIPPED_OFFLINE", "alerts": ["LEGN", "NBIS", "VICR", "SNPS"]}
+{"ts": "2026-10-16T08:17:38.312128-07:00", "routine": "us_cash", "event": "ok", "note": "alert LEGN/NBIS/VICR/SNPS; Mac offline", "alert": true}

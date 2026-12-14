@@ -1,0 +1,9 @@
+{
+  "routine": "asia_poll",
+  "event": "ok",
+  "phase": "ok",
+  "ts": "2026-09-21T00:17:57-07:00",
+  "iso": "2026-09-21T00:17:57-07:00",
+  "run_id": "20260921_001549",
+  "summary": "Asia ~00:18 PT HK OPEN A/KR closed: 腾讯431.6≤A/B DEDUPED; 中海油23.88≤B DEDUPED; 海力士186.8万≫B; 茅台1252.57略>B; popmart156.1>B; KOSPI7008/+1.65% HSI24985/+0.95% SSE3950/+0.97%; kimpremium54.5% no jump; material none; daily rewritten; wake_parent NO; mac DEFERRED"
+}

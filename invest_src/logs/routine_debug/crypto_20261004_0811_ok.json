@@ -1,0 +1,58 @@
+{
+  "routine": "加密货币价格触及检查",
+  "event": "ok",
+  "phase": "ok",
+  "status": "ok",
+  "session": "crypto",
+  "ts_pt": "2026-10-04T08:11:00-07:00",
+  "run_id": "20261004T081129-0fcaad7e",
+  "btc": 85347.295,
+  "eth": 2698.885,
+  "vs_AB": "BTC ≫ B76k/A71k; ETH no target book",
+  "price_vs_B": "above",
+  "vs_prior": {
+    "prior_ts": "2026-10-04T06:11:00-07:00",
+    "prior_btc": 85124.955,
+    "chg_pct": 0.2612
+  },
+  "etf_latest_full": {
+    "date": "2026-10-01",
+    "btc_m": 102.7,
+    "eth_m": -55.4,
+    "prior": {
+      "date": "2026-09-30",
+      "btc_m": -148.7,
+      "eth_m": -59.6
+    },
+    "new": false,
+    "status": "full_settled_unchanged",
+    "oct2_row": "IBIT_dash_total_31.7_ETHA_dash_total_-17.3_OMIT"
+  },
+  "ahr999": {
+    "value": 0.565,
+    "raw": 0.5648,
+    "as_of": "2026-10-03",
+    "streak_dca": 45,
+    "new_print": false,
+    "ma200": 71462.41
+  },
+  "crypto_fg": {
+    "value": 65,
+    "classification": "Greed",
+    "prior": 67
+  },
+  "oil": {
+    "brent": 102.25,
+    "wti": 91.11
+  },
+  "material_updates": false,
+  "material_updates_why": "none — ETF still 10/1 settled; ahr999 still UTC 10/3; price ≫B; FG65 still Greed; news=noise",
+  "alert": false,
+  "alert_needed": false,
+  "notify_user": false,
+  "buy_zone_alert": false,
+  "daily_rewritten": false,
+  "wake_parent": false,
+  "mac_sync": "DEFERRED",
+  "mac_sync_why": "Mac WCs-MacBook-Pro.local connected=false; tarball ready /workspace/invest-watch-bundle.tgz"
+}

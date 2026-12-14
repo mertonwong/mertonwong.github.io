@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Also: [重写触发: 价<X] tags in analysis files. Weekly-audit mechanical method scan: B≈raw street low, B=街低 text, deep A breach, open debt, ledger drift, unfilled call checkpoints."""
+"""Also: [重写触发: 价<X] tags in analysis files. Weekly-audit mechanical method scan: B≈raw street low, B=街低 text, deep A breach, open debt, ledger drift, unfilled call checkpoints, SECTION_LAG, IN_A_ZONE_STALE, STALE_DEDUPE_BASELINE (2026-12-14)."""
 import json,glob,os,re,datetime
 root='/workspace/invest'
 try: asia=json.load(open(f'{root}/market/asia_street_band_check.json'))
@@ -43,6 +43,24 @@ for f in sorted(glob.glob(f'{root}/watchlist/*.json')):
     lap=d.get('last_alert_price'); laa=d.get('last_alerted_at') or ''
     if A and lap and lap<A and laa>la and la:
         flags.append(f'A_BREACH_NO_RECHECK alert px {lap} < A {A} at {laa[:16]} after analysis {la[:16]} — write a dated A re-check (rewrite or "A holds because X") within 1 trading day')
+    # section lag (2026-12-14 audit): a newer dated section was appended but header/card ledger not moved (NVDA/NBIS/SPCX/TSLA)
+    secs=re.findall(r'^#{2,3} .*?(\d{4}-\d{2}-\d{2})',a,re.M)
+    if m and secs and max(secs)>m.group(1): flags.append(f'SECTION_LAG newest section {max(secs)} > header {m.group(1)} — move header + card last_analysis_at')
+    # in-A-zone stale (2026-12-14 audit, CRCL): price ≤A but dedupe suppressed alerts, so A_BREACH never fired; ≤A for >7 days without a dated section
+    try:
+        if A and px and px<=A and la and (datetime.date.today()-datetime.date.fromisoformat(la[:10])).days>7:
+            flags.append(f'IN_A_ZONE_STALE px {px} ≤ A {A}, analysis {la[:10]} >7 days — write a dated "A holds because X" with the latest non-price anchor')
+    except ValueError: pass
+    # dedupe baseline from before alert eligibility (2026-12-14 audit, PDD 12/10): exclusion lifted / new watch → old last_alert_price must not suppress
+    es=d.get('alert_eligible_since') or ''
+    if es and B and px and px<=B and (d.get('last_alerted_at') or '')<es:
+        flags.append(f'STALE_DEDUPE_BASELINE px {px} ≤ B {B} but last alert {(d.get("last_alerted_at") or "none")[:10]} predates eligibility {es[:10]} — send entry alert')
+    # card text carrying old A/B numbers (2026-12-14 audit, PDD thesis still "A82/B92" after 11/19 node moved to 79/88)
+    for fld in ('thesis','analysis_summary','latest_verdict'):
+        for mm in re.finditer(r'A\s*\$?([\d,\.]+)\s*/\s*B\s*\$?([\d,\.]+)', d.get(fld) or ''):
+            try: ca,cb=float(mm.group(1).replace(',','').rstrip('.')),float(mm.group(2).replace(',','').rstrip('.'))
+            except ValueError: continue
+            if A and B and (abs(ca-A)>0.01*A or abs(cb-B)>0.01*B): flags.append(f'CARD_AB_STALE {fld} says A{mm.group(1)}/B{mm.group(2)} vs current A{A}/B{B}')
     # stale analysis (2026-12-07 audit): md not re-underwritten for >28 days
     try:
         if la and (datetime.date.today()-datetime.date.fromisoformat(la[:10])).days>28: flags.append(f'STALE_ANALYSIS last_analysis_at {la[:10]} >28 days')

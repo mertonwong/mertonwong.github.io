@@ -28,6 +28,9 @@
 - BTC 视为 24/7 资产，美股与亚盘轮均可提醒。
 - 重写触发写成 `[重写触发: 价<X]`；method_scan 的 TRIG_HIT / A_BREACH_NO_RECHECK / STALE_ANALYSIS(>28 天) / ASIA_BAND_STALE(>14 天，记录在 market/asia_street_band_check.json) 都要当日处理。
 
+- （2026-12-14 周检）标的恢复可提醒（取消排除名单/新建关注）时写 `alert_eligible_since`，此前的 last_alert_price 不得作去重基准（PDD 12/10 漏发）；非财报命名节点（指数调整、听证、监管表决、上游财报）写进卡片 `named_nodes`，由 earnings_calendar.py 机械核对（MSTR 纳指 12/11 漏记）；追加带日期小节时同轮改表头与 last_analysis_at，A/B 改动同轮改卡片 thesis 与 analysis_summary；method_scan 新增 SECTION_LAG / IN_A_ZONE_STALE / STALE_DEDUPE_BASELINE / CARD_AB_STALE。
+- MSTR 街低钉住 Monness $59（street_pt_low_pinned，12/14）。
+
 ## 特殊标的
 - MSTR（2026-12-06 t183u/t184u）：`watch_mode=short_monitor`，做空观察；不设 A/B，永不提醒。卡片只显示 mNAV（strategy.com 口径：股价÷每股净 BTC 价值）、STRC 价格、STRC 股息率、IBKR 借券年费。随美股与开盘前盯盘运行 `python3 /workspace/invest/scripts/mstr_short_metrics.py` 刷新（不实时）。脚本输出 NEW_8K_PENDING 时手动读 8-K 更新 holdings/STRC 利率。
 - XAU 黄金（2026-12-08 t186u/t187u）：现货美元/盎司，排在 MSTR 后；`no_value_line=true`，不设价值线 A，只设回撤操作位 B 3500；估值用多把尺子（实际利率残差、金/M2、金/油、金/银、金/标普、AISC 成本带、官方储备占比、官方黄金/美债、仓位与资金流）读出「偏贵/合理偏贵/合理/偏便宜」，写在 watchlist XAU.json `valuation_read`。只在美股开盘前/盘中/收盘轮刷新与提醒（fetch_quotes 把 XAU 归入 us 会话，并在其后自动跑 xau_metrics.py）；亚盘不查；不要把 XAU 传给 Yahoo（那是金银矿股指数）。人民银行购金：美股轮运行 `python3 scripts/pboc_gold.py --if-due`（每月 8 日后、上月数据缺失才抓 SAFE xlsx），PBOC_NEW 时在卡片 updates 与今日总结写多买还是少买（对比前月、近 6 月均、2025 月均、2022-11–2024-04 那轮）。
@@ -36,8 +39,8 @@
 - TSLA：`street_pt_low_pinned=true`（GLJ $25），street_band_sweep --apply 不得覆盖。
 - NVDA：NT 10-Q 已触发 A 150→115、B 190→170；若 12/9 仍未交 10-Q 或出现重述/审计师异动/SEC Wells，A 再降到约 100。
 
-## 看板顺序（ui_order.json，2026-12-08）
-BTC, MSTR, XAU, NVDA, INTC, TSLA, GOOG, 000660.KS, MSFT, SNPS, HOOD, ASML, AVGO, PLTR, APP, AMZN, NBIS, SPCX, HYPE, CRCL, BRK.B, META, NFLX, PDD, 0700.HK, 0883.HK, 9992.HK, 300750.SZ, 600519.SS
+## 看板顺序（ui_order.json，2026-12-09）
+BTC, MSTR, XAU, NVDA, INTC, TSLA, GOOG, 000660.KS, HOOD, SNPS, AVGO, PLTR, AMZN, NBIS, SPCX, HYPE, CRCL, BRK.B, META, NFLX, PDD, 0700.HK, 0883.HK, 9992.HK, 300750.SZ, 600519.SS（2026-12-09 移出 ASML、MSFT、APP；12/14 周检同步）
 
 ## 盒子重置防护（2026-12-08）
 - publish_pages.sh 会在线上有而本地缺的标的、或本地 daily 日期早于线上时打印 BLOCKED 并拒绝发布；存在 /workspace/invest/.RESTORE_LOCK 时也不发布。

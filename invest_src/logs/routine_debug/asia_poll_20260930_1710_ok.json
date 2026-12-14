@@ -1,0 +1,34 @@
+{
+  "clock": "17:10 PT",
+  "session": "KR OPEN · HK CLOSED_PREOPEN · A HOLIDAY",
+  "alert_needed": false,
+  "buy_zone_deduped": [],
+  "buy_zone_alerted": [],
+  "closed_no_alert": [
+    "0700.HK",
+    "0883.HK",
+    "600519.SS"
+  ],
+  "out": [
+    "000660.KS",
+    "9992.HK",
+    "600519.SS"
+  ],
+  "material_updates": [],
+  "daily_rewritten": true,
+  "mac_sync": "OK",
+  "prices": {
+    "000660.KS": 1773000.0,
+    "0700.HK": 431.0,
+    "0883.HK": 23.96,
+    "600519.SS": 1258.62,
+    "9992.HK": 152.6,
+    "KOSPI": 6827.21,
+    "HSI": 24613.27,
+    "SSE": 3842.195,
+    "brent": 97.67,
+    "wti": 89.92
+  },
+  "wake_needed": false,
+  "run_id": "20260930T171048-2db78c57"
+}

@@ -1,0 +1,47 @@
+{
+  "event": "ok",
+  "routine": "亚盘盯盘（港股+韩股+A股）",
+  "folder": "6ab6afcf-7457-54ee-adec-8c98e0245153",
+  "run_id": "asia_20261002_1907",
+  "ts": "2026-10-02T19:07:00-0700",
+  "clock": "19:07 PT",
+  "session": "KR CLOSED_WEEKEND · HK CLOSED_WEEKEND · A HOLIDAY",
+  "note": "Fri 19:07 PT = Sat ~10:07 Asia — weekend/holiday closed quiet poll",
+  "alert_needed": false,
+  "buy_zone_alerted": [],
+  "weekend_suppressed": [
+    "0700.HK",
+    "0883.HK"
+  ],
+  "holiday_suppressed": [
+    "600519.SS"
+  ],
+  "out_of_zone": [
+    "000660.KS",
+    "9992.HK",
+    "600519.SS"
+  ],
+  "material_updates": [],
+  "news_material": false,
+  "daily_rewritten": true,
+  "daily_lead": "10/2 19:07 PT · 亚盘 · 韩休市(周末) · 港休市(周末) · A休",
+  "prices": {
+    "000660.KS": 1841000,
+    "0700.HK": 421.2,
+    "0883.HK": 23.52,
+    "600519.SS": 1258.62,
+    "9992.HK": 149.2,
+    "KOSPI": 7003.74,
+    "HSI": 23972.29,
+    "SSE": 3842.19,
+    "brent": 102.7,
+    "wti": 91.26,
+    "tnx": 5.277
+  },
+  "wake_parent": false,
+  "wake_needed": false,
+  "notify_user": false,
+  "mac_sync": "OK",
+  "mac_path": "/Users/sargrass/invest-watch",
+  "mac_sync_note": "WCs-MacBook-Pro.local connected=true; CopyFromBox+tar --strip-components=1 → /Users/sargrass/invest-watch; verified daily lead 19:07 + 000660=1841000 + 0700=421.2"
+}

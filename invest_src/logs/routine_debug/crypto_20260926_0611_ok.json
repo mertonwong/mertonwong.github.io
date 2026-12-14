@@ -1,0 +1,35 @@
+{
+  "routine": "加密货币价格触及检查",
+  "run_id": "20260926T061127-22965ba0",
+  "status": "ok",
+  "ts_pt": "2026-09-26T06:11:00-07:00",
+  "btc": 83960.635,
+  "eth": 2685.61,
+  "vs_AB": "≫B76k/A71k",
+  "etf_latest_full": {
+    "date": "2026-09-25",
+    "btc_m": 134.5,
+    "eth_m": 87.0,
+    "weekend_row_9_26": false
+  },
+  "ahr999": {
+    "value": 0.564,
+    "as_of": "2026-09-25",
+    "streak": 37,
+    "new": false
+  },
+  "crypto_fg": {
+    "value": 74,
+    "class": "Greed"
+  },
+  "oil": {
+    "brent": 104.32,
+    "wti": 92.44,
+    "note": "Fri settle reused"
+  },
+  "material_updates": false,
+  "alert_needed": false,
+  "thesis_targets_changed": false,
+  "daily_rewritten": true,
+  "mac_sync": "DEFERRED"
+}

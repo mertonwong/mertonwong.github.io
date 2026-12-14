@@ -1,0 +1,16 @@
+{
+  "phase": "ok",
+  "routine": "加密货币价格触及检查",
+  "run_id": "20260927T1608",
+  "ts_pt": "2026-09-27T16:10:40.728703-07:00",
+  "intended_ts": "2026-09-27T16:08:00-07:00",
+  "btc": 84145.815,
+  "eth": 2674.115,
+  "alert": false,
+  "material_updates": false,
+  "thesis_targets_changed": false,
+  "mac_sync": "DEFERRED",
+  "etf_latest_full": "2026-09-25",
+  "ahr999": "0.5674@2026-09-26×38",
+  "crypto_fg": 70
+}

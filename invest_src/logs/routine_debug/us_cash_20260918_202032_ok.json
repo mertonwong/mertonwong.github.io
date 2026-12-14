@@ -1,0 +1,8 @@
+{
+  "routine": "us_cash",
+  "event": "ok",
+  "phase": "ok",
+  "ts": "2026-09-18T13:20:00-07:00",
+  "iso": "2026-09-18T20:21:00",
+  "summary": "US cash close poll ~13:20 PT CLOSED: APP 308.06≤B310 ALERTED (new); PDD/AVGO/SNPS/LEGN/NFLX deduped; FG29 VIX14.8 SPX7651 IXIC26523; HY OAS 270bp watch; material none; daily rewritten; mac DEFERRED"
+}

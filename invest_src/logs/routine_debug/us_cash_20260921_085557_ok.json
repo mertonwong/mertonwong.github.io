@@ -1,0 +1,8 @@
+{
+  "routine": "us_cash",
+  "event": "ok",
+  "ts": "2026-09-21T08:59:13.091359-07:00",
+  "summary": "quiet; buy-zone deduped; mac OK; wake_parent false",
+  "wake_parent": false,
+  "mac_sync": "OK"
+}

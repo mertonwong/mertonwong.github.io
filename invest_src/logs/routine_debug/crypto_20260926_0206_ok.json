@@ -1,0 +1,31 @@
+{
+  "routine": "加密货币价格触及检查",
+  "run_id": "20260926T020647",
+  "status": "ok",
+  "ts_pt": "2026-09-26T02:07:00-07:00",
+  "btc": 84187.955,
+  "eth": 2689.565,
+  "vs_AB": "BTC $84188 ≫ B76000 / A71000",
+  "alert_needed": false,
+  "wake_parent": false,
+  "material_updates": false,
+  "material_updates_note": "same ETF full day 9/25; same ahr999 UTC 9/25 0.5640×37; FG74 flat; no catalyst",
+  "thesis_targets_changed": false,
+  "mac_sync": "DEFERRED",
+  "etf_latest_full": "2026-09-25 BTC +134.5M / ETH +87.0M",
+  "etf_926_row": "none_weekend",
+  "crypto_fg": 74,
+  "ahr999": {
+    "value": 0.564,
+    "as_of_utc": "2026-09-25",
+    "streak_dca": 37,
+    "ma200": 70965.35
+  },
+  "oil": {
+    "brent": 104.32,
+    "wti": 92.44,
+    "source": "CNBC Fri settle; @CL.1 last still 92.44 weekend"
+  },
+  "daily_rewritten": true,
+  "mac_sync_note": "WCs-MacBook-Pro.local connected=false; bundle refreshed at /workspace/invest-watch-bundle.tgz"
+}

@@ -1,0 +1,44 @@
+{
+  "ts": "2026-10-02T02:04:00-07:00",
+  "run_id": "crypto_20261002_0204",
+  "debug_run_id": "crypto_20261002_0204",
+  "BTC": 86141.395,
+  "ETH": 2748.725,
+  "vs_AB": "BTC ≫ B76k/A71k; ETH no target book",
+  "etf": {
+    "date": "2026-10-01",
+    "btc_m": 102.7,
+    "eth_m": -55.4,
+    "prior_full": {
+      "date": "2026-09-30",
+      "btc_m": -148.7,
+      "eth_m": -59.6
+    },
+    "new": false,
+    "status": "full_settled_no_dashes_unchanged",
+    "oct2_row": "absent"
+  },
+  "ahr999": {
+    "value": 0.568,
+    "as_of": "2026-10-01",
+    "streak_dca": 43,
+    "regime": "DCA",
+    "new_print": false,
+    "ma200": 71355.6,
+    "source": "BigRoom+aix4u"
+  },
+  "fg": 72,
+  "material_updates": false,
+  "material_why": "none — ETF still 10/1 settled; ahr999 still UTC 10/1; price ≫B; news=noise/reprint",
+  "daily_rewritten": false,
+  "daily_why": "quiet: settled ETF/ahr999 unchanged vs 00:10; price ≫ B; crypto override — leave Asia 01:09 daily",
+  "wake_parent": false,
+  "buy_zone": false,
+  "alert_needed": false,
+  "mac_sync": "DEFERRED",
+  "mac_sync_note": "WCs-MacBook-Pro.local connected=false; bundle will be packed",
+  "oil_yahoo": {
+    "brent": 99.19,
+    "wti": 89.19
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "routine": "加密货币价格触及检查",
+  "phase": "ok",
+  "run_id": "20260927T220909-5e8dab31",
+  "ts": "2026-09-27T22:09:00-07:00",
+  "btc": 83339.525,
+  "eth": 2653.005,
+  "alert_needed": false,
+  "farside_latest": "2026-09-25",
+  "ahr999": 0.5674,
+  "crypto_fg": 74,
+  "mac_sync": "OK",
+  "material_updates": false
+}

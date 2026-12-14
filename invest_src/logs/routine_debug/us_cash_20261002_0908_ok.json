@@ -1,0 +1,44 @@
+{
+  "routine": "美股时段盯盘",
+  "run_id": "20261002T090813-f9301a5f",
+  "status": "ok",
+  "ts_pt": "2026-10-02 09:08 PT",
+  "session": "OPEN",
+  "summary": {
+    "spx": 7726.34,
+    "ndx": 30864.476,
+    "ixic": 27224.906,
+    "fg": 31,
+    "vix": 15.55,
+    "brent": 101.44,
+    "wti": 90.97,
+    "tnx": 5.26,
+    "hy_oas": 312,
+    "buy_zone": {
+      "NEW": [],
+      "REALERT": [
+        "LEGN"
+      ],
+      "DEDUPED": [
+        "APP",
+        "PDD",
+        "NFLX",
+        "AVGO"
+      ],
+      "OUT": [
+        "BRK.B",
+        "SNPS",
+        "COHR",
+        "VRT",
+        "VICR"
+      ]
+    },
+    "material_updates": [
+      "TSLA_Q3_deliveries",
+      "G7_oil_release"
+    ],
+    "wake_parent_recommended": true,
+    "mac_sync": "DEFERRED",
+    "alert_text_zh": "【买区再提醒 10/2 09:08 PT】传奇生物 ~$18.97 ≤B20，较07:12提醒价$19.40约−2.2%（仍在PDUFA/证明期折价带）。同会话未恶化≥2%：AppLovin~$272.33≤B310 · 拼多多~$75.16≤A82 · Netflix~$66.98≤B72 · 博通~$355.77≤B370。特斯拉Q3交付486,532 beat已入卡（现价≫B不提醒）。G7宣布协调释出1亿桶（柴油前置）。"
+  }
+}

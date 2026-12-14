@@ -1,0 +1,10 @@
+{
+  "ts": "2026-09-21T16:14:30-07:00",
+  "routine": "加密货币价格触及检查",
+  "run_id": "20260921T161240-fee16dc3",
+  "phase": "ok",
+  "alert": false,
+  "wake_parent": false,
+  "btc": 86569.325,
+  "mac_sync": "OK"
+}

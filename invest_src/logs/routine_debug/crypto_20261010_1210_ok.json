@@ -1,0 +1,27 @@
+{
+  "ts": "2026-10-10T12:11:00-07:00",
+  "routine": "加密货币价格触及检查",
+  "run_id": "crypto-20261010-1210",
+  "phase": "ok",
+  "quiet": true,
+  "alert": false,
+  "btc": 82951.265,
+  "eth": 2510.475,
+  "pct_above_b": 9.15,
+  "ahr999": {
+    "as_of": "2026-10-09",
+    "value": 0.531,
+    "new_print": false
+  },
+  "etf": {
+    "settled_date": "2026-10-09",
+    "btc_m": 21.1,
+    "eth_m": -56.1
+  },
+  "crypto_fg": 64,
+  "daily_rewritten": false,
+  "card_note": "price_only",
+  "wake_parent": false,
+  "mac_sync": "DEFERRED",
+  "mac_sync_note": "Mac offline (connected=false); bundle ready"
+}

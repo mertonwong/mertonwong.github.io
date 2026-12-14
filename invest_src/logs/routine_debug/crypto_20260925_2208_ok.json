@@ -1,0 +1,31 @@
+{
+  "routine": "加密货币价格触及检查",
+  "run_id": "20260925T220827-d26c809b",
+  "status": "ok",
+  "ts_pt": "2026-09-25T22:10:00-07:00",
+  "btc": 83990.985,
+  "eth": 2689.205,
+  "vs_AB": "BTC $83991 ≫ B76000 / A71000",
+  "alert_needed": false,
+  "wake_parent": false,
+  "material_updates": true,
+  "material_updates_note": "Farside 9/25 FULL settled BTC +134.5M / ETH +87.0M (was provisional); thesis/targets unchanged",
+  "thesis_targets_changed": false,
+  "mac_sync": "OK",
+  "etf_latest_full": "2026-09-25 BTC +134.5M / ETH +87.0M",
+  "etf_925_settled": true,
+  "crypto_fg": 74,
+  "ahr999": {
+    "value": 0.5693,
+    "as_of_utc": "2026-09-24",
+    "streak_dca": 36,
+    "ma200": 70887.02
+  },
+  "oil": {
+    "brent": 104.32,
+    "wti": 92.44,
+    "source": "CNBC"
+  },
+  "daily_rewritten": true,
+  "mac_sync_note": "WCs-MacBook-Pro.local connected=true; unpacked → /Users/sargrass/invest-watch"
+}

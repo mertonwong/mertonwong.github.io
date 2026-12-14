@@ -1,0 +1,2 @@
+{"ts": "2026-10-26T06:48:34-07:00", "phase": "note", "routine": "HYPE 每日更新", "run_id": "", "pid": 552189, "host": "grok-bot-vm-213752257", "message": "run 20261026T0646-hype: metrics ok, card verdict+update rewritten (EQX spot launch), analysis node appended, daily untouched, no alert", "error": null, "extra": null}
+{"ts": "2026-10-26T06:48:44-07:00", "phase": "note", "routine": "HYPE 每日更新", "run_id": "", "pid": 552310, "host": "grok-bot-vm-213752257", "message": "sync DEFERRED: Mac offline; bundle rebuilt at /workspace/invest-watch-bundle.tgz", "error": null, "extra": null}

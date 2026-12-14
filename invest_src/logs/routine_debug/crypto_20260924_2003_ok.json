@@ -1,0 +1,18 @@
+{
+  "routine": "加密货币价格触及检查",
+  "phase": "ok",
+  "run_id": "20260924T200353-d755a607",
+  "session": "crypto",
+  "ts_pt": "2026-09-24T20:05:30-07:00",
+  "btc": 84237.835,
+  "eth": 2675.45,
+  "vs_AB": "OUT (≫ B76k / A71k)",
+  "alert_needed": false,
+  "wake_parent": false,
+  "material_updates": false,
+  "mac_sync": "OK",
+  "etf_latest_full": "2026-09-23 +346.9/+104.5",
+  "etf_sep24_provisional": "+28.1/+39.3 IBIT/ETHA dash",
+  "crypto_fg": 71,
+  "ahr999": "0.5704×35 asof UTC 9/23"
+}

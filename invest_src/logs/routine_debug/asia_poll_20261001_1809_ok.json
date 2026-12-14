@@ -1,0 +1,40 @@
+{
+  "clock": "18:10 PT",
+  "session": "KR OPEN · HK PREOPEN · A HOLIDAY",
+  "alert_needed": false,
+  "buy_zone_alerted": [],
+  "deduped": [],
+  "holiday_suppressed": [
+    "600519.SS"
+  ],
+  "preopen_suppressed": [
+    "0700.HK",
+    "0883.HK",
+    "9992.HK"
+  ],
+  "out_of_zone": [
+    "000660.KS",
+    "9992.HK",
+    "600519.SS"
+  ],
+  "material_updates": [],
+  "daily_rewritten": true,
+  "daily_lead": "10/1 18:10 PT · 亚盘 · 韩股 OPEN · 港复市前 · A 休市",
+  "mac_sync": "OK",
+  "mac_path": "/Users/sargrass/invest-watch",
+  "prices": {
+    "000660.KS": 1840000,
+    "0700.HK": 431.0,
+    "0883.HK": 23.96,
+    "600519.SS": 1258.62,
+    "9992.HK": 152.6,
+    "KOSPI": 6974.03,
+    "HSI_last": 24613.27,
+    "brent": 102.56,
+    "wti": 92.97
+  },
+  "wake_needed": false,
+  "notify_user": false,
+  "run_id": "20261001T180937-c6188b38",
+  "mac_sync_note": "CopyFromBox tarball + extract to /Users/sargrass/invest-watch; verified daily lead + 000660.KS ₩1840000"
+}

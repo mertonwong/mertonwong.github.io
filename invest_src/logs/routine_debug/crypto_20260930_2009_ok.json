@@ -1,0 +1,57 @@
+{
+  "routine": "加密货币价格触及检查",
+  "event": "ok",
+  "phase": "ok",
+  "status": "ok",
+  "session": "crypto",
+  "ts_pt": "2026-09-30T20:09:00-07:00",
+  "run_id": "crypto_20260930_2009",
+  "btc": 83420.795,
+  "eth": 2684.755,
+  "vs_AB": "≫B76k/A71k",
+  "price_vs_B": "above",
+  "etf_latest_full": {
+    "date": "2026-09-29",
+    "btc_m": 66.2,
+    "eth_m": -2.8,
+    "sep30": "partial_IBIT_dash_FBTC-125.6_BITB-13.6_total-139.2_eth_ETHA_ETHB_dash_total-59.6_OMIT"
+  },
+  "ahr999": {
+    "value": 0.5541,
+    "as_of": "2026-09-29",
+    "streak_dca": 41,
+    "new_print": false,
+    "ma200": 71237.64,
+    "close": 83663.66
+  },
+  "crypto_fg": {
+    "value": 74,
+    "classification": "Greed",
+    "prior": 71
+  },
+  "oil_yahoo": {
+    "brent": 97.35,
+    "wti": 89.59
+  },
+  "material_updates": false,
+  "material_updates_why": "same FULL ETF day 9/29; same ahr999 UTC 9/29; FG74 still Greed; price ≫B; no thesis news",
+  "alert": false,
+  "alert_needed": false,
+  "thesis_targets_changed": false,
+  "daily_rewritten": false,
+  "mac_sync": "OK",
+  "mac_sync_detail": "WCs-MacBook-Pro connected=true; CopyFromBox+extract --strip-components=1 /Users/sargrass/invest-watch",
+  "wake_parent": false,
+  "files_touched": [
+    "/workspace/invest/watchlist/BTC.json",
+    "/workspace/invest/market/btc_ahr999.json",
+    "/workspace/invest/market/sentiment.json",
+    "/workspace/invest/logs/entries.jsonl",
+    "/workspace/invest/logs/2026-09-30.md",
+    "/workspace/invest/logs/routine_debug/crypto_20260930_2009_start.json",
+    "/workspace/invest/logs/routine_debug/crypto_20260930_2009_ok.json",
+    "/workspace/invest-watch-bundle.tgz",
+    "/Users/sargrass/invest-watch (Mac mirror)"
+  ],
+  "summary": "Crypto 20:09 PT quiet: BTC$83421/ETH$2685 ≫B76k; ETF latest full still 9/29 +66.2/-2.8; 9/30 partial OMIT; ahr999 UTC9/29 0.5541×41; FG74; no material; daily not rewritten; Mac sync OK; alert=false"
+}

@@ -1,0 +1,164 @@
+{
+  "ts": "2026-10-02T12:08:00-07:00",
+  "ts_pt": "2026-10-02 12:08 PT",
+  "routine": "美股时段盯盘",
+  "session": "OPEN",
+  "run_id": "us_cash_20261002_1205",
+  "debug_run_id": "20261002T120605-f31ce005",
+  "clock_pt": "2026-10-02T12:08 PT",
+  "wake_parent": true,
+  "wake_parent_recommended": true,
+  "alert": true,
+  "alert_needed": true,
+  "realert": [
+    "APP",
+    "PDD",
+    "NFLX",
+    "AVGO"
+  ],
+  "deduped": [
+    "LEGN"
+  ],
+  "out": [
+    "BRK.B",
+    "SNPS",
+    "COHR",
+    "VRT",
+    "VICR",
+    "TSLA"
+  ],
+  "material_updates": [],
+  "buy_zone": {
+    "NEW": [],
+    "REALERT": [
+      "APP",
+      "PDD",
+      "NFLX",
+      "AVGO"
+    ],
+    "DEDUPED": [
+      "LEGN"
+    ],
+    "OUT": [
+      "BRK.B",
+      "SNPS",
+      "COHR",
+      "VRT",
+      "VICR",
+      "TSLA"
+    ]
+  },
+  "buy_zone_detail": {
+    "REALERT": [
+      {
+        "ticker": "APP",
+        "price": 271.58,
+        "vs": "B310",
+        "reason": "window_expired_vs_10:03",
+        "last_alert_price": 271.85,
+        "worse_pct": 0.1,
+        "hrs_since_alert": 2.08,
+        "chg_pct": -3.46
+      },
+      {
+        "ticker": "PDD",
+        "price": 75.22,
+        "vs": "A82",
+        "reason": "window_expired_vs_10:03",
+        "last_alert_price": 75.3,
+        "worse_pct": 0.11,
+        "hrs_since_alert": 2.08,
+        "chg_pct": -1.67
+      },
+      {
+        "ticker": "NFLX",
+        "price": 67.09,
+        "vs": "B72",
+        "reason": "window_expired_vs_10:03",
+        "last_alert_price": 66.98,
+        "worse_pct": -0.16,
+        "hrs_since_alert": 2.08,
+        "chg_pct": -1.12
+      },
+      {
+        "ticker": "AVGO",
+        "price": 355.26,
+        "vs": "B370",
+        "reason": "window_expired_vs_10:03",
+        "last_alert_price": 353.97,
+        "worse_pct": -0.36,
+        "hrs_since_alert": 2.08,
+        "chg_pct": 3.38
+      }
+    ],
+    "DEDUPED": [
+      {
+        "ticker": "LEGN",
+        "price": 18.62,
+        "vs": "B20",
+        "last_alert_price": 18.74,
+        "worse_pct": 0.64,
+        "hrs_since_alert": 0.9,
+        "chg_pct": -3.62
+      }
+    ],
+    "OUT": [
+      {
+        "ticker": "BRK.B",
+        "price": 502.54,
+        "vs": "B500"
+      },
+      {
+        "ticker": "SNPS",
+        "price": 487.38,
+        "vs": "B415"
+      },
+      {
+        "ticker": "COHR",
+        "price": 335.89,
+        "vs": "B280",
+        "chg_pct": 5.23
+      },
+      {
+        "ticker": "VRT",
+        "price": 251.94,
+        "vs": "B236"
+      },
+      {
+        "ticker": "VICR",
+        "price": 310.97,
+        "vs": "B250"
+      },
+      {
+        "ticker": "TSLA",
+        "price": 372.62,
+        "vs": "B340",
+        "chg_pct": 5.23
+      }
+    ]
+  },
+  "indices": {
+    "SPX": 7719.24,
+    "IXIC": 27171.04,
+    "NDX": 30784.39,
+    "VIX": 15.53,
+    "FG": 31,
+    "brent": 102.43,
+    "wti": 91.23,
+    "tnx": 5.281,
+    "hy_oas_bp": 324
+  },
+  "bdc_quotes": {
+    "ARCC": 18.86,
+    "OBDC": 10.32,
+    "FSK": 11.02,
+    "OWL": 9.15
+  },
+  "sources": [
+    "Yahoo chart v8",
+    "CNBC oil/VIX/10Y",
+    "feargreedmeter FG31",
+    "FRED HY OAS 10/1"
+  ],
+  "mac_sync": "OK"
+}

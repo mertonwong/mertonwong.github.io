@@ -1,0 +1,35 @@
+{
+  "clock": "00:04 PT",
+  "session": "KR CLOSED · HK HOLIDAY · A HOLIDAY",
+  "alert_needed": false,
+  "buy_zone_alerted": [],
+  "holiday_suppressed": [
+    "0700.HK",
+    "0883.HK"
+  ],
+  "out_of_zone": [
+    "000660.KS",
+    "9992.HK",
+    "600519.SS"
+  ],
+  "material_updates": [
+    "0700.HK Oracle SEA lease ~$7B"
+  ],
+  "daily_rewritten": true,
+  "mac_sync": "OK",
+  "mac_path": "/Users/sargrass/invest-watch",
+  "prices": {
+    "000660.KS": 1825000,
+    "0700.HK": 431.0,
+    "0883.HK": 23.96,
+    "600519.SS": 1258.62,
+    "9992.HK": 152.6,
+    "KOSPI": 6971.35,
+    "brent": 98.28,
+    "wti": 90.54,
+    "tnx": 5.293
+  },
+  "wake_needed": false,
+  "notify_user": false,
+  "run_id": "asia_20261001_0004"
+}

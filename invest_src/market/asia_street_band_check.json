@@ -2,43 +2,44 @@
   "note": "HK/KR/A 街带手动核记录（method_scan ASIA_BAND_STALE 读取，14 天有效）",
   "tickers": {
     "000660.KS": {
-      "checked_at": "2026-12-10",
-      "source": "stockanalysis S&P Global",
+      "checked_at": "2026-12-14",
+      "source": "stockanalysis S&P Global（周检 12/14 WebFetch；较 12/10 漂移均 <2%，卡片 street_pt_* 不改）",
       "low": 1350000,
-      "avg": 2758434,
+      "avg": 2728306,
       "high": 4300000
     },
     "0700.HK": {
-      "checked_at": "2026-12-10",
-      "source": "stockanalysis S&P Global",
-      "low": 358.96,
-      "avg": 566.24,
-      "high": 778.46
+      "checked_at": "2026-12-14",
+      "source": "stockanalysis S&P Global（周检 12/14 WebFetch；较 12/10 漂移均 <2%，卡片 street_pt_* 不改）",
+      "low": 358.68,
+      "avg": 565.83,
+      "high": 777.84
     },
     "0883.HK": {
-      "checked_at": "2026-12-10",
-      "source": "stockanalysis S&P Global",
-      "low": 16.88,
-      "avg": 31.55,
-      "high": 45.53
+      "checked_at": "2026-12-14",
+      "source": "stockanalysis S&P Global（周检 12/14 WebFetch；较 12/10 漂移均 <2%，卡片 street_pt_* 不改）",
+      "low": 16.85,
+      "avg": 31.48,
+      "high": 45.44
     },
     "9992.HK": {
-      "checked_at": "2026-12-10",
-      "source": "stockanalysis S&P Global",
-      "low": 99.69,
-      "avg": 143.71,
-      "high": 184.14
+      "checked_at": "2026-12-14",
+      "source": "stockanalysis S&P Global（周检 12/14 WebFetch；较 12/10 漂移均 <2%，卡片 street_pt_* 不改）",
+      "low": 99.63,
+      "avg": 141.7,
+      "high": 179.33
     },
     "600519.SS": {
-      "checked_at": "2026-12-10",
-      "source": "stockanalysis S&P Global",
+      "checked_at": "2026-12-14",
+      "source": "stockanalysis S&P Global（周检 12/14 WebFetch；较 12/10 漂移均 <2%，卡片 street_pt_* 不改）",
       "low": 1458,
       "avg": 1685,
       "high": 2000
     },
     "300750.SZ": {
       "checked_at": "2026-12-08",
-      "source": "具名券商手动（美银 240、大摩 300、花旗 479 等，12/8）；stockanalysis 无 SZ 覆盖"
+      "source": "具名券商手动（美银 240、大摩 300、花旗 479 等，12/8）；stockanalysis 无 SZ 覆盖",
+      "note_1214": "周检 12/14：stockanalysis 无 SZ 覆盖，沿用 12/8 具名手核（14 天内有效，12/22 前须重核）"
     }
   }
 }

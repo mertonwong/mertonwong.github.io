@@ -1,0 +1,11 @@
+{
+  "routine": "us_cash",
+  "event": "ok",
+  "ts": "2026-09-23T08:50:30-07:00",
+  "summary": "SNPS re-enter ≤B ALERT; NFLX/PDD/AVGO/LEGN DEDUPE; APP out; HY268 quiet; daily rewritten; mac DEFERRED; wake_parent true",
+  "wake_parent": true,
+  "mac_sync": "DEFERRED",
+  "alert": [
+    "SNPS"
+  ]
+}

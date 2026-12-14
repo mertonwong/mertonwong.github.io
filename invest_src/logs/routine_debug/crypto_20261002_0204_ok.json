@@ -1,0 +1,61 @@
+{
+  "routine": "加密货币价格触及检查",
+  "event": "ok",
+  "phase": "ok",
+  "status": "ok",
+  "session": "crypto",
+  "ts_pt": "2026-10-02T02:04:00-07:00",
+  "run_id": "crypto_20261002_0204",
+  "btc": 86141.395,
+  "eth": 2748.725,
+  "vs_AB": "BTC ≫ B76k/A71k; ETH no target book",
+  "price_vs_B": "above",
+  "etf_latest_full": {
+    "date": "2026-10-01",
+    "btc_m": 102.7,
+    "eth_m": -55.4,
+    "prior": {
+      "date": "2026-09-30",
+      "btc_m": -148.7,
+      "eth_m": -59.6
+    },
+    "new": false,
+    "status": "full_settled_unchanged"
+  },
+  "ahr999": {
+    "value": 0.568,
+    "as_of": "2026-10-01",
+    "streak_dca": 43,
+    "new_print": false,
+    "ma200": 71355.6
+  },
+  "crypto_fg": {
+    "value": 72,
+    "classification": "Greed",
+    "prior": 74
+  },
+  "material_updates": false,
+  "material_updates_why": "none — ETF still 10/1 settled; ahr999 still UTC 10/1; price ≫B; news=noise",
+  "alert": false,
+  "alert_needed": false,
+  "notify_user": false,
+  "buy_zone_alert": false,
+  "daily_rewritten": false,
+  "daily_why": "crypto override quiet: no new settled ETF/ahr999 and price not ≤ target; Asia 01:09 owns daily",
+  "mac_sync": "DEFERRED",
+  "mac_sync_detail": "WCs-MacBook-Pro.local connected=false; bundle ready /workspace/invest-watch-bundle.tgz",
+  "wake_parent": false,
+  "files_touched": [
+    "/workspace/invest/watchlist/BTC.json",
+    "/workspace/invest/market/btc_ahr999.json",
+    "/workspace/invest/market/sentiment.json",
+    "/workspace/invest/logs/entries.jsonl",
+    "/workspace/invest/logs/2026-10-02.md",
+    "/workspace/invest/logs/entries/2026-10-02T02-04-00-crypto.md",
+    "/workspace/invest/logs/_poll_decision_20261002_0204.json",
+    "/workspace/invest/logs/routine_debug/crypto_20261002_0204_start.json",
+    "/workspace/invest/logs/routine_debug/crypto_20261002_0204_ok.json",
+    "/workspace/invest/logs/routine_debug/2026-10-02.jsonl",
+    "/workspace/invest-watch-bundle.tgz"
+  ]
+}

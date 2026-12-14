@@ -1,0 +1,20 @@
+{
+  "routine": "crypto",
+  "event": "ok",
+  "ts_pt": "2026-09-30T02:13:57-07:00",
+  "run_id": "crypto_20260930_0210",
+  "summary": {
+    "BTC": 83202.005,
+    "ETH": 2676.48,
+    "vs_B76k": "above",
+    "alert": false,
+    "FG": 71,
+    "ahr999": "0.5541 UTC 9/29 unchanged",
+    "farside_latest_full": "2026-09-29 BTC+66.2 ETH-2.8 unchanged",
+    "material_updates": false,
+    "daily_rewritten": false,
+    "card_updated": false,
+    "mac_sync": "DEFERRED",
+    "wake_needed": false
+  }
+}

@@ -1,0 +1,3 @@
+{"event": "start", "routine": "亚盘盯盘（港股+韩股+A股）", "run_id": "20261002T170744-336cc9cd", "ts": "2026-10-02T17:07:44.945177-07:00", "session": "asia", "note": "KR OPEN just; HK PREOPEN; A holiday 10/1-10/7"}
+{"ts": "2026-10-02T17:10:00-07:00", "run_id": "20261002T170744-336cc9cd", "event": "ok", "wake": false, "session": "KR CLOSED_WEEKEND · HK CLOSED_WEEKEND · A HOLIDAY"}
+{"ts": "2026-10-03T22:11:00-07:00", "run_id": "20261003T221007-5082c8da", "phase": "poll_summary", "wake_parent": false, "title_zh": "亚盘 · 周日午后 · 韩/港周末休 · A国庆休 · 无LIVE · 不提醒"}

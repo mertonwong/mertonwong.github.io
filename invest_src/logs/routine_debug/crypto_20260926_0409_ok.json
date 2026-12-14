@@ -1,0 +1,27 @@
+{
+  "routine": "加密货币价格触及检查",
+  "run_id": "20260926T040936-db09a8e9",
+  "status": "ok",
+  "ts_pt": "2026-09-26T04:10:00-07:00",
+  "btc": 84161.205,
+  "eth": 2686.275,
+  "vs_AB": "≫ B76k / A71k",
+  "alert_needed": false,
+  "material_updates": false,
+  "etf_latest_full": "2026-09-25 BTC +134.5 / ETH +87.0",
+  "etf_today_row": "none (weekend)",
+  "crypto_fg": {
+    "value": 74,
+    "label": "Greed"
+  },
+  "ahr999": {
+    "value": 0.564,
+    "as_of_utc": "2026-09-25",
+    "streak": 37
+  },
+  "oil": {
+    "brent": 104.32,
+    "wti": 92.44
+  },
+  "mac_sync": "DEFERRED"
+}

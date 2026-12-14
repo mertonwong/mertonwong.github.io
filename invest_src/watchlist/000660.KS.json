@@ -338,5 +338,11 @@
   "day_change_as_of": "2026-12-13T22:30:02-08:00",
   "last_checked_at": "2026-12-14T00:33:00-08:00",
   "last_checked_session": "asia_open",
-  "updated_at": "2026-11-09T17:00:23-08:00"
+  "updated_at": "2026-11-09T17:00:23-08:00",
+  "named_nodes": [
+    {
+      "date": "2026-12-17",
+      "label": "美光财报（上游）"
+    }
+  ]
 }

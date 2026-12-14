@@ -1,0 +1,27 @@
+{
+  "ts": "2026-09-24T17:07:00-07:00",
+  "phase": "ok",
+  "routine": "亚盘盯盘",
+  "wake_parent": false,
+  "mac_sync": "ok",
+  "alert": false,
+  "prices": {
+    "0700.HK": 438.4,
+    "0883.HK": 23.84,
+    "600519.SS": 1237,
+    "9992.HK": 151.1,
+    "000660.KS": 1862000
+  },
+  "buy_zone": {
+    "0700.HK": "DEDUPED",
+    "0883.HK": "DEDUPED",
+    "600519.SS": "DEDUPED",
+    "9992.HK": "OUT",
+    "000660.KS": "OUT"
+  },
+  "session_state": {
+    "HK": "PRE",
+    "A": "HOLIDAY",
+    "KR": "HOLIDAY"
+  }
+}

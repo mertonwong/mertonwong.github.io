@@ -1,0 +1,12 @@
+{
+  "routine": "加密货币价格触及检查",
+  "run_id": "crypto-20261014-0805",
+  "phase": "ok",
+  "ts": "2026-10-14T08:05:00-07:00",
+  "quiet": true,
+  "alert": false,
+  "mac_sync": "ok",
+  "btc": 81736.745,
+  "eth": 2428.52,
+  "pct_above_B": 7.55
+}

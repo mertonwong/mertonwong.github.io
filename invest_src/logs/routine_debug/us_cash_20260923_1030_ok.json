@@ -1,0 +1,79 @@
+{
+  "run_id": "us_cash_20260923_1030",
+  "routine": "us_cash",
+  "phase": "ok",
+  "ts": "2026-09-23T10:39:53-07:00",
+  "clock_pt": "2026-09-23T10:38:00-07:00",
+  "indices": {
+    "spx": 7703.48,
+    "ixic": 26903.59,
+    "ndx": 30406.37,
+    "vix": 15.36,
+    "fg": 35
+  },
+  "macro": {
+    "brent": 102.36,
+    "wti": 91.33,
+    "ust10y": 5.133,
+    "dxy": 101.196,
+    "gold": 4318.4,
+    "hy_oas_bp": 268
+  },
+  "buy_zone": {
+    "SNPS": {
+      "px": 414.5,
+      "A": 360,
+      "B": 415,
+      "status": "DEDUPE",
+      "last_alert": "2026-09-23T08:47",
+      "last_px": 413.775
+    },
+    "NFLX": {
+      "px": 71.71,
+      "A": 65,
+      "B": 72,
+      "status": "DEDUPE",
+      "last_alert": "2026-09-23T08:35",
+      "last_px": 71.585
+    },
+    "PDD": {
+      "px": 78.91,
+      "A": 82,
+      "B": 92,
+      "status": "DEDUPE",
+      "last_alert": "2026-09-23T07:51",
+      "last_px": 79.28
+    },
+    "AVGO": {
+      "px": 354.7,
+      "A": 300,
+      "B": 370,
+      "status": "DEDUPE",
+      "last_alert": "2026-09-23T07:51",
+      "last_px": 355.455
+    },
+    "LEGN": {
+      "px": 18.36,
+      "A": 14,
+      "B": 20,
+      "status": "DEDUPE",
+      "last_alert": "2026-09-23T07:51",
+      "last_px": 18.72
+    },
+    "APP": {
+      "px": 311.0,
+      "A": 250,
+      "B": 310,
+      "status": "OUT_FLAT",
+      "note": "~310.6–311.7 贴/略出B"
+    }
+  },
+  "material_updates": [],
+  "wake_parent": false,
+  "daily_rewritten": true,
+  "pc_severity": "watch",
+  "message": "quiet poll; 5 buy-zone DEDUPE; APP flat on B; no PC breach; daily rewritten",
+  "mac_sync": "DEFERRED",
+  "mac_sync_note": "WCs-MacBook-Pro.local offline; bundle /workspace/invest-watch-bundle.tgz ready",
+  "bundle": "/workspace/invest-watch-bundle.tgz"
+}

@@ -1,0 +1,30 @@
+{
+  "event": "ok",
+  "routine": "asia_poll",
+  "ts": "2026-09-24T23:07:00-07:00",
+  "run_id": "20260924T230557-05facc11",
+  "alert_needed": false,
+  "buy_zone_deduped": [
+    "0700.HK",
+    "0883.HK",
+    "600519.SS"
+  ],
+  "buy_zone_alerted": [],
+  "out": [
+    "9992.HK",
+    "000660.KS"
+  ],
+  "material_updates": [],
+  "daily_rewritten": true,
+  "session": "HK OPEN afternoon · A HOLIDAY · KR HOLIDAY",
+  "prices": {
+    "0700.HK": 434.2,
+    "0883.HK": 23.28,
+    "600519.SS": 1237.0,
+    "9992.HK": 152.2,
+    "000660.KS": 1862000.0,
+    "HSI": 24406.08,
+    "brent": 105.47,
+    "wti": 92.93
+  }
+}

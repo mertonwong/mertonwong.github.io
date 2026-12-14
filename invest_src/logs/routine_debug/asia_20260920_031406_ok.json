@@ -1,0 +1,9 @@
+{
+  "routine": "asia",
+  "event": "ok",
+  "ts": "2026-09-19T20:16:30-07:00",
+  "start_ref": "asia_20260920_031406_start.json",
+  "summary": "Asia evening poll ~20:13 PT: weekend closed Fri closes; hynix ₩1,857,000≫B; 0700 HK$419≤A & 0883 HK$23.6≤B DEDUPE vs 17:22 (weekend-static, not ≥2% worse); moutai ¥1257.12略>B; popmart HK$155.1>B; material none; kimpremium 55.5% critical no jump; private-credit as_of only HY OAS 270bp; daily rewritten; Mac sync DEFERRED (WCs-MacBook-Pro offline; bundle /workspace/invest-watch-bundle.tgz); WakeParent NO",
+  "mac_sync": "DEFERRED",
+  "wake_parent": false
+}

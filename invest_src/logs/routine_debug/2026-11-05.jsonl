@@ -1,0 +1,1 @@
+{"ts": "2026-11-05T06:20:00-08:00", "phase": "note", "routine": "HYPE 每日更新", "run_id": "20261105T0615-hype", "pid": null, "host": "grok-bot-vm", "message": "run 20261105T0615-hype: metrics ok, quote 81.50 (-3.49% 24h), quiet (Coinbase Prime HYPE derivs, Yan tokenized-stock tease, 11/6 unlock pending), card price-only, daily untouched, no alert", "error": null, "extra": {}}

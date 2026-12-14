@@ -1,0 +1,14 @@
+{
+  "event": "ok",
+  "routine": "韩股杠杆日更核对",
+  "ts": "2026-09-29T08:24:50-0700",
+  "iso": "2026-09-29T08:24PT",
+  "thermo_pct": 50.85,
+  "alert_level": "critical",
+  "alert_needed": false,
+  "source_as_of": "20260928",
+  "source_generated": "2026-09-29 21:30",
+  "liq_pct_rank": 9.0,
+  "stale_days": 1,
+  "archive": "/workspace/invest/market/kimpremium/summary_20260929_082450.json"
+}

@@ -1,0 +1,42 @@
+{
+  "routine": "加密货币价格触及检查",
+  "run_id": "20260927T1003",
+  "status": "ok",
+  "ts_pt": "2026-09-27T10:03:00-07:00",
+  "btc": 84451.225,
+  "eth": 2688.905,
+  "vs_AB": "≫B76k/A71k",
+  "etf_latest_full": {
+    "date": "2026-09-25",
+    "btc_m": 134.5,
+    "eth_m": 87.0,
+    "weekend_row_9_26": false,
+    "weekend_row_9_27": false
+  },
+  "ahr999": {
+    "value": 0.5674,
+    "as_of": "2026-09-26",
+    "streak": 38,
+    "new": false,
+    "ma200": 71037.78,
+    "close": 84433.1
+  },
+  "crypto_fg": {
+    "value": 70,
+    "class": "Greed",
+    "prior": 74
+  },
+  "oil": {
+    "brent": 104.32,
+    "wti": 92.44,
+    "note": "Fri settle reused"
+  },
+  "material_updates": false,
+  "material_updates_why": "same ETF FULL 9/25; same ahr999 UTC 9/26; FG flat 70; no thesis catalyst in news sweep",
+  "alert_needed": false,
+  "thesis_targets_changed": false,
+  "daily_rewritten": true,
+  "daily_path": "/workspace/invest/daily/2026-09-27.md",
+  "mac_sync": "DEFERRED",
+  "mac_sync_detail": "ListMachines WCs-MacBook-Pro connected=false; CopyFromBox skipped; bundle /workspace/invest-watch-bundle.tgz refreshed"
+}

@@ -1,0 +1,13 @@
+{
+  "ts": "2026-10-14T08:09:47-07:00",
+  "routine": "韩股杠杆日更核对",
+  "phase": "ok",
+  "run_id": "kr-lev-20261014-0809",
+  "alert_needed": true,
+  "thermo_pct": 54.44,
+  "alert_level": "critical",
+  "liq_pct_rank": 90.0,
+  "liq_5d_bn_krw": 257,
+  "source_as_of": "20261013",
+  "mac_sync": "ok"
+}

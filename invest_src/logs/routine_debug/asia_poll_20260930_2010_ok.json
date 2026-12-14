@@ -1,0 +1,40 @@
+{
+  "clock": "20:10 PT",
+  "session": "KR OPEN · HK HOLIDAY · A HOLIDAY",
+  "alert_needed": false,
+  "buy_zone_deduped": [],
+  "buy_zone_alerted": [],
+  "holiday_suppressed": [
+    "0700.HK",
+    "0883.HK",
+    "600519.SS"
+  ],
+  "out_of_zone": [
+    "000660.KS",
+    "9992.HK",
+    "600519.SS"
+  ],
+  "closed_no_alert": [
+    "0700.HK",
+    "0883.HK",
+    "600519.SS",
+    "9992.HK"
+  ],
+  "material_updates": [],
+  "daily_rewritten": true,
+  "mac_sync": "OK",
+  "prices": {
+    "000660.KS": 1806000.0,
+    "0700.HK": 431.0,
+    "0883.HK": 23.96,
+    "600519.SS": 1258.62,
+    "9992.HK": 152.6,
+    "KOSPI": 6897.86,
+    "brent": 97.3,
+    "wti": 89.6,
+    "tnx": 5.293
+  },
+  "wake_needed": false,
+  "run_id": "20260930T201114-70873aa6",
+  "mac_path": "/Users/sargrass/invest-watch"
+}

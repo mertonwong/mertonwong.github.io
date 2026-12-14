@@ -1,0 +1,2 @@
+{"ts": "2026-10-25T06:23:00-07:00", "phase": "sync", "routine": "HYPE 每日更新", "run_id": "20261025T061746-hype", "mac_sync": "PENDING", "note": "quiet run; metrics script ok (no errors); card price/metrics only"}
+{"ts": "2026-10-25T06:24:00-07:00", "phase": "sync", "routine": "HYPE 每日更新", "run_id": "20261025T061746-hype", "mac_sync": "DEFERRED", "note": "Mac offline; bundle rebuilt at /workspace/invest-watch-bundle.tgz"}

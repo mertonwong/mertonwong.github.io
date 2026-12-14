@@ -1,0 +1,29 @@
+{
+  "event": "ok",
+  "routine": "us_cash_poll",
+  "ts": "2026-09-29T11:10:30-07:00",
+  "clock": "2026-09-29T11:05 PT",
+  "run_id": "20260929T1103-us",
+  "session": "OPEN",
+  "wake_parent": true,
+  "buy_zone": {
+    "NEW": [],
+    "REALERT": [
+      "APP"
+    ],
+    "DEDUPED": [
+      "SNPS",
+      "PDD",
+      "NFLX",
+      "LEGN",
+      "AVGO"
+    ],
+    "OUT": [
+      "BRK.B",
+      "COHR"
+    ]
+  },
+  "mac_sync": "DEFERRED",
+  "mac_sync_reason": "WCs-MacBook-Pro connected=false after bundle ready; CopyFromBox unreachable",
+  "bundle": "/workspace/invest-watch-bundle.tgz"
+}

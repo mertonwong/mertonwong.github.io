@@ -1,0 +1,33 @@
+{
+  "event": "ok",
+  "routine": "asia_poll",
+  "ts": "2026-09-27T01:11:00-07:00",
+  "run_id": "20260927T011100-ca583a59",
+  "alert_needed": false,
+  "buy_zone_deduped": [
+    "0700.HK",
+    "0883.HK",
+    "600519.SS"
+  ],
+  "buy_zone_alerted": [],
+  "out": [
+    "9992.HK",
+    "000660.KS"
+  ],
+  "material_updates": [],
+  "daily_rewritten": true,
+  "session": "HK WEEKEND CLOSED · A HOLIDAY · KR Chuseok+WEEKEND",
+  "prices": {
+    "0700.HK": 436.6,
+    "0883.HK": 23.4,
+    "600519.SS": 1237.0,
+    "9992.HK": 152.1,
+    "000660.KS": 1862000.0,
+    "HSI": 24510.09,
+    "SSE": 3888.374,
+    "KOSPI": 7080.92,
+    "brent": 104.32,
+    "wti": 92.44
+  },
+  "mac_sync": "DEFERRED → WCs-MacBook-Pro connected=false; bundle refreshed"
+}

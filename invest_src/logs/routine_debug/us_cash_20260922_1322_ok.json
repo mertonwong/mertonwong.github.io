@@ -1,0 +1,9 @@
+{
+  "ts": "2026-09-22T13:22:09-07:00",
+  "phase": "ok",
+  "routine": "\u7f8e\u80a1\u65f6\u6bb5\u76ef\u76d8",
+  "run_id": "20260922T131820",
+  "message": "US cash CLOSE buy-zone ALERT\u00d74 wake YES Mac DEFERRED",
+  "wake_parent": true,
+  "mac_sync": "DEFERRED"
+}

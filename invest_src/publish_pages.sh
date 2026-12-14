@@ -16,7 +16,7 @@ if [ -f /workspace/invest/.RESTORE_LOCK ]; then echo "publish_pages: BLOCKED —
 #     - the newest local log entry (logs/entries.jsonl) is older than the newest live log entry
 #   Restore from the off-box backup branch instead (see RESTORE.md on branch invest-src-backup).
 # Off-box backup: after every publish (or no-op) the authoritative source is pushed to branch
-#   invest-src-backup (dir invest_src/) of the same repo. That branch is not the Pages source,
+#   invest-src-backup (dir invest_src/) of the same repo (since 2026-12-14 also logs/routine_debug/*.jsonl minus events.jsonl, so run-count audits survive box resets). That branch is not the Pages source,
 #   so it is never served and never rebuilds the site. Backup failure only warns.
 set -euo pipefail
 REPO_URL="https://github.com/mertonwong/mertonwong.github.io.git"
@@ -51,9 +51,9 @@ backup_src() {
   fi
   rm -rf "$BK/invest_src" && mkdir -p "$BK/invest_src"
   ( cd "$INVEST" && tar -cf - --exclude='__pycache__' --exclude='*.tmp' --exclude='*.pdf' --exclude='.*' \
-      --exclude='dashboard/SYNC_TO_MAC.md' \
+      --exclude='dashboard/SYNC_TO_MAC.md' --exclude='logs/routine_debug/events.jsonl' \
       watchlist analysis scripts dashboard market daily reflections skills_mirror \
-      ui_order.json TEMPLATE.json publish_pages.sh logs/entries.jsonl logs/SKILL.md.slim-20261018 2>/dev/null ) \
+      ui_order.json TEMPLATE.json publish_pages.sh logs/entries.jsonl logs/routine_debug logs/SKILL.md.slim-20261018 2>/dev/null ) \
     | tar -C "$BK/invest_src" -xf -
   cp "$INVEST/RESTORE_FROM_BACKUP.md" "$BK/RESTORE.md" 2>/dev/null
   gb add -A -- invest_src RESTORE.md >/dev/null

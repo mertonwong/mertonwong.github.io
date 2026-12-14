@@ -1,0 +1,65 @@
+{
+  "routine": "加密货币价格触及检查",
+  "event": "ok",
+  "phase": "ok",
+  "status": "ok",
+  "session": "crypto",
+  "ts_pt": "2026-10-03T20:05:00-07:00",
+  "run_id": "20261003T200526-723fdd7e",
+  "btc": 84793.595,
+  "eth": 2692.11,
+  "vs_AB": "BTC ≫ B76k/A71k; ETH no target book",
+  "price_vs_B": "above",
+  "etf_latest_full": {
+    "date": "2026-10-01",
+    "btc_m": 102.7,
+    "eth_m": -55.4,
+    "prior": {
+      "date": "2026-09-30",
+      "btc_m": -148.7,
+      "eth_m": -59.6
+    },
+    "new": false,
+    "status": "full_settled_unchanged",
+    "oct2_row": "IBIT_dash_total_31.7_ETHA_dash_total_-17.3_OMIT"
+  },
+  "ahr999": {
+    "value": 0.563,
+    "as_of": "2026-10-02",
+    "streak_dca": 44,
+    "new_print": false,
+    "ma200": 71408.19
+  },
+  "crypto_fg": {
+    "value": 65,
+    "classification": "Greed",
+    "prior": 72
+  },
+  "material_updates": false,
+  "material_updates_why": "none — ETF still 10/1 settled; ahr999 still UTC 10/2; price ≫B; FG65 still Greed; news=noise",
+  "alert": false,
+  "alert_needed": false,
+  "notify_user": false,
+  "buy_zone_alert": false,
+  "daily_rewritten": false,
+  "daily_why": "crypto override quiet: no new settled ETF/ahr999 and price not ≤ target; Asia 19:14 owns daily",
+  "mac_sync": "OK",
+  "mac_sync_detail": "WCs-MacBook-Pro.local connected=true; CopyFromBox+tar --strip-components=1 → /Users/sargrass/invest-watch; verified BTC last_price 84793.595 @20:05",
+  "mac_path": "/Users/sargrass/invest-watch",
+  "wake_parent": false,
+  "files_touched": [
+    "/workspace/invest/watchlist/BTC.json",
+    "/workspace/invest/market/btc_ahr999.json",
+    "/workspace/invest/market/sentiment.json",
+    "/workspace/invest/logs/entries.jsonl",
+    "/workspace/invest/logs/2026-10-03.md",
+    "/workspace/invest/logs/entries/2026-10-03T20-05-00-crypto.md",
+    "/workspace/invest/logs/_poll_decision_20261003_2005.json",
+    "/workspace/invest/logs/_poll_decision_20261003_2004.json",
+    "/workspace/invest/logs/routine_debug/crypto_20261003_2005_ok.json",
+    "/workspace/invest/logs/routine_debug/crypto_poll_ok.json",
+    "/workspace/invest/logs/routine_debug/2026-10-03.jsonl",
+    "/workspace/invest-watch-bundle.tgz",
+    "/Users/sargrass/invest-watch (Mac mirror)"
+  ]
+}

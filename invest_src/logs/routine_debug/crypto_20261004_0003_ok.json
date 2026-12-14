@@ -1,0 +1,12 @@
+{
+  "routine": "加密货币价格触及检查",
+  "run_id": "crypto_20261004_0003",
+  "phase": "ok",
+  "ts": "2026-10-04T00:05:00-07:00",
+  "btc": 85004.105,
+  "eth": 2695.45,
+  "ahr999_new_print": true,
+  "wake_parent": false,
+  "mac_sync": "DEFERRED",
+  "daily_rewritten": true
+}

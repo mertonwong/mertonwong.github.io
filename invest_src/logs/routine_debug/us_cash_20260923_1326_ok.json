@@ -1,0 +1,85 @@
+{
+  "run_id": "us_cash_20260923_1326",
+  "routine": "us_cash",
+  "phase": "ok",
+  "ts": "2026-09-23T13:30:00-07:00",
+  "clock_pt": "2026-09-23T13:30:00-07:00",
+  "session_state": "美股常规盘已收",
+  "indices": {
+    "spx": 7706.03,
+    "ixic": 26936.037,
+    "ndx": 30470.293,
+    "vix": 15.18,
+    "fg": 35
+  },
+  "macro": {
+    "brent": 103.68,
+    "wti": 92.77,
+    "ust10y": 5.108,
+    "dxy": 101.11,
+    "gold": 4319.7,
+    "hy_oas_bp": 268
+  },
+  "buy_zone": {
+    "APP": {
+      "px": 315.25,
+      "A": 250,
+      "B": 310,
+      "status": "OUT"
+    },
+    "AVGO": {
+      "px": 354.99,
+      "A": 300,
+      "B": 370,
+      "status": "DEDUPE"
+    },
+    "BRK.B": {
+      "px": 507.17,
+      "A": 470,
+      "B": 500,
+      "status": "OUT"
+    },
+    "LEGN": {
+      "px": 18.45,
+      "A": 14,
+      "B": 20,
+      "status": "DEDUPE"
+    },
+    "NFLX": {
+      "px": 71.36,
+      "A": 65,
+      "B": 72,
+      "status": "DEDUPE"
+    },
+    "PDD": {
+      "px": 79.2,
+      "A": 82,
+      "B": 92,
+      "status": "DEDUPE"
+    },
+    "SNPS": {
+      "px": 413.06,
+      "A": 360,
+      "B": 415,
+      "status": "DEDUPE"
+    }
+  },
+  "alerts": [],
+  "wake_parent": false,
+  "material_updates": [
+    "AVGO SASAC switch survey Bayes"
+  ],
+  "thesis_target_changes": [],
+  "narrative_movers_5_8pct": [],
+  "attribution": {
+    "地缘": "有",
+    "油价": "有",
+    "中美": "有",
+    "美债": "有",
+    "AI": "有",
+    "二阶": "有轻量"
+  },
+  "pc_severity": "watch",
+  "pc_breach": false,
+  "daily_rewritten": true
+}

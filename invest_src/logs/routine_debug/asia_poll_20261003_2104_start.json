@@ -1,0 +1,8 @@
+{
+  "event": "start",
+  "routine": "亚盘盯盘（港股+韩股+A股）",
+  "run_id": "20261003T210428-2361fdff",
+  "ts": "2026-10-03T21:04:00-07:00",
+  "session": "CLOSED_WEEKEND",
+  "note": "Sat 21:04 PT = Sun ~12:04 HKT / ~13:04 KST — weekend/holiday closed quiet poll; KR/HK CLOSED_WEEKEND; A CLOSED_HOLIDAY 10/1-10/7"
+}

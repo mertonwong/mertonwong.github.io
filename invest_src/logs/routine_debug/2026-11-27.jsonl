@@ -1,0 +1,2 @@
+{"ts": "2026-11-27T06:14:05-08:00", "phase": "start", "routine": "hype-daily", "run_id": "20261127T061405-07334538", "pid": 194920, "host": "grok-bot-vm-213752257", "message": "HYPE 每日更新开跑", "error": null, "extra": null}
+{"ts": "2026-11-27T06:15:27-08:00", "phase": "ok", "routine": "hype-daily", "run_id": "20261127T061405-07334538", "pid": 195600, "host": "grok-bot-vm-213752257", "message": "quiet; 66.07 ≤B68 deduped; no material news", "error": null, "extra": null}

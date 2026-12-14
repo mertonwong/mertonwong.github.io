@@ -1,0 +1,8 @@
+{
+  "event": "start",
+  "routine": "亚盘盯盘（港股+韩股+A股）",
+  "run_id": "20261002T170744-336cc9cd",
+  "ts": "2026-10-02T17:07:44.945177-07:00",
+  "session": "asia",
+  "note": "KR OPEN just; HK PREOPEN; A holiday 10/1-10/7"
+}

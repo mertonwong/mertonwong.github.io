@@ -1,0 +1,11 @@
+{
+  "routine": "asia",
+  "event": "ok",
+  "phase": "ok",
+  "ts": "2026-09-22T00:29:13-07:00",
+  "iso": "2026-09-22T00:29:13-07:00",
+  "run_id": "20260922_002557",
+  "summary": "Asia ~00:28 PT HK OPEN A/KR closed: 腾讯450≤A/B DEDUPED(+4.7% vs 17:29@430); 中海油23.68≤B DEDUPED; 海力士184万≫B; 茅台1253.8略>B; popmart153.7>B; KOSPI7018/+0.15% HSI25070/+1.29% SSE3952/+1.03%; kimpremium54.5% no jump; material none; daily rewritten; wake_parent NO; mac OK (WCs-MacBook-Pro)",
+  "mac_sync": "OK",
+  "alert_needed": false
+}

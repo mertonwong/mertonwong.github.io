@@ -1,0 +1,43 @@
+{
+  "routine": "加密货币价格触及检查",
+  "phase": "ok",
+  "status": "ok",
+  "run_id": "20260928T101557-4a1c6d63",
+  "ts": "2026-09-28T10:15:00-07:00",
+  "ts_pt": "2026-09-28T10:15:00-07:00",
+  "btc": 84232.455,
+  "eth": 2716.83,
+  "vs_AB": "≫B76k/A71k",
+  "etf_latest_full": {
+    "date": "2026-09-25",
+    "btc_m": 134.5,
+    "eth_m": 87.0,
+    "weekend_row_9_26": false,
+    "weekend_row_9_27": false,
+    "sep28_row": "dashes_total_0.0_omitted"
+  },
+  "ahr999": {
+    "value": 0.5668,
+    "as_of": "2026-09-27",
+    "streak": 39,
+    "new": false,
+    "ma200": 71109.18,
+    "close": 84472.0
+  },
+  "crypto_fg": {
+    "value": 74,
+    "class": "Greed",
+    "prior": 70
+  },
+  "oil": {
+    "brent": 98.07,
+    "wti": 93.06,
+    "source": "Yahoo US cash ~10:13 PT"
+  },
+  "material_updates": false,
+  "alert": false,
+  "alert_needed": false,
+  "thesis_targets_changed": false,
+  "daily_rewritten": true,
+  "mac_sync": "DEFERRED"
+}

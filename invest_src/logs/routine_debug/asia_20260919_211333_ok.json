@@ -1,0 +1,19 @@
+{
+  "routine": "asia",
+  "phase": "ok",
+  "ts": "2026-09-19T21:15:00-07:00",
+  "run_id": "asia_20260919_211333",
+  "extra": {
+    "session": "asia",
+    "clock_pt": "~21:13 PT",
+    "session_state": "asia_weekend_closed_fri_closes",
+    "alert": false,
+    "deduped": [
+      "0700.HK",
+      "0883.HK"
+    ],
+    "material_updates": [],
+    "mac_sync": "DEFERRED",
+    "wake_parent": false
+  }
+}

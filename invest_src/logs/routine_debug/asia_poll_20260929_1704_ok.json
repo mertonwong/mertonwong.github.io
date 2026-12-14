@@ -1,0 +1,42 @@
+{
+  "event": "ok",
+  "routine": "asia_poll",
+  "ts": "2026-09-29T17:06:00-07:00",
+  "run_id": "asia_20260929_1704",
+  "session": "KR OPEN · HK/A CLOSED pre-open",
+  "clock": "2026-09-29T17:06 PT",
+  "alert_needed": false,
+  "buy_zone_deduped": [],
+  "buy_zone_suppressed_closed": [
+    "0700.HK",
+    "0883.HK",
+    "600519.SS"
+  ],
+  "buy_zone_alerted": [],
+  "alerts": [],
+  "out": [
+    "000660.KS",
+    "9992.HK"
+  ],
+  "material_updates": [],
+  "daily_rewritten": true,
+  "daily_lead": "9/29 17:06 PT · 亚盘 · 韩股 OPEN · 港股/A股未开",
+  "prices": {
+    "000660.KS": 1795000.0,
+    "0700.HK": 432.0,
+    "0883.HK": 23.7,
+    "600519.SS": 1235.58,
+    "9992.HK": 154.6,
+    "KOSPI": 6932.27,
+    "HSI": 24523.57,
+    "SSE": 3830.451,
+    "brent": 95.92,
+    "wti": 89.16
+  },
+  "mac_sync": "DEFERRED → WCs-MacBook-Pro connected=false; bundle ready /workspace/invest-watch-bundle.tgz",
+  "wake_needed": false,
+  "wake_parent": false,
+  "note": "Closed-market rule: HK/A prior-close ≤B/A quiet-only; KR live ≫B no alert",
+  "mac_sync_bundle": "/workspace/invest-watch-bundle.tgz",
+  "finished_at": "2026-09-29T17:08:00-07:00"
+}

@@ -1,0 +1,4 @@
+{"ts": "2026-10-10T10:12:57.037396-07:00", "event": "start", "routine": "crypto_poll", "note": "2026-10-10 ~10:12 PT scheduled crypto price-touch"}
+{"ts": "2026-10-10T12:10:00-07:00", "event": "ok", "routine": "crypto_poll", "note": "quiet price-only; no alert; daily skip", "btc": 82951.265, "eth": 2510.475, "pct_above_b": 9.15}
+{"ts": "2026-10-10T18:13:00-07:00", "event": "ok", "routine": "crypto_poll", "note": "quiet price-only; FG61; no alert; daily skip", "btc": 82893.855, "eth": 2503.985, "pct_above_b": 9.07}
+{"ts": "2026-10-10T22:08:00-07:00", "event": "ok", "routine": "crypto_poll", "note": "quiet price-only; FG61; no alert; daily skip; Mac DEFERRED", "btc": 82967.925, "eth": 2506.785, "pct_above_b": 9.17, "run_id": "20261010T220734-63510ad6"}

@@ -1,0 +1,187 @@
+{
+  "ts": "2026-10-02T11:14:00-07:00",
+  "ts_pt": "2026-10-02 11:14 PT",
+  "routine": "美股时段盯盘",
+  "session": "OPEN",
+  "run_id": "us_cash_20261002_1110",
+  "debug_run_id": "us_cash_20261002_1110",
+  "clock_pt": "2026-10-02T11:14 PT",
+  "wake_parent": true,
+  "wake_parent_recommended": true,
+  "alert": true,
+  "alert_needed": true,
+  "realert": [
+    "LEGN"
+  ],
+  "deduped": [
+    "APP",
+    "PDD",
+    "NFLX",
+    "AVGO"
+  ],
+  "out": [
+    "BRK.B",
+    "SNPS",
+    "COHR",
+    "VRT",
+    "VICR",
+    "TSLA"
+  ],
+  "material_updates": [],
+  "buy_zone": {
+    "NEW": [],
+    "REALERT": [
+      "LEGN"
+    ],
+    "DEDUPED": [
+      "APP",
+      "PDD",
+      "NFLX",
+      "AVGO"
+    ],
+    "OUT": [
+      "BRK.B",
+      "SNPS",
+      "COHR",
+      "VRT",
+      "VICR",
+      "TSLA"
+    ]
+  },
+  "buy_zone_detail": {
+    "REALERT": [
+      {
+        "ticker": "LEGN",
+        "price": 18.74,
+        "vs": "B20",
+        "reason": "window_expired_vs_09:08",
+        "last_alert_price": 18.97,
+        "worse_pct": 1.21,
+        "hrs_since_alert": 2.1,
+        "chg_pct": -3.0
+      }
+    ],
+    "DEDUPED": [
+      {
+        "ticker": "APP",
+        "price": 271.44,
+        "vs": "B310",
+        "last_alert_price": 271.85,
+        "worse_pct": 0.15,
+        "hrs_since_alert": 1.18
+      },
+      {
+        "ticker": "PDD",
+        "price": 75.32,
+        "vs": "A82",
+        "last_alert_price": 75.3,
+        "worse_pct": -0.03,
+        "hrs_since_alert": 1.18
+      },
+      {
+        "ticker": "NFLX",
+        "price": 67.0,
+        "vs": "B72",
+        "last_alert_price": 66.98,
+        "worse_pct": -0.03,
+        "hrs_since_alert": 1.18
+      },
+      {
+        "ticker": "AVGO",
+        "price": 354.22,
+        "vs": "B370",
+        "last_alert_price": 353.97,
+        "worse_pct": -0.07,
+        "hrs_since_alert": 1.18
+      }
+    ],
+    "OUT": [
+      {
+        "ticker": "BRK.B",
+        "price": 502.77,
+        "vs": "B500"
+      },
+      {
+        "ticker": "SNPS",
+        "price": 487.29,
+        "vs": "B415"
+      },
+      {
+        "ticker": "COHR",
+        "price": 334.47,
+        "vs": "B280"
+      },
+      {
+        "ticker": "VRT",
+        "price": 251.43,
+        "vs": "B236"
+      },
+      {
+        "ticker": "VICR",
+        "price": 310.02,
+        "vs": "B250"
+      },
+      {
+        "ticker": "TSLA",
+        "price": 371.29,
+        "vs": "B340"
+      }
+    ]
+  },
+  "macro": {
+    "spx": 7719.94,
+    "ndx": 30794.959,
+    "ixic": 27178.414,
+    "vix": 15.6,
+    "fg": 31,
+    "brent": 102.76,
+    "wti": 91.56,
+    "tnx": 5.277,
+    "hy_oas_bp": 324
+  },
+  "macro_one_liner": "SPX~7720/+0.70% NDX~30795/+0.96% IXIC~27178/+1.14% VIX~15.6/-4.8% FG31 Fear; Brent/WTI~102.76/91.56; 10Y~5.277%; soft NFP digested, Nasdaq near-record, oil/G7 release standing",
+  "prices": {
+    "APP": 271.44,
+    "PDD": 75.32,
+    "NFLX": 67.0,
+    "AVGO": 354.22,
+    "LEGN": 18.74,
+    "BRK.B": 502.77,
+    "SNPS": 487.29,
+    "COHR": 334.47,
+    "VRT": 251.43,
+    "VICR": 310.02,
+    "TSLA": 371.29,
+    "ARM": 308.96,
+    "NBIS": 243.38,
+    "LITE": 1086.85
+  },
+  "hy_oas_bp": 324,
+  "pc": {
+    "severity": "watch",
+    "hy_oas_bp": 324,
+    "hy_oas_as_of": "2026-10-01",
+    "glance": "as_of_only"
+  },
+  "bdc_quotes": {
+    "ARCC": 18.83,
+    "OBDC": 10.31,
+    "FSK": 11.0,
+    "OWL": 9.18
+  },
+  "alert_text_zh": [
+    "【买区提醒】传奇生物约 $18.74 ≤B20——CARTITUDE-2 五年耐久数据已入卡；距早盘提醒窗口已过，仍在操作轨，按纪律分批；不改 A14/B20。"
+  ],
+  "mac_sync": "DEFERRED",
+  "mac_sync_detail": "ListMachines WCs-MacBook-Pro.local connected=false; will pack bundle; no CopyFromBox",
+  "daily_rewritten": true,
+  "daily_path": "/workspace/invest/daily/2026-10-02.md",
+  "notes": "LEGN REALERT after ~2.1h vs 09:08 $18.97 (worse ~1.2%<2% but window expired). APP/PDD/NFLX/AVGO still within ~1.2h of 10:03 → DEDUPED. No new material thesis. HY OAS 324bp FRED 10/1 as_of-only. Mac offline → DEFERRED.",
+  "sources": [
+    "CNBC quotes",
+    "feargreedmeter",
+    "CNN FG~32",
+    "FRED BAMLH0A0HYM2 CSV 10/1=3.24",
+    "Yahoo APP chart spot-check"
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "routine": "加密货币价格触及检查",
+  "event": "ok",
+  "phase": "ok",
+  "status": "ok",
+  "session": "crypto",
+  "ts_pt": "2026-10-10T04:07:00-07:00",
+  "run_id": "20261010T040801-32fcd8bc",
+  "btc": 82759.725,
+  "eth": 2493.365,
+  "vs_AB": "BTC ≫ B76k/A71k (+8.89% vs B)",
+  "price_vs_B": "above",
+  "etf_latest_full": {
+    "date": "2026-10-09",
+    "btc_m": 21.1,
+    "eth_m": -56.1,
+    "new": false,
+    "oct10_row": "none_weekend"
+  },
+  "ahr999": {
+    "date": "2026-10-09",
+    "value": 0.531,
+    "streak_dca": 51,
+    "new": false
+  },
+  "crypto_fg": 64,
+  "material_updates": [],
+  "alert": false,
+  "daily_rewritten": false,
+  "card_note": "price_only",
+  "wake_parent": false,
+  "mac_sync": "DEFERRED",
+  "mac_sync_note": "Mac offline (connected=false); bundle ready"
+}

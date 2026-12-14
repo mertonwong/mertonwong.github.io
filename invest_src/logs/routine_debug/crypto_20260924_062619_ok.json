@@ -1,0 +1,30 @@
+{
+  "ts": "2026-09-24T06:26:19-07:00",
+  "phase": "ok",
+  "routine": "加密货币价格触及检查",
+  "run_id": "20260924T062321-f602a093",
+  "session": "crypto",
+  "message": "quiet BTC 83778>>B76k; ETF still 9/23 full; 9/24 placeholder dashes; ahr999 0.5704x35; FG71; Mac FAIL; WakeParent NO",
+  "error": null,
+  "wake_parent": false,
+  "mac_sync": "FAIL",
+  "extra": {
+    "alert": false,
+    "buy_zone": false,
+    "material_updates": [],
+    "btc": 83777.775,
+    "eth": 2661.96,
+    "etf_full": "2026-09-23",
+    "btc_m": 346.9,
+    "eth_m": 104.5,
+    "sep24": "placeholder_dashes",
+    "ahr999": 0.5704,
+    "streak": 35,
+    "fg": 71,
+    "brent": 99.63,
+    "wti": 93.61,
+    "tnx": 5.104,
+    "mac_sync": "FAIL",
+    "wake_parent": false
+  }
+}

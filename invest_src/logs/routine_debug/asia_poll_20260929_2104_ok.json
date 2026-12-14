@@ -1,0 +1,44 @@
+{
+  "event": "ok",
+  "routine": "asia_poll",
+  "ts": "2026-09-29T21:05:00-07:00",
+  "run_id": "20260929T210431-0089f58d",
+  "session": "KR OPEN · HK OPEN（午休） · A OPEN（午休）",
+  "clock": "2026-09-29T21:05 PT",
+  "alert_needed": false,
+  "buy_zone_deduped": [
+    "0700.HK",
+    "0883.HK",
+    "600519.SS"
+  ],
+  "buy_zone_suppressed_closed": [],
+  "buy_zone_alerted": [],
+  "alerts": [],
+  "out": [
+    "000660.KS",
+    "9992.HK"
+  ],
+  "material_updates": [],
+  "daily_rewritten": true,
+  "daily_lead": "9/29 21:05 PT · 亚盘 · 韩股 OPEN · 港股/A股 OPEN（午休）",
+  "prices": {
+    "000660.KS": 1784000.0,
+    "0700.HK": 427.0,
+    "0883.HK": 23.62,
+    "600519.SS": 1240.99,
+    "9992.HK": 151.9,
+    "KOSPI": 6847.55,
+    "HSI": 24495.89,
+    "SSE": 3840.83,
+    "brent": 96.56,
+    "wti": 89.78
+  },
+  "mac_sync": "OK → WCs-MacBook-Pro /Users/sargrass/invest-watch",
+  "mac_sync_bundle": "/workspace/invest-watch-bundle.tgz",
+  "wake_needed": false,
+  "wake_parent": false,
+  "note": "Same-session 2h dedupe: 0700/0883/600519 still ≤A/B; ~2h01m past 19:03; price flat/not worsened ≥2% vs last_alert (427 vs 425.4; 23.62 vs 23.6; 1240.99 vs 1237.27); no new catalyst. HK/A lunch — using pre-lunch LIVE. hynix/Pop Mart out. No user alert.",
+  "finished_at": "2026-09-29T21:07:00-07:00",
+  "alert_payload": null,
+  "thesis_target_changes": []
+}

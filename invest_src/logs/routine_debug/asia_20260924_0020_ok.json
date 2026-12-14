@@ -1,0 +1,11 @@
+{
+  "routine": "asia",
+  "event": "ok",
+  "phase": "ok",
+  "ts": "2026-09-24T00:20:20-07:00",
+  "iso": "2026-09-24T00:20:20-07:00",
+  "run_id": "20260924T002020-cdee5a53",
+  "summary": "Asia ~00:19 PT HK late OPEN A closed KR Chuseok: 腾讯437.2≤A ALERT; 中海油23.9≤B ALERT; 茅台1237≤B ALERT (~2.07h vs 22:16); 9992>B; 海力士≫B; kimpremium52.7% no jump; material none; daily rewritten; wake_parent YES; mac OK (WCs-MacBook-Pro)",
+  "mac_sync": "OK",
+  "alert_needed": true
+}

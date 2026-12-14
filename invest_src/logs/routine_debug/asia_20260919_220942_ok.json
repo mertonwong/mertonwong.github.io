@@ -1,0 +1,18 @@
+{
+  "phase": "ok",
+  "routine": "asia",
+  "ts": "2026-09-19T22:12:11-07:00",
+  "run_id": "asia-20260919-2211PT",
+  "start_ref": "asia_20260919_220942_start.json",
+  "clock_pt": "~22:11 PT",
+  "session_state": "asia_weekend_closed_fri_closes",
+  "wake_parent": false,
+  "alert": false,
+  "material_updates": [],
+  "buy_zone_deduped": [
+    "0700.HK",
+    "0883.HK"
+  ],
+  "mac_sync": "DEFERRED",
+  "daily": "/workspace/invest/daily/2026-09-19.md"
+}

@@ -27,7 +27,7 @@
   ],
   "last_price": 367.13,
   "last_price_at": "2026-12-14T06:46:28-08:00",
-  "last_analysis_at": "2026-12-07T05:50:00-08:00",
+  "last_analysis_at": "2026-12-08T05:50:00-08:00",
   "analysis_summary": "2026-12-07 合并谈判终止（8-K），签约分支移除；溢价从未进 base，情景 30/40/20/10 与 A200/B340 维持。",
   "latest_verdict": "与 SpaceX 合并谈判终止后，卖方开始只按独立业务定价，法巴降至跑输大盘，理由是未来几年数百亿美元的现金消耗和 AI 进展兑现风险。基准估值从未计入合并溢价，判断不变。下一个硬节点是12月15日欧盟 FSD 全境批准表决，通过会改善欧洲需求，否决则可能波及现有12国的 FSD 准入。",
   "updates": [
@@ -185,5 +185,11 @@
   "street_pt_low_pinned": true,
   "street_pt_as_of": "2026-12-10",
   "last_checked_at": "2026-12-11T13:20:00-08:00",
-  "last_checked_session": "us_close"
+  "last_checked_session": "us_close",
+  "named_nodes": [
+    {
+      "date": "2026-12-15",
+      "label": "欧盟TCMV FSD表决（可能投票）"
+    }
+  ]
 }
