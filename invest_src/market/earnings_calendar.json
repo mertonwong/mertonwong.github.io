@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-15T05:48",
+ "as_of": "2026-12-15T13:20",
  "upcoming": [
   {
    "ticker": "NVDA",
@@ -19,7 +19,7 @@
   {
    "ticker": "TSLA",
    "date": "2026-12-15",
-   "time": "node:欧盟TCMV FSD表决（可能投票）"
+   "time": "node:欧盟TCMV FSD表决（已通过，欧委会1月正式决定）"
   }
  ],
  "recent": [
