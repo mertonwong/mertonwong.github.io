@@ -1,56 +1,56 @@
 {
-  "as_of": "2026-12-15T06:55:00-08:00",
-  "session": "us_open",
+  "as_of": "2026-12-15T10:05:00-08:00",
+  "session": "us_mid",
   "fear_greed": {
-    "value": 26,
-    "classification": "Fear",
-    "label": "Fear",
-    "as_of": "2026-12-15T06:55:00-08:00",
-    "source": "CNN graphdata 14:32 UTC",
+    "value": 23,
+    "classification": "Extreme Fear",
+    "label": "Extreme Fear",
+    "as_of": "2026-12-15T10:05:00-08:00",
+    "source": "CNN graphdata 17:56 UTC",
     "prior": 24,
-    "note": "25.7 恐惧（前收 23.9 极度恐惧，一周前 29.3，一月前 37.4）"
+    "note": "22.6 极度恐惧（前收 23.9；开盘后曾回到 25.7）"
   },
   "vix": {
-    "last": 23.45,
-    "chg_pct": -4.7,
-    "note": "开盘后约 23.45（前收 24.61，日内 22.82–24.19）",
+    "last": 25.35,
+    "chg_pct": 3.0,
+    "note": "盘中约 25.35（前收 24.61，日内 22.82–25.57）",
     "source": "Yahoo ^VIX",
-    "as_of": "2026-12-15T06:55:00-08:00"
+    "as_of": "2026-12-15T10:05:00-08:00"
   },
   "sp500": {
-    "last": 7010.26,
-    "chg_pct": 0.37,
-    "note": "开盘后（日内 7007–7025）",
+    "last": 6929.81,
+    "chg_pct": -0.78,
+    "note": "盘中（日内 6928–7025，开盘涨幅全部回吐）",
     "source": "Yahoo ^GSPC",
-    "as_of": "2026-12-15T06:55:00-08:00"
+    "as_of": "2026-12-15T10:05:00-08:00"
   },
   "ndx": {
-    "last": 26135.89,
-    "chg_pct": 0.71,
-    "note": "开盘后（日内 26129–26245）",
+    "last": 25943.42,
+    "chg_pct": -0.03,
+    "note": "盘中（日内 25902–26245）",
     "source": "Yahoo ^NDX",
-    "as_of": "2026-12-15T06:55:00-08:00"
+    "as_of": "2026-12-15T10:05:00-08:00"
   },
   "dow": {
-    "last": 48499.55,
-    "chg_pct": -1.0,
-    "note": "收盘（RTTNews）",
-    "source": "RTTNews",
-    "as_of": "2026-12-14T13:25:00-08:00"
+    "last": 47830.28,
+    "chg_pct": -1.38,
+    "note": "盘中（年内转负，NVDA/IBM/默克与银行拖累）",
+    "source": "Yahoo ^DJI",
+    "as_of": "2026-12-15T10:05:00-08:00"
   },
   "soxx": {
-    "last": 8798.52,
-    "chg_pct": -4.66,
-    "note": "收盘（AnalystBro）",
-    "source": "^SOX",
-    "as_of": "2026-12-10T13:30:00-08:00"
+    "last": 8968.73,
+    "chg_pct": 0.93,
+    "note": "盘中",
+    "source": "Yahoo ^SOX",
+    "as_of": "2026-12-15T10:05:00-08:00"
   },
   "brent": {
-    "last": 82.36,
-    "chg_pct": -1.13,
+    "last": 81.78,
+    "chg_pct": -1.82,
     "note": "约 82.4（日内 82.0–83.7）",
     "source": "Yahoo BZ=F",
-    "as_of": "2026-12-15T06:55:00-08:00"
+    "as_of": "2026-12-15T10:05:00-08:00"
   },
   "wti": {
     "last": 76.64,
