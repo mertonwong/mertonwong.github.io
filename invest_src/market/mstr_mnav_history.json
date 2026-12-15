@@ -5,7 +5,7 @@
  "source": "strategy.com 图表数据接口 api.strategy.com/btc/timeSeries（tickers=MSTR, metrics=mNav），日度收盘",
  "source_url": "https://api.strategy.com/btc/timeSeries?tickers=MSTR&metrics=mNav",
  "coverage_note": "strategy.com 公布的新口径 mNAV 日度序列从 2026-06-15 开始；更早日期官方未提供，未补造。",
- "updated_at": "2026-12-15T05:43:25-08:00",
+ "updated_at": "2026-12-15T06:35:52-08:00",
  "last_fetch_ok": true,
  "last_error": null,
  "series": [
@@ -515,16 +515,20 @@
   ],
   [
    "2026-12-14",
-   1.01
+   1.08
+  ],
+  [
+   "2026-12-15",
+   1.05
   ]
  ],
  "stats": {
   "start": "2026-06-15",
-  "end": "2026-12-14",
-  "points": 127,
+  "end": "2026-12-15",
+  "points": 128,
   "current": [
-   "2026-12-14",
-   1.01
+   "2026-12-15",
+   1.05
   ],
   "max": [
    "2026-06-15",
@@ -543,6 +547,6 @@
   ],
   "median": 1.09,
   "days_below_1": 12,
-  "pct_rank_current": 11
+  "pct_rank_current": 26
  }
 }
