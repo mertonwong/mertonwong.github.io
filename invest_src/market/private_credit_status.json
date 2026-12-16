@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-16T06:39:15-08:00",
+  "as_of": "2026-12-16T09:52:20-08:00",
   "phase": "liquidity_stress",
   "phase_zh": "流动性尴尬（非崩盘）· Q3 赎回略缓",
   "severity": "watch",
@@ -45,7 +45,7 @@
       "as_of": "2026-12-14T09:58:00-08:00",
       "note": "盘中 BDC 小涨，无异常"
     },
-    "hy_oas_checked_at": "2026-12-15T06:05:00-08:00",
+    "hy_oas_checked_at": "2026-12-16T09:52:20-08:00",
     "kbra_lmm_default_pct_nov": 6.6,
     "kbra_lmm_default_pct_oct": 5.8,
     "kbra_lmm_default_pct_q2": 4.8
