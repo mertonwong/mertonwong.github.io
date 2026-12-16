@@ -28,8 +28,8 @@
     "XOM",
     "CVX"
   ],
-  "last_price": 21.36,
-  "last_price_at": "2026-12-15T00:08:55-08:00",
+  "last_price": 21.3,
+  "last_price_at": "2026-12-15T17:20:25-08:00",
   "last_analysis_at": "2026-12-11T00:40:00-08:00",
   "analysis_summary": "深写：油价情景与H1记录利润/股息；维持A22/B26。",
   "latest_verdict": "地缘溢价开始回吐：美国众议院以213比208通过限制对伊朗动武的决议（无法律约束力），以色列议会批准艾森科特组建少数政府、内塔尼亚胡卸任，市场下调中东升级风险，油价回到8月以来低位。这压低当期实现油价，但布伦特仍在中枢情景区间内；霍尔木兹通航仍只有战前约六成，胡塞武装对沙特的袭击也未停，缓和并不等于风险消失。估值继续按中枢油价下的派息能力定，不把战争溢价当永久利润。",
@@ -152,11 +152,11 @@
   "day_high": 24.14,
   "day_low": 23.52,
   "day_open": 24.08,
-  "day_change_pct": 0.85,
+  "day_change_pct": -0.28,
   "day_change_basis": "day",
-  "day_change_price": 21.36,
-  "previous_close": 21.18,
-  "day_change_as_of": "2026-12-15T00:08:55-08:00",
+  "day_change_price": 21.3,
+  "previous_close": 21.36,
+  "day_change_as_of": "2026-12-15T17:20:25-08:00",
   "last_checked_at": "2026-12-14T00:33:00-08:00",
   "last_checked_session": "asia_open"
 }

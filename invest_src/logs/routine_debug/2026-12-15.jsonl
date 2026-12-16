@@ -4,3 +4,4 @@
 {"ts": "2026-12-15T09:55:14-08:00", "phase": "start", "routine": "美股时段盯盘", "run_id": "us_mid_20261215", "pid": 95649, "host": "grok-bot-vm-213752257", "message": "盘中 12:45 ET 轮开跑", "error": null, "extra": null}
 {"ts": "2026-12-15T10:00:19-08:00", "phase": "ok", "routine": "美股时段盯盘", "run_id": "us_mid_20261215", "pid": 98970, "host": "grok-bot-vm-213752257", "message": "盘中轮完成：提醒 CRCL/NVDA/HOOD/NFLX；CRCL TRIG_HIT 已重写；publish exit 0", "error": null, "extra": null}
 {"ts": "2026-12-15T13:20:48-08:00", "phase": "start", "routine": "美股时段盯盘", "run_id": "us_close_20261215", "pid": 102913, "host": "grok-bot-vm-213752257", "message": "close run 16:20 ET", "error": null, "extra": null}
+{"ts": "2026-12-15T13:23:03-08:00", "phase": "ok", "routine": "美股时段盯盘", "run_id": "us_close_20261215", "pid": 104323, "host": "grok-bot-vm-213752257", "message": "close run done, no alerts, published", "error": null, "extra": null}

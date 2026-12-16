@@ -42,3 +42,4 @@
 {"ts":"2026-12-14T00:28:50-08:00","routine":"亚盘盯盘","session":"asia_close","event":"start"}
 {"ts":"2026-12-14T00:32:26-08:00","routine":"亚盘盯盘","session":"asia_close","event":"ok","alert":false,"note":"no alert; 000660 upstream note (buyback half to employee comp / Jan-Feb overhang; Counterpoint HBM share + TSV capacity) + card; ledger drift fixed; farside 12/11 unchanged; ahr999 no new day; daily 2026-12-14 created","exit":0}
 {"ts":"2026-12-15T00:35:00-08:00","routine":"亚盘盯盘","session":"asia_close","event":"ok","alert":true,"note":"BTC deepen alert 43916 (<B46000, -4.4% vs 45936); daily 2026-12-15 created"}
+{"ts":"2026-12-15T17:44:50-08:00","routine":"亚盘盯盘","session":"asia_open","event":"start"}
