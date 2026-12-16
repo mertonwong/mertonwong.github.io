@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-15T13:20",
+ "as_of": "2026-12-16T05:38",
  "upcoming": [
   {
    "ticker": "NVDA",
@@ -15,11 +15,6 @@
    "ticker": "000660.KS",
    "date": "2026-12-17",
    "time": "node:美光财报（上游）"
-  },
-  {
-   "ticker": "TSLA",
-   "date": "2026-12-15",
-   "time": "node:欧盟TCMV FSD表决（已通过，欧委会1月正式决定）"
   }
  ],
  "recent": [
@@ -27,6 +22,11 @@
    "ticker": "MSTR",
    "date": "2026-12-11",
    "time": "node:纳斯达克100年度调整公布"
+  },
+  {
+   "ticker": "TSLA",
+   "date": "2026-12-15",
+   "time": "node:欧盟TCMV FSD表决（已通过，欧委会1月正式决定）"
   }
  ],
  "failed_days": []

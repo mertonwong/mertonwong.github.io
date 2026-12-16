@@ -1,102 +1,103 @@
 {
-  "as_of": "2026-12-15T13:20:00-08:00",
-  "phase": "liquidity_stress",
-  "phase_zh": "流动性尴尬（非崩盘）· Q3 赎回略缓",
-  "severity": "watch",
-  "title_zh": "私募信贷 / refinancing",
-  "summary_zh": "开盘前轻扫：FRED HY OAS 12/8 360bp（12/7 363，未急扩，12/9 尚未更新）；无 BDC 闸门、被迫卖贷或非应计跳升新闻。AI 融资链压力在公开与私有信用端继续显形：英伟达 10-Q 首次写明新云融资延迟，Nscale 因融资未落实暂停 Anthropic 园区；尚未传导到上市 BDC。维持 watch。",
-  "bullets": [
-    "信用（12/14 彭博引 KBRA）：中低端市场私贷借款人（EBITDA≤2500 万、债务≤1 亿美元）违约或濒临违约比例 11 月升到 6.6%（10 月 5.8%、Q2 4.8%），原因是放宽契约、递延付息等宽容手段用尽；属小借款人尾部恶化，尚未传导到上市 BDC 或 HY 利差，维持 watch",
-    "结构：OCIC Q3 赎回申请降至 16.8%（仍 ≫5%）；OTIC 39% 仍远高同业 10–17% 带",
-    "流动性：Blue Owl 两基金合计申请 $42亿（Q2 $47亿）；全行业 19 家 NAV BDC Q3 申请 $138亿、占 11.5%（Q2 12.7%），只兑付约 40%，未满足 $82亿；KKR K-FITS 申请 5.06% 略超上限但全额兑付——方向缓解，闸门摊薄退出未解",
-    "AI 借款人信用传导（10/14）：CoreWeave 2032 年无担保债跌破 80 美分、收益率约 15%，甲骨文与 CoreWeave CDS 成本创纪录（S&P Global MI）；属公开债单名困境，尚未见 BDC 闸门或被迫卖贷，但若扩散到 AI 数据中心私贷估值即升级",
-    "下一观察：盯赎回%再抬升、被迫卖贷、HY OAS 急扩；Blue Owl 提示约 2028 年到期墙的再融资风险、新募资偏弱；非应计/PIK 下季报窗；AI 芯片私贷潮在扩大：WSJ 10/7 称博通为 OpenAI 筹逾 500 亿美元；10/8 Firmus 约 55 亿美元 IPO 认购不足线仍在；HY OAS 10/8 走阔至 315bp（+6bp），量级仍偏紧、未进压力区；IMF 10/13 全球金融稳定报告点名约 1.4 万亿美元循环 AI 交易可能放大回调，并把私募信贷借款人压力与流动性列为传导渠道、建议加强监管——属官方警示，非新违约事件"
-  ],
-  "metrics": {
-    "hy_oas_bp": 385,
-    "hy_oas_as_of": "2026-12-14",
-    "hy_oas_note": "FRED 12/14 385bp（12/11 380、12/10 376）缓慢走阔、未急扩；12/15 盘中 HYG 76.01（−0.1%）、ARCC 17.89（−1.0%）、OBDC 10.24（−2.3%）、FSK 10.88（−1.0%）、OWL −1.9%；无闸门/被迫卖贷新闻",
-    "ocic_q2_redeem_pct": 18.8,
-    "otic_q2_redeem_pct": 38.1,
-    "cap_pct": 5.0,
-    "ocic_non_accrual_cost_pct": 0.3,
-    "ocic_non_accrual_fv_pct": 0.2,
-    "ocic_pik_tii_pct": 4.7,
-    "ocic_pik_incl_div_pct": 6.6,
-    "obdc_non_accrual_cost_pct": 2.8,
-    "obdc_non_accrual_fv_pct": 0.8,
-    "obdc_pik_tii_pct": 10.7,
-    "metric_notes_zh": "HY OAS：315bp（FRED as_of 2026-10-08；较10/7 +6bp）；赎回：Blue Owl Q3'26 OCIC 16.8% / OTIC 39%（路透股东信 10/2；窗截止 9/30）；非应计/PIK：仍 Q2'26；口径：PIK%=占投资收益/TII；非应计%=已停计息问题贷占组合。",
-    "ocic_q3_redeem_pct": 16.8,
-    "otic_q3_redeem_pct": 39.0,
-    "blue_owl_q3_withdraw_bn": 4.2,
-    "blue_owl_q2_withdraw_bn": 4.7,
-    "industry_q3_nav_bdc_requests_bn": 13.8,
-    "industry_q3_nav_bdc_requests_pct": 11.5,
-    "industry_q2_nav_bdc_requests_pct": 12.7,
-    "industry_q3_unmet_bn": 8.2,
-    "bcred_q3_requests_pct": 10.0,
-    "bdc_prices": {
-      "ARCC": 17.885,
-      "OBDC": 10.235,
-      "FSK": 10.875,
-      "HYG": 76.1,
-      "as_of": "2026-12-14T09:58:00-08:00",
-      "note": "盘中 BDC 小涨，无异常"
-    },
-    "hy_oas_checked_at": "2026-12-15T06:05:00-08:00",
-    "kbra_lmm_default_pct_nov": 6.6,
-    "kbra_lmm_default_pct_oct": 5.8,
-    "kbra_lmm_default_pct_q2": 4.8
+ "as_of": "2026-12-16T05:39:44-08:00",
+ "phase": "liquidity_stress",
+ "phase_zh": "流动性尴尬（非崩盘）· Q3 赎回略缓",
+ "severity": "watch",
+ "title_zh": "私募信贷 / refinancing",
+ "summary_zh": "开盘前轻扫：FRED HY OAS 12/8 360bp（12/7 363，未急扩，12/9 尚未更新）；无 BDC 闸门、被迫卖贷或非应计跳升新闻。AI 融资链压力在公开与私有信用端继续显形：英伟达 10-Q 首次写明新云融资延迟，Nscale 因融资未落实暂停 Anthropic 园区；尚未传导到上市 BDC。维持 watch。",
+ "bullets": [
+  "11 月美国直接贷款新发量环比约 −24%，45 家上市 BDC 中 16 家创一年新低；KBRA：2027 年到期中端市场贷款约 1070 亿美元（FinancialMarkets.com 12/16）",
+  "信用（12/14 彭博引 KBRA）：中低端市场私贷借款人（EBITDA≤2500 万、债务≤1 亿美元）违约或濒临违约比例 11 月升到 6.6%（10 月 5.8%、Q2 4.8%），原因是放宽契约、递延付息等宽容手段用尽；属小借款人尾部恶化，尚未传导到上市 BDC 或 HY 利差，维持 watch",
+  "结构：OCIC Q3 赎回申请降至 16.8%（仍 ≫5%）；OTIC 39% 仍远高同业 10–17% 带",
+  "流动性：Blue Owl 两基金合计申请 $42亿（Q2 $47亿）；全行业 19 家 NAV BDC Q3 申请 $138亿、占 11.5%（Q2 12.7%），只兑付约 40%，未满足 $82亿；KKR K-FITS 申请 5.06% 略超上限但全额兑付——方向缓解，闸门摊薄退出未解",
+  "AI 借款人信用传导（10/14）：CoreWeave 2032 年无担保债跌破 80 美分、收益率约 15%，甲骨文与 CoreWeave CDS 成本创纪录（S&P Global MI）；属公开债单名困境，尚未见 BDC 闸门或被迫卖贷，但若扩散到 AI 数据中心私贷估值即升级",
+  "下一观察：盯赎回%再抬升、被迫卖贷、HY OAS 急扩；Blue Owl 提示约 2028 年到期墙的再融资风险、新募资偏弱；非应计/PIK 下季报窗；AI 芯片私贷潮在扩大：WSJ 10/7 称博通为 OpenAI 筹逾 500 亿美元；10/8 Firmus 约 55 亿美元 IPO 认购不足线仍在；HY OAS 10/8 走阔至 315bp（+6bp），量级仍偏紧、未进压力区；IMF 10/13 全球金融稳定报告点名约 1.4 万亿美元循环 AI 交易可能放大回调，并把私募信贷借款人压力与流动性列为传导渠道、建议加强监管——属官方警示，非新违约事件"
+ ],
+ "metrics": {
+  "hy_oas_bp": 385,
+  "hy_oas_as_of": "2026-12-14",
+  "hy_oas_note": "FRED 12/14 385bp（12/11 380、12/10 376）缓慢走阔、未急扩；12/15 盘中 HYG 76.01（−0.1%）、ARCC 17.89（−1.0%）、OBDC 10.24（−2.3%）、FSK 10.88（−1.0%）、OWL −1.9%；无闸门/被迫卖贷新闻",
+  "ocic_q2_redeem_pct": 18.8,
+  "otic_q2_redeem_pct": 38.1,
+  "cap_pct": 5.0,
+  "ocic_non_accrual_cost_pct": 0.3,
+  "ocic_non_accrual_fv_pct": 0.2,
+  "ocic_pik_tii_pct": 4.7,
+  "ocic_pik_incl_div_pct": 6.6,
+  "obdc_non_accrual_cost_pct": 2.8,
+  "obdc_non_accrual_fv_pct": 0.8,
+  "obdc_pik_tii_pct": 10.7,
+  "metric_notes_zh": "HY OAS：315bp（FRED as_of 2026-10-08；较10/7 +6bp）；赎回：Blue Owl Q3'26 OCIC 16.8% / OTIC 39%（路透股东信 10/2；窗截止 9/30）；非应计/PIK：仍 Q2'26；口径：PIK%=占投资收益/TII；非应计%=已停计息问题贷占组合。",
+  "ocic_q3_redeem_pct": 16.8,
+  "otic_q3_redeem_pct": 39.0,
+  "blue_owl_q3_withdraw_bn": 4.2,
+  "blue_owl_q2_withdraw_bn": 4.7,
+  "industry_q3_nav_bdc_requests_bn": 13.8,
+  "industry_q3_nav_bdc_requests_pct": 11.5,
+  "industry_q2_nav_bdc_requests_pct": 12.7,
+  "industry_q3_unmet_bn": 8.2,
+  "bcred_q3_requests_pct": 10.0,
+  "bdc_prices": {
+   "ARCC": 17.885,
+   "OBDC": 10.235,
+   "FSK": 10.875,
+   "HYG": 76.1,
+   "as_of": "2026-12-14T09:58:00-08:00",
+   "note": "盘中 BDC 小涨，无异常"
   },
-  "source_note": "基线见 market/private_credit_checklist.md；Q3 赎回据路透股东信 10/2；盯盘恶化才改 severity/alert",
-  "display_metrics": [
-    {
-      "label_zh": "HY OAS",
-      "value": "385bp",
-      "hint_zh": "FRED 12/14",
-      "as_of": "2026-12-14"
-    },
-    {
-      "label_zh": "OCIC 赎回申请",
-      "value": "16.8%",
-      "hint_zh": "Q3'26 vs 5% cap（Q2 18.8%）"
-    },
-    {
-      "label_zh": "OTIC 赎回申请",
-      "value": "39%",
-      "hint_zh": "Q3'26 vs 5% cap（Q2 38.1%）"
-    },
-    {
-      "label_zh": "OCIC 非应计",
-      "value": "0.3% / 0.2%",
-      "hint_zh": "成本/公允价值 · Q2'26 6/30"
-    },
-    {
-      "label_zh": "OBDC 非应计",
-      "value": "2.8% / 0.8%",
-      "hint_zh": "成本/公允价值 · Q2'26 6/30"
-    },
-    {
-      "label_zh": "OCIC PIK",
-      "value": "4.7%（含股息 6.6%）",
-      "hint_zh": "占投资收益（TII）· Q2'26"
-    },
-    {
-      "label_zh": "OBDC PIK",
-      "value": "10.7%",
-      "hint_zh": "占投资收益（TII）· Q2'26"
-    }
-  ],
-  "refreshed_at": "2026-12-14T13:25:00-08:00",
-  "asia_poll_glance": "as_of_only_quiet_hy_oas_280_keep_lunch",
-  "us_poll_glance": "12/14 收盘轮：HYG 76.10 持平（日内 76.04–76.20），HY OAS 沿用 FRED 12/11 380bp；无 BDC 闸门/被迫卖贷新闻 → quiet",
-  "routine": "美股时段盯盘",
-  "run_id": "20261124T0953-usmid",
-  "crypto_poll_glance": "as_of_only_quiet_hy_oas_268_keep",
-  "hy_oas_latest": {
-    "bp": 376,
-    "as_of": "2026-11-20"
+  "hy_oas_checked_at": "2026-12-15T06:05:00-08:00",
+  "kbra_lmm_default_pct_nov": 6.6,
+  "kbra_lmm_default_pct_oct": 5.8,
+  "kbra_lmm_default_pct_q2": 4.8
+ },
+ "source_note": "基线见 market/private_credit_checklist.md；Q3 赎回据路透股东信 10/2；盯盘恶化才改 severity/alert",
+ "display_metrics": [
+  {
+   "label_zh": "HY OAS",
+   "value": "385bp",
+   "hint_zh": "FRED 12/14",
+   "as_of": "2026-12-14"
   },
-  "restore_note": "2026-12-08 box restore: values from live build a74ae66 (last build with the homepage panel, 12/6); 12/7–12/8 quiet scans (HY OAS 363bp 12/7, BDC no gate/forced-sale news) are in logs only."
+  {
+   "label_zh": "OCIC 赎回申请",
+   "value": "16.8%",
+   "hint_zh": "Q3'26 vs 5% cap（Q2 18.8%）"
+  },
+  {
+   "label_zh": "OTIC 赎回申请",
+   "value": "39%",
+   "hint_zh": "Q3'26 vs 5% cap（Q2 38.1%）"
+  },
+  {
+   "label_zh": "OCIC 非应计",
+   "value": "0.3% / 0.2%",
+   "hint_zh": "成本/公允价值 · Q2'26 6/30"
+  },
+  {
+   "label_zh": "OBDC 非应计",
+   "value": "2.8% / 0.8%",
+   "hint_zh": "成本/公允价值 · Q2'26 6/30"
+  },
+  {
+   "label_zh": "OCIC PIK",
+   "value": "4.7%（含股息 6.6%）",
+   "hint_zh": "占投资收益（TII）· Q2'26"
+  },
+  {
+   "label_zh": "OBDC PIK",
+   "value": "10.7%",
+   "hint_zh": "占投资收益（TII）· Q2'26"
+  }
+ ],
+ "refreshed_at": "2026-12-14T13:25:00-08:00",
+ "asia_poll_glance": "as_of_only_quiet_hy_oas_280_keep_lunch",
+ "us_poll_glance": "12/14 收盘轮：HYG 76.10 持平（日内 76.04–76.20），HY OAS 沿用 FRED 12/11 380bp；无 BDC 闸门/被迫卖贷新闻 → quiet",
+ "routine": "美股时段盯盘",
+ "run_id": "20261124T0953-usmid",
+ "crypto_poll_glance": "as_of_only_quiet_hy_oas_268_keep",
+ "hy_oas_latest": {
+  "bp": 376,
+  "as_of": "2026-11-20"
+ },
+ "restore_note": "2026-12-08 box restore: values from live build a74ae66 (last build with the homepage panel, 12/6); 12/7–12/8 quiet scans (HY OAS 363bp 12/7, BDC no gate/forced-sale news) are in logs only."
 }
