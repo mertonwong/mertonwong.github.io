@@ -22,3 +22,4 @@
 {"ts": "2026-12-12T06:18:37-08:00", "routine": "HYPE 每日更新", "status": "ok", "fetch_hype_metrics": "ok", "fetch_quotes": "ok 1/1", "price": 60.404, "alert": false, "card_changed": "price only", "daily": "unchanged"}
 {"ts": "2026-12-13T06:20:00-08:00", "routine": "HYPE 每日更新", "status": "ok", "fetch_hype_metrics": "ok", "fetch_quotes": "ok 1/1", "price": 61.35, "alert": false, "card_changed": "price only", "daily": "unchanged"}
 {"ts": "2026-12-15T06:30:00-08:00", "routine": "HYPE 每日更新", "status": "ok", "fetch_hype_metrics": "ok", "fetch_quotes": "ok 1/1", "price": 61.5809, "alert": false, "card_changed": "price only", "daily": "unchanged"}
+{"ts": "2026-12-16T06:30:00-08:00", "routine": "HYPE 每日更新", "phase": "end", "ok": true, "alert": false, "note": "metrics+quotes ok; quiet; publish next"}
