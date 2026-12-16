@@ -1,7 +1,7 @@
 {
- "as_of": "2026-12-16T00:30:18",
- "session": "asia",
- "us_elapsed_frac": 0.0,
+ "as_of": "2026-12-16T06:38:09",
+ "session": "us",
+ "us_elapsed_frac": 0.17,
  "flags": [],
  "data": {
   "APP": {
@@ -32,20 +32,20 @@
    "flag": false
   },
   "META": {
-   "date": "2026-12-15",
-   "vol": 11785526,
-   "avg20": 15315810,
-   "rvol": 0.77,
-   "pace_rvol": 0.77,
+   "date": "2026-12-16",
+   "vol": 1174111,
+   "avg20": 15331780,
+   "rvol": 0.08,
+   "pace_rvol": 0.44,
    "label": null,
    "flag": false
   },
   "CRCL": {
-   "date": "2026-12-15",
-   "vol": 13567722,
-   "avg20": 10965405,
-   "rvol": 1.24,
-   "pace_rvol": 1.24,
+   "date": "2026-12-16",
+   "vol": 1458907,
+   "avg20": 11124090,
+   "rvol": 0.13,
+   "pace_rvol": 0.75,
    "label": null,
    "flag": false
   },
@@ -104,11 +104,11 @@
    "flag": false
   },
   "NVDA": {
-   "date": "2026-12-15",
-   "vol": 293397073,
-   "avg20": 334719285,
-   "rvol": 0.88,
-   "pace_rvol": 0.88,
+   "date": "2026-12-16",
+   "vol": 37087101,
+   "avg20": 332926140,
+   "rvol": 0.11,
+   "pace_rvol": 0.64,
    "label": null,
    "flag": false
   },
@@ -131,11 +131,11 @@
    "flag": false
   },
   "BRK.B": {
-   "date": "2026-12-15",
-   "vol": 5633608,
-   "avg20": 4461690,
-   "rvol": 1.26,
-   "pace_rvol": 1.26,
+   "date": "2026-12-16",
+   "vol": 257896,
+   "avg20": 4591450,
+   "rvol": 0.06,
+   "pace_rvol": 0.32,
    "label": null,
    "flag": false
   },
@@ -185,20 +185,20 @@
    "flag": false
   },
   "PDD": {
-   "date": "2026-12-15",
-   "vol": 7896915,
-   "avg20": 9556340,
-   "rvol": 0.83,
-   "pace_rvol": 0.83,
+   "date": "2026-12-16",
+   "vol": 349899,
+   "avg20": 9638845,
+   "rvol": 0.04,
+   "pace_rvol": 0.21,
    "label": null,
    "flag": false
   },
   "NFLX": {
-   "date": "2026-12-15",
-   "vol": 40885066,
-   "avg20": 39110590,
-   "rvol": 1.05,
-   "pace_rvol": 1.05,
+   "date": "2026-12-16",
+   "vol": 2084930,
+   "avg20": 39364285,
+   "rvol": 0.05,
+   "pace_rvol": 0.3,
    "label": null,
    "flag": false
   },
@@ -212,38 +212,38 @@
    "flag": false
   },
   "GOOG": {
-   "date": "2026-12-15",
-   "vol": 19681228,
-   "avg20": 24481670,
-   "rvol": 0.8,
-   "pace_rvol": 0.8,
+   "date": "2026-12-16",
+   "vol": 1867956,
+   "avg20": 24410805,
+   "rvol": 0.08,
+   "pace_rvol": 0.44,
    "label": null,
    "flag": false
   },
   "NBIS": {
-   "date": "2026-12-15",
-   "vol": 16034726,
-   "avg20": 29390205,
-   "rvol": 0.55,
-   "pace_rvol": 0.55,
+   "date": "2026-12-16",
+   "vol": 3355868,
+   "avg20": 28697135,
+   "rvol": 0.12,
+   "pace_rvol": 0.67,
    "label": null,
    "flag": false
   },
   "SNPS": {
-   "date": "2026-12-15",
-   "vol": 2301674,
-   "avg20": 2032745,
-   "rvol": 1.13,
-   "pace_rvol": 1.13,
+   "date": "2026-12-16",
+   "vol": 68761,
+   "avg20": 2075375,
+   "rvol": 0.03,
+   "pace_rvol": 0.19,
    "label": null,
    "flag": false
   },
   "TSLA": {
-   "date": "2026-12-15",
-   "vol": 30311685,
-   "avg20": 35779945,
-   "rvol": 0.85,
-   "pace_rvol": 0.85,
+   "date": "2026-12-16",
+   "vol": 3096404,
+   "avg20": 35819515,
+   "rvol": 0.09,
+   "pace_rvol": 0.49,
    "label": null,
    "flag": false
   },
@@ -293,20 +293,20 @@
    "flag": false
   },
   "INTC": {
-   "date": "2026-12-15",
-   "vol": 84108265,
-   "avg20": 108507685,
-   "rvol": 0.78,
-   "pace_rvol": 0.78,
+   "date": "2026-12-16",
+   "vol": 8549797,
+   "avg20": 107751510,
+   "rvol": 0.08,
+   "pace_rvol": 0.45,
    "label": null,
    "flag": false
   },
   "AVGO": {
-   "date": "2026-12-15",
-   "vol": 31043761,
-   "avg20": 32571645,
-   "rvol": 0.95,
-   "pace_rvol": 0.95,
+   "date": "2026-12-16",
+   "vol": 2840190,
+   "avg20": 32857790,
+   "rvol": 0.09,
+   "pace_rvol": 0.49,
    "label": null,
    "flag": false
   },
@@ -329,56 +329,56 @@
    "flag": false
   },
   "PLTR": {
-   "date": "2026-12-15",
-   "vol": 12242549,
-   "avg20": 20242680,
-   "rvol": 0.6,
-   "pace_rvol": 0.6,
+   "date": "2026-12-16",
+   "vol": 1258116,
+   "avg20": 19991230,
+   "rvol": 0.06,
+   "pace_rvol": 0.36,
    "label": null,
    "flag": false
   },
   "HOOD": {
-   "date": "2026-12-15",
-   "vol": 17857545,
-   "avg20": 20365285,
-   "rvol": 0.88,
-   "pace_rvol": 0.88,
+   "date": "2026-12-16",
+   "vol": 1724345,
+   "avg20": 19875310,
+   "rvol": 0.09,
+   "pace_rvol": 0.5,
    "label": null,
    "flag": false
   },
   "AMZN": {
-   "date": "2026-12-15",
-   "vol": 35218494,
-   "avg20": 43214540,
-   "rvol": 0.81,
-   "pace_rvol": 0.81,
+   "date": "2026-12-16",
+   "vol": 3416876,
+   "avg20": 42675365,
+   "rvol": 0.08,
+   "pace_rvol": 0.46,
    "label": null,
    "flag": false
   },
   "SPY": {
-   "date": "2026-12-15",
-   "vol": 73814919,
-   "avg20": 60880155,
-   "rvol": 1.21,
-   "pace_rvol": 1.21,
+   "date": "2026-12-16",
+   "vol": 3700454,
+   "avg20": 61193015,
+   "rvol": 0.06,
+   "pace_rvol": 0.35,
    "label": "S&P500 ETF",
    "flag": false
   },
   "QQQ": {
-   "date": "2026-12-15",
-   "vol": 39751893,
-   "avg20": 55615415,
-   "rvol": 0.71,
-   "pace_rvol": 0.71,
+   "date": "2026-12-16",
+   "vol": 4139405,
+   "avg20": 55554580,
+   "rvol": 0.07,
+   "pace_rvol": 0.43,
    "label": "Nasdaq100 ETF",
    "flag": false
   },
   "SMH": {
-   "date": "2026-12-15",
-   "vol": 7297933,
-   "avg20": 11240365,
-   "rvol": 0.65,
-   "pace_rvol": 0.65,
+   "date": "2026-12-16",
+   "vol": 886680,
+   "avg20": 11117520,
+   "rvol": 0.08,
+   "pace_rvol": 0.46,
    "label": "半导体 ETF",
    "flag": false
   },
@@ -401,11 +401,11 @@
    "flag": false
   },
   "SPCX": {
-   "date": "2026-12-15",
-   "vol": 104251109,
-   "avg20": 100487410,
-   "rvol": 1.04,
-   "pace_rvol": 1.04,
+   "date": "2026-12-16",
+   "vol": 10955264,
+   "avg20": 100677055,
+   "rvol": 0.11,
+   "pace_rvol": 0.62,
    "label": null,
    "flag": false
   },
@@ -419,11 +419,11 @@
    "flag": false
   },
   "MSTR": {
-   "date": "2026-12-15",
-   "vol": 28684168,
-   "avg20": 34815850,
-   "rvol": 0.82,
-   "pace_rvol": 0.82,
+   "date": "2026-12-16",
+   "vol": 4376793,
+   "avg20": 35210750,
+   "rvol": 0.12,
+   "pace_rvol": 0.71,
    "label": null,
    "flag": false
   }
