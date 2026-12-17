@@ -50,3 +50,4 @@
 {"ts":"2026-12-16T17:44:23-08:00","routine":"亚盘盯盘","session":"asia_open","event":"start"}
 {"ts":"2026-12-16T17:46:11-08:00","routine":"亚盘盯盘","session":"asia_open","event":"ok","alert":false,"note":"no alert (≤B names deduped, no deepening; BTC above today alert price); method_scan clean; low-stack HBM + foreign 9-day selling written to 000660 md; daily rewritten; publish pushed cdeea58","exit":0}
 {"ts": "2026-12-17T00:27:00-08:00", "routine": "亚盘盯盘", "session": "asia_close", "event": "start"}
+{"ts":"2026-12-17T00:31:00-08:00","routine":"亚盘盯盘","session":"asia_close","event":"ok","alert":false,"note":"no alert (all ≤B names deduped, no deepening; BTC above 12/16 alert price); method_scan clean; Micron-Apple + post-buyback flows written to 000660 md; daily 2026-12-17 created; publish pushed b0441e8","exit":0}
