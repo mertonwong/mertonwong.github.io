@@ -1,7 +1,7 @@
 {
- "as_of": "2026-12-17T05:43:58",
+ "as_of": "2026-12-17T06:44:31",
  "session": "us",
- "us_elapsed_frac": 0.04,
+ "us_elapsed_frac": 0.19,
  "flags": [],
  "data": {
   "APP": {
@@ -32,20 +32,20 @@
    "flag": false
   },
   "META": {
-   "date": "2026-12-16",
-   "vol": 13265400,
-   "avg20": 15333545,
-   "rvol": 0.87,
-   "pace_rvol": 0.87,
+   "date": "2026-12-17",
+   "vol": 1922007,
+   "avg20": 15348225,
+   "rvol": 0.13,
+   "pace_rvol": 0.66,
    "label": null,
    "flag": false
   },
   "CRCL": {
-   "date": "2026-12-16",
-   "vol": 11473200,
-   "avg20": 11133660,
-   "rvol": 1.03,
-   "pace_rvol": 1.03,
+   "date": "2026-12-17",
+   "vol": 2088510,
+   "avg20": 11170655,
+   "rvol": 0.19,
+   "pace_rvol": 0.98,
    "label": null,
    "flag": false
   },
@@ -104,11 +104,11 @@
    "flag": false
   },
   "NVDA": {
-   "date": "2026-12-16",
-   "vol": 309337100,
-   "avg20": 333226780,
-   "rvol": 0.93,
-   "pace_rvol": 0.93,
+   "date": "2026-12-17",
+   "vol": 73023965,
+   "avg20": 328344380,
+   "rvol": 0.22,
+   "pace_rvol": 1.16,
    "label": null,
    "flag": false
   },
@@ -131,11 +131,11 @@
    "flag": false
   },
   "BRK.B": {
-   "date": "2026-12-16",
-   "vol": 5463200,
-   "avg20": 4591450,
-   "rvol": 1.19,
-   "pace_rvol": 1.19,
+   "date": "2026-12-17",
+   "vol": 304253,
+   "avg20": 4608910,
+   "rvol": 0.07,
+   "pace_rvol": 0.35,
    "label": null,
    "flag": false
   },
@@ -185,20 +185,20 @@
    "flag": false
   },
   "PDD": {
-   "date": "2026-12-16",
-   "vol": 4821800,
-   "avg20": 9639675,
-   "rvol": 0.5,
-   "pace_rvol": 0.5,
+   "date": "2026-12-17",
+   "vol": 397024,
+   "avg20": 9569205,
+   "rvol": 0.04,
+   "pace_rvol": 0.22,
    "label": null,
    "flag": false
   },
   "NFLX": {
-   "date": "2026-12-16",
-   "vol": 52067200,
-   "avg20": 39368045,
-   "rvol": 1.32,
-   "pace_rvol": 1.32,
+   "date": "2026-12-17",
+   "vol": 3438473,
+   "avg20": 40216770,
+   "rvol": 0.09,
+   "pace_rvol": 0.45,
    "label": null,
    "flag": false
   },
@@ -212,38 +212,38 @@
    "flag": false
   },
   "GOOG": {
-   "date": "2026-12-16",
-   "vol": 20480000,
-   "avg20": 24422605,
-   "rvol": 0.84,
-   "pace_rvol": 0.84,
+   "date": "2026-12-17",
+   "vol": 2687402,
+   "avg20": 24421465,
+   "rvol": 0.11,
+   "pace_rvol": 0.58,
    "label": null,
    "flag": false
   },
   "NBIS": {
-   "date": "2026-12-16",
-   "vol": 25864200,
-   "avg20": 28704715,
-   "rvol": 0.9,
-   "pace_rvol": 0.9,
+   "date": "2026-12-17",
+   "vol": 5917473,
+   "avg20": 28406395,
+   "rvol": 0.21,
+   "pace_rvol": 1.09,
    "label": null,
    "flag": false
   },
   "SNPS": {
-   "date": "2026-12-16",
-   "vol": 1960900,
-   "avg20": 2075375,
-   "rvol": 0.94,
-   "pace_rvol": 0.94,
+   "date": "2026-12-17",
+   "vol": 87599,
+   "avg20": 2094540,
+   "rvol": 0.04,
+   "pace_rvol": 0.22,
    "label": null,
    "flag": false
   },
   "TSLA": {
-   "date": "2026-12-16",
-   "vol": 27234200,
-   "avg20": 35828805,
-   "rvol": 0.76,
-   "pace_rvol": 0.76,
+   "date": "2026-12-17",
+   "vol": 3930055,
+   "avg20": 36076180,
+   "rvol": 0.11,
+   "pace_rvol": 0.57,
    "label": null,
    "flag": false
   },
@@ -293,20 +293,20 @@
    "flag": false
   },
   "INTC": {
-   "date": "2026-12-16",
-   "vol": 104529400,
-   "avg20": 107776060,
-   "rvol": 0.97,
-   "pace_rvol": 0.97,
+   "date": "2026-12-17",
+   "vol": 13749790,
+   "avg20": 107771850,
+   "rvol": 0.13,
+   "pace_rvol": 0.67,
    "label": null,
    "flag": false
   },
   "AVGO": {
-   "date": "2026-12-16",
-   "vol": 37713200,
-   "avg20": 32863530,
-   "rvol": 1.15,
-   "pace_rvol": 1.15,
+   "date": "2026-12-17",
+   "vol": 3146788,
+   "avg20": 33439990,
+   "rvol": 0.09,
+   "pace_rvol": 0.49,
    "label": null,
    "flag": false
   },
@@ -329,56 +329,56 @@
    "flag": false
   },
   "PLTR": {
-   "date": "2026-12-16",
-   "vol": 17606300,
-   "avg20": 19994130,
-   "rvol": 0.88,
-   "pace_rvol": 0.88,
+   "date": "2026-12-17",
+   "vol": 1732146,
+   "avg20": 19996825,
+   "rvol": 0.09,
+   "pace_rvol": 0.45,
    "label": null,
    "flag": false
   },
   "HOOD": {
-   "date": "2026-12-16",
-   "vol": 20017900,
-   "avg20": 19881735,
-   "rvol": 1.01,
-   "pace_rvol": 1.01,
+   "date": "2026-12-17",
+   "vol": 2602565,
+   "avg20": 19737245,
+   "rvol": 0.13,
+   "pace_rvol": 0.69,
    "label": null,
    "flag": false
   },
   "AMZN": {
-   "date": "2026-12-16",
-   "vol": 49557400,
-   "avg20": 42683330,
-   "rvol": 1.16,
-   "pace_rvol": 1.16,
+   "date": "2026-12-17",
+   "vol": 4166957,
+   "avg20": 43226940,
+   "rvol": 0.1,
+   "pace_rvol": 0.5,
    "label": null,
    "flag": false
   },
   "SPY": {
-   "date": "2026-12-16",
-   "vol": 64714200,
-   "avg20": 61211865,
-   "rvol": 1.06,
-   "pace_rvol": 1.06,
+   "date": "2026-12-17",
+   "vol": 6559975,
+   "avg20": 60865760,
+   "rvol": 0.11,
+   "pace_rvol": 0.56,
    "label": "S&P500 ETF",
    "flag": false
   },
   "QQQ": {
-   "date": "2026-12-16",
-   "vol": 49334900,
-   "avg20": 55582415,
-   "rvol": 0.89,
-   "pace_rvol": 0.89,
+   "date": "2026-12-17",
+   "vol": 6062696,
+   "avg20": 55264470,
+   "rvol": 0.11,
+   "pace_rvol": 0.57,
    "label": "Nasdaq100 ETF",
    "flag": false
   },
   "SMH": {
-   "date": "2026-12-16",
-   "vol": 11124700,
-   "avg20": 11119120,
-   "rvol": 1.0,
-   "pace_rvol": 1.0,
+   "date": "2026-12-17",
+   "vol": 1145897,
+   "avg20": 11062800,
+   "rvol": 0.1,
+   "pace_rvol": 0.54,
    "label": "半导体 ETF",
    "flag": false
   },
@@ -401,11 +401,11 @@
    "flag": false
   },
   "SPCX": {
-   "date": "2026-12-16",
-   "vol": 117650700,
-   "avg20": 100697615,
-   "rvol": 1.17,
-   "pace_rvol": 1.17,
+   "date": "2026-12-17",
+   "vol": 16546624,
+   "avg20": 102116515,
+   "rvol": 0.16,
+   "pace_rvol": 0.85,
    "label": null,
    "flag": false
   },
@@ -419,11 +419,11 @@
    "flag": false
   },
   "MSTR": {
-   "date": "2026-12-16",
-   "vol": 44463600,
-   "avg20": 35236490,
-   "rvol": 1.26,
-   "pace_rvol": 1.26,
+   "date": "2026-12-17",
+   "vol": 6355105,
+   "avg20": 36269860,
+   "rvol": 0.18,
+   "pace_rvol": 0.92,
    "label": null,
    "flag": false
   }
