@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-16T13:32:00-08:00",
+  "as_of": "2026-12-17T05:44:32-08:00",
   "phase": "liquidity_stress",
   "phase_zh": "流动性尴尬（非崩盘）· Q3 赎回略缓",
   "severity": "watch",
@@ -99,5 +99,6 @@
     "bp": 376,
     "as_of": "2026-11-20"
   },
-  "restore_note": "2026-12-08 box restore: values from live build a74ae66 (last build with the homepage panel, 12/6); 12/7–12/8 quiet scans (HY OAS 363bp 12/7, BDC no gate/forced-sale news) are in logs only."
+  "restore_note": "2026-12-08 box restore: values from live build a74ae66 (last build with the homepage panel, 12/6); 12/7–12/8 quiet scans (HY OAS 363bp 12/7, BDC no gate/forced-sale news) are in logs only.",
+  "preopen_glance": "12/17 开盘前轻扫：FRED HY OAS 最新仍 12/15 391bp（12/16 未更新）；无 BDC 闸门/被迫卖贷/非应计跳升新闻 → quiet"
 }
